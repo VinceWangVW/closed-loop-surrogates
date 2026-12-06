@@ -1,0 +1,1730 @@
+[
+  {
+    "architecture": "deeponet",
+    "base_seed": 0,
+    "cluster": "P1/EP3/0",
+    "platform": "P1",
+    "tier": "EP3",
+    "unit": "e11/oned/production/A/P1/deeponet/EP3/00"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 1,
+    "cluster": "P1/EP3/1",
+    "platform": "P1",
+    "tier": "EP3",
+    "unit": "e11/oned/production/A/P1/deeponet/EP3/01"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 2,
+    "cluster": "P1/EP3/2",
+    "platform": "P1",
+    "tier": "EP3",
+    "unit": "e11/oned/production/A/P1/deeponet/EP3/02"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 3,
+    "cluster": "P1/EP3/3",
+    "platform": "P1",
+    "tier": "EP3",
+    "unit": "e11/oned/production/A/P1/deeponet/EP3/03"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 4,
+    "cluster": "P1/EP3/4",
+    "platform": "P1",
+    "tier": "EP3",
+    "unit": "e11/oned/production/A/P1/deeponet/EP3/04"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 5,
+    "cluster": "P1/EP3/5",
+    "platform": "P1",
+    "tier": "EP3",
+    "unit": "e11/oned/production/A/P1/deeponet/EP3/05"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 6,
+    "cluster": "P1/EP3/6",
+    "platform": "P1",
+    "tier": "EP3",
+    "unit": "e11/oned/production/A/P1/deeponet/EP3/06"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 7,
+    "cluster": "P1/EP3/7",
+    "platform": "P1",
+    "tier": "EP3",
+    "unit": "e11/oned/production/A/P1/deeponet/EP3/07"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 8,
+    "cluster": "P1/EP3/8",
+    "platform": "P1",
+    "tier": "EP3",
+    "unit": "e11/oned/production/A/P1/deeponet/EP3/08"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 9,
+    "cluster": "P1/EP3/9",
+    "platform": "P1",
+    "tier": "EP3",
+    "unit": "e11/oned/production/A/P1/deeponet/EP3/09"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 10,
+    "cluster": "P1/EP3/10",
+    "platform": "P1",
+    "tier": "EP3",
+    "unit": "e11/oned/production/A/P1/deeponet/EP3/10"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 11,
+    "cluster": "P1/EP3/11",
+    "platform": "P1",
+    "tier": "EP3",
+    "unit": "e11/oned/production/A/P1/deeponet/EP3/11"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 0,
+    "cluster": "P1/EP4/0",
+    "platform": "P1",
+    "tier": "EP4",
+    "unit": "e11/oned/production/A/P1/deeponet/EP4/00"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 1,
+    "cluster": "P1/EP4/1",
+    "platform": "P1",
+    "tier": "EP4",
+    "unit": "e11/oned/production/A/P1/deeponet/EP4/01"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 2,
+    "cluster": "P1/EP4/2",
+    "platform": "P1",
+    "tier": "EP4",
+    "unit": "e11/oned/production/A/P1/deeponet/EP4/02"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 3,
+    "cluster": "P1/EP4/3",
+    "platform": "P1",
+    "tier": "EP4",
+    "unit": "e11/oned/production/A/P1/deeponet/EP4/03"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 4,
+    "cluster": "P1/EP4/4",
+    "platform": "P1",
+    "tier": "EP4",
+    "unit": "e11/oned/production/A/P1/deeponet/EP4/04"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 5,
+    "cluster": "P1/EP4/5",
+    "platform": "P1",
+    "tier": "EP4",
+    "unit": "e11/oned/production/A/P1/deeponet/EP4/05"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 6,
+    "cluster": "P1/EP4/6",
+    "platform": "P1",
+    "tier": "EP4",
+    "unit": "e11/oned/production/A/P1/deeponet/EP4/06"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 7,
+    "cluster": "P1/EP4/7",
+    "platform": "P1",
+    "tier": "EP4",
+    "unit": "e11/oned/production/A/P1/deeponet/EP4/07"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 8,
+    "cluster": "P1/EP4/8",
+    "platform": "P1",
+    "tier": "EP4",
+    "unit": "e11/oned/production/A/P1/deeponet/EP4/08"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 9,
+    "cluster": "P1/EP4/9",
+    "platform": "P1",
+    "tier": "EP4",
+    "unit": "e11/oned/production/A/P1/deeponet/EP4/09"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 10,
+    "cluster": "P1/EP4/10",
+    "platform": "P1",
+    "tier": "EP4",
+    "unit": "e11/oned/production/A/P1/deeponet/EP4/10"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 11,
+    "cluster": "P1/EP4/11",
+    "platform": "P1",
+    "tier": "EP4",
+    "unit": "e11/oned/production/A/P1/deeponet/EP4/11"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 0,
+    "cluster": "P1/LOG0/0",
+    "platform": "P1",
+    "tier": "LOG0",
+    "unit": "e11/oned/production/A/P1/deeponet/LOG0/00"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 1,
+    "cluster": "P1/LOG0/1",
+    "platform": "P1",
+    "tier": "LOG0",
+    "unit": "e11/oned/production/A/P1/deeponet/LOG0/01"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 2,
+    "cluster": "P1/LOG0/2",
+    "platform": "P1",
+    "tier": "LOG0",
+    "unit": "e11/oned/production/A/P1/deeponet/LOG0/02"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 3,
+    "cluster": "P1/LOG0/3",
+    "platform": "P1",
+    "tier": "LOG0",
+    "unit": "e11/oned/production/A/P1/deeponet/LOG0/03"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 4,
+    "cluster": "P1/LOG0/4",
+    "platform": "P1",
+    "tier": "LOG0",
+    "unit": "e11/oned/production/A/P1/deeponet/LOG0/04"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 5,
+    "cluster": "P1/LOG0/5",
+    "platform": "P1",
+    "tier": "LOG0",
+    "unit": "e11/oned/production/A/P1/deeponet/LOG0/05"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 6,
+    "cluster": "P1/LOG0/6",
+    "platform": "P1",
+    "tier": "LOG0",
+    "unit": "e11/oned/production/A/P1/deeponet/LOG0/06"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 7,
+    "cluster": "P1/LOG0/7",
+    "platform": "P1",
+    "tier": "LOG0",
+    "unit": "e11/oned/production/A/P1/deeponet/LOG0/07"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 8,
+    "cluster": "P1/LOG0/8",
+    "platform": "P1",
+    "tier": "LOG0",
+    "unit": "e11/oned/production/A/P1/deeponet/LOG0/08"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 9,
+    "cluster": "P1/LOG0/9",
+    "platform": "P1",
+    "tier": "LOG0",
+    "unit": "e11/oned/production/A/P1/deeponet/LOG0/09"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 10,
+    "cluster": "P1/LOG0/10",
+    "platform": "P1",
+    "tier": "LOG0",
+    "unit": "e11/oned/production/A/P1/deeponet/LOG0/10"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 11,
+    "cluster": "P1/LOG0/11",
+    "platform": "P1",
+    "tier": "LOG0",
+    "unit": "e11/oned/production/A/P1/deeponet/LOG0/11"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 0,
+    "cluster": "P1/LOG2/0",
+    "platform": "P1",
+    "tier": "LOG2",
+    "unit": "e11/oned/production/A/P1/deeponet/LOG2/00"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 1,
+    "cluster": "P1/LOG2/1",
+    "platform": "P1",
+    "tier": "LOG2",
+    "unit": "e11/oned/production/A/P1/deeponet/LOG2/01"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 2,
+    "cluster": "P1/LOG2/2",
+    "platform": "P1",
+    "tier": "LOG2",
+    "unit": "e11/oned/production/A/P1/deeponet/LOG2/02"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 3,
+    "cluster": "P1/LOG2/3",
+    "platform": "P1",
+    "tier": "LOG2",
+    "unit": "e11/oned/production/A/P1/deeponet/LOG2/03"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 4,
+    "cluster": "P1/LOG2/4",
+    "platform": "P1",
+    "tier": "LOG2",
+    "unit": "e11/oned/production/A/P1/deeponet/LOG2/04"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 5,
+    "cluster": "P1/LOG2/5",
+    "platform": "P1",
+    "tier": "LOG2",
+    "unit": "e11/oned/production/A/P1/deeponet/LOG2/05"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 6,
+    "cluster": "P1/LOG2/6",
+    "platform": "P1",
+    "tier": "LOG2",
+    "unit": "e11/oned/production/A/P1/deeponet/LOG2/06"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 7,
+    "cluster": "P1/LOG2/7",
+    "platform": "P1",
+    "tier": "LOG2",
+    "unit": "e11/oned/production/A/P1/deeponet/LOG2/07"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 8,
+    "cluster": "P1/LOG2/8",
+    "platform": "P1",
+    "tier": "LOG2",
+    "unit": "e11/oned/production/A/P1/deeponet/LOG2/08"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 9,
+    "cluster": "P1/LOG2/9",
+    "platform": "P1",
+    "tier": "LOG2",
+    "unit": "e11/oned/production/A/P1/deeponet/LOG2/09"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 10,
+    "cluster": "P1/LOG2/10",
+    "platform": "P1",
+    "tier": "LOG2",
+    "unit": "e11/oned/production/A/P1/deeponet/LOG2/10"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 11,
+    "cluster": "P1/LOG2/11",
+    "platform": "P1",
+    "tier": "LOG2",
+    "unit": "e11/oned/production/A/P1/deeponet/LOG2/11"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 0,
+    "cluster": "P1/LOG3/0",
+    "platform": "P1",
+    "tier": "LOG3",
+    "unit": "e11/oned/production/A/P1/deeponet/LOG3/00"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 1,
+    "cluster": "P1/LOG3/1",
+    "platform": "P1",
+    "tier": "LOG3",
+    "unit": "e11/oned/production/A/P1/deeponet/LOG3/01"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 2,
+    "cluster": "P1/LOG3/2",
+    "platform": "P1",
+    "tier": "LOG3",
+    "unit": "e11/oned/production/A/P1/deeponet/LOG3/02"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 3,
+    "cluster": "P1/LOG3/3",
+    "platform": "P1",
+    "tier": "LOG3",
+    "unit": "e11/oned/production/A/P1/deeponet/LOG3/03"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 4,
+    "cluster": "P1/LOG3/4",
+    "platform": "P1",
+    "tier": "LOG3",
+    "unit": "e11/oned/production/A/P1/deeponet/LOG3/04"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 5,
+    "cluster": "P1/LOG3/5",
+    "platform": "P1",
+    "tier": "LOG3",
+    "unit": "e11/oned/production/A/P1/deeponet/LOG3/05"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 6,
+    "cluster": "P1/LOG3/6",
+    "platform": "P1",
+    "tier": "LOG3",
+    "unit": "e11/oned/production/A/P1/deeponet/LOG3/06"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 7,
+    "cluster": "P1/LOG3/7",
+    "platform": "P1",
+    "tier": "LOG3",
+    "unit": "e11/oned/production/A/P1/deeponet/LOG3/07"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 8,
+    "cluster": "P1/LOG3/8",
+    "platform": "P1",
+    "tier": "LOG3",
+    "unit": "e11/oned/production/A/P1/deeponet/LOG3/08"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 9,
+    "cluster": "P1/LOG3/9",
+    "platform": "P1",
+    "tier": "LOG3",
+    "unit": "e11/oned/production/A/P1/deeponet/LOG3/09"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 10,
+    "cluster": "P1/LOG3/10",
+    "platform": "P1",
+    "tier": "LOG3",
+    "unit": "e11/oned/production/A/P1/deeponet/LOG3/10"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 11,
+    "cluster": "P1/LOG3/11",
+    "platform": "P1",
+    "tier": "LOG3",
+    "unit": "e11/oned/production/A/P1/deeponet/LOG3/11"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 0,
+    "cluster": "P1/LOG4/0",
+    "platform": "P1",
+    "tier": "LOG4",
+    "unit": "e11/oned/production/A/P1/deeponet/LOG4/00"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 1,
+    "cluster": "P1/LOG4/1",
+    "platform": "P1",
+    "tier": "LOG4",
+    "unit": "e11/oned/production/A/P1/deeponet/LOG4/01"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 2,
+    "cluster": "P1/LOG4/2",
+    "platform": "P1",
+    "tier": "LOG4",
+    "unit": "e11/oned/production/A/P1/deeponet/LOG4/02"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 3,
+    "cluster": "P1/LOG4/3",
+    "platform": "P1",
+    "tier": "LOG4",
+    "unit": "e11/oned/production/A/P1/deeponet/LOG4/03"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 4,
+    "cluster": "P1/LOG4/4",
+    "platform": "P1",
+    "tier": "LOG4",
+    "unit": "e11/oned/production/A/P1/deeponet/LOG4/04"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 5,
+    "cluster": "P1/LOG4/5",
+    "platform": "P1",
+    "tier": "LOG4",
+    "unit": "e11/oned/production/A/P1/deeponet/LOG4/05"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 6,
+    "cluster": "P1/LOG4/6",
+    "platform": "P1",
+    "tier": "LOG4",
+    "unit": "e11/oned/production/A/P1/deeponet/LOG4/06"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 7,
+    "cluster": "P1/LOG4/7",
+    "platform": "P1",
+    "tier": "LOG4",
+    "unit": "e11/oned/production/A/P1/deeponet/LOG4/07"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 8,
+    "cluster": "P1/LOG4/8",
+    "platform": "P1",
+    "tier": "LOG4",
+    "unit": "e11/oned/production/A/P1/deeponet/LOG4/08"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 9,
+    "cluster": "P1/LOG4/9",
+    "platform": "P1",
+    "tier": "LOG4",
+    "unit": "e11/oned/production/A/P1/deeponet/LOG4/09"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 10,
+    "cluster": "P1/LOG4/10",
+    "platform": "P1",
+    "tier": "LOG4",
+    "unit": "e11/oned/production/A/P1/deeponet/LOG4/10"
+  },
+  {
+    "architecture": "deeponet",
+    "base_seed": 11,
+    "cluster": "P1/LOG4/11",
+    "platform": "P1",
+    "tier": "LOG4",
+    "unit": "e11/oned/production/A/P1/deeponet/LOG4/11"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 0,
+    "cluster": "P1/EP3/0",
+    "platform": "P1",
+    "tier": "EP3",
+    "unit": "e11/oned/production/A/P1/fno/EP3/00"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 1,
+    "cluster": "P1/EP3/1",
+    "platform": "P1",
+    "tier": "EP3",
+    "unit": "e11/oned/production/A/P1/fno/EP3/01"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 2,
+    "cluster": "P1/EP3/2",
+    "platform": "P1",
+    "tier": "EP3",
+    "unit": "e11/oned/production/A/P1/fno/EP3/02"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 3,
+    "cluster": "P1/EP3/3",
+    "platform": "P1",
+    "tier": "EP3",
+    "unit": "e11/oned/production/A/P1/fno/EP3/03"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 4,
+    "cluster": "P1/EP3/4",
+    "platform": "P1",
+    "tier": "EP3",
+    "unit": "e11/oned/production/A/P1/fno/EP3/04"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 5,
+    "cluster": "P1/EP3/5",
+    "platform": "P1",
+    "tier": "EP3",
+    "unit": "e11/oned/production/A/P1/fno/EP3/05"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 6,
+    "cluster": "P1/EP3/6",
+    "platform": "P1",
+    "tier": "EP3",
+    "unit": "e11/oned/production/A/P1/fno/EP3/06"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 7,
+    "cluster": "P1/EP3/7",
+    "platform": "P1",
+    "tier": "EP3",
+    "unit": "e11/oned/production/A/P1/fno/EP3/07"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 8,
+    "cluster": "P1/EP3/8",
+    "platform": "P1",
+    "tier": "EP3",
+    "unit": "e11/oned/production/A/P1/fno/EP3/08"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 9,
+    "cluster": "P1/EP3/9",
+    "platform": "P1",
+    "tier": "EP3",
+    "unit": "e11/oned/production/A/P1/fno/EP3/09"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 10,
+    "cluster": "P1/EP3/10",
+    "platform": "P1",
+    "tier": "EP3",
+    "unit": "e11/oned/production/A/P1/fno/EP3/10"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 11,
+    "cluster": "P1/EP3/11",
+    "platform": "P1",
+    "tier": "EP3",
+    "unit": "e11/oned/production/A/P1/fno/EP3/11"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 0,
+    "cluster": "P1/EP4/0",
+    "platform": "P1",
+    "tier": "EP4",
+    "unit": "e11/oned/production/A/P1/fno/EP4/00"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 1,
+    "cluster": "P1/EP4/1",
+    "platform": "P1",
+    "tier": "EP4",
+    "unit": "e11/oned/production/A/P1/fno/EP4/01"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 2,
+    "cluster": "P1/EP4/2",
+    "platform": "P1",
+    "tier": "EP4",
+    "unit": "e11/oned/production/A/P1/fno/EP4/02"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 3,
+    "cluster": "P1/EP4/3",
+    "platform": "P1",
+    "tier": "EP4",
+    "unit": "e11/oned/production/A/P1/fno/EP4/03"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 4,
+    "cluster": "P1/EP4/4",
+    "platform": "P1",
+    "tier": "EP4",
+    "unit": "e11/oned/production/A/P1/fno/EP4/04"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 5,
+    "cluster": "P1/EP4/5",
+    "platform": "P1",
+    "tier": "EP4",
+    "unit": "e11/oned/production/A/P1/fno/EP4/05"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 6,
+    "cluster": "P1/EP4/6",
+    "platform": "P1",
+    "tier": "EP4",
+    "unit": "e11/oned/production/A/P1/fno/EP4/06"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 7,
+    "cluster": "P1/EP4/7",
+    "platform": "P1",
+    "tier": "EP4",
+    "unit": "e11/oned/production/A/P1/fno/EP4/07"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 8,
+    "cluster": "P1/EP4/8",
+    "platform": "P1",
+    "tier": "EP4",
+    "unit": "e11/oned/production/A/P1/fno/EP4/08"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 9,
+    "cluster": "P1/EP4/9",
+    "platform": "P1",
+    "tier": "EP4",
+    "unit": "e11/oned/production/A/P1/fno/EP4/09"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 10,
+    "cluster": "P1/EP4/10",
+    "platform": "P1",
+    "tier": "EP4",
+    "unit": "e11/oned/production/A/P1/fno/EP4/10"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 11,
+    "cluster": "P1/EP4/11",
+    "platform": "P1",
+    "tier": "EP4",
+    "unit": "e11/oned/production/A/P1/fno/EP4/11"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 0,
+    "cluster": "P1/LOG0/0",
+    "platform": "P1",
+    "tier": "LOG0",
+    "unit": "e11/oned/production/A/P1/fno/LOG0/00"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 1,
+    "cluster": "P1/LOG0/1",
+    "platform": "P1",
+    "tier": "LOG0",
+    "unit": "e11/oned/production/A/P1/fno/LOG0/01"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 2,
+    "cluster": "P1/LOG0/2",
+    "platform": "P1",
+    "tier": "LOG0",
+    "unit": "e11/oned/production/A/P1/fno/LOG0/02"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 3,
+    "cluster": "P1/LOG0/3",
+    "platform": "P1",
+    "tier": "LOG0",
+    "unit": "e11/oned/production/A/P1/fno/LOG0/03"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 4,
+    "cluster": "P1/LOG0/4",
+    "platform": "P1",
+    "tier": "LOG0",
+    "unit": "e11/oned/production/A/P1/fno/LOG0/04"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 5,
+    "cluster": "P1/LOG0/5",
+    "platform": "P1",
+    "tier": "LOG0",
+    "unit": "e11/oned/production/A/P1/fno/LOG0/05"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 6,
+    "cluster": "P1/LOG0/6",
+    "platform": "P1",
+    "tier": "LOG0",
+    "unit": "e11/oned/production/A/P1/fno/LOG0/06"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 7,
+    "cluster": "P1/LOG0/7",
+    "platform": "P1",
+    "tier": "LOG0",
+    "unit": "e11/oned/production/A/P1/fno/LOG0/07"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 8,
+    "cluster": "P1/LOG0/8",
+    "platform": "P1",
+    "tier": "LOG0",
+    "unit": "e11/oned/production/A/P1/fno/LOG0/08"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 9,
+    "cluster": "P1/LOG0/9",
+    "platform": "P1",
+    "tier": "LOG0",
+    "unit": "e11/oned/production/A/P1/fno/LOG0/09"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 10,
+    "cluster": "P1/LOG0/10",
+    "platform": "P1",
+    "tier": "LOG0",
+    "unit": "e11/oned/production/A/P1/fno/LOG0/10"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 11,
+    "cluster": "P1/LOG0/11",
+    "platform": "P1",
+    "tier": "LOG0",
+    "unit": "e11/oned/production/A/P1/fno/LOG0/11"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 0,
+    "cluster": "P1/LOG2/0",
+    "platform": "P1",
+    "tier": "LOG2",
+    "unit": "e11/oned/production/A/P1/fno/LOG2/00"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 1,
+    "cluster": "P1/LOG2/1",
+    "platform": "P1",
+    "tier": "LOG2",
+    "unit": "e11/oned/production/A/P1/fno/LOG2/01"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 2,
+    "cluster": "P1/LOG2/2",
+    "platform": "P1",
+    "tier": "LOG2",
+    "unit": "e11/oned/production/A/P1/fno/LOG2/02"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 3,
+    "cluster": "P1/LOG2/3",
+    "platform": "P1",
+    "tier": "LOG2",
+    "unit": "e11/oned/production/A/P1/fno/LOG2/03"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 4,
+    "cluster": "P1/LOG2/4",
+    "platform": "P1",
+    "tier": "LOG2",
+    "unit": "e11/oned/production/A/P1/fno/LOG2/04"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 5,
+    "cluster": "P1/LOG2/5",
+    "platform": "P1",
+    "tier": "LOG2",
+    "unit": "e11/oned/production/A/P1/fno/LOG2/05"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 6,
+    "cluster": "P1/LOG2/6",
+    "platform": "P1",
+    "tier": "LOG2",
+    "unit": "e11/oned/production/A/P1/fno/LOG2/06"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 7,
+    "cluster": "P1/LOG2/7",
+    "platform": "P1",
+    "tier": "LOG2",
+    "unit": "e11/oned/production/A/P1/fno/LOG2/07"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 8,
+    "cluster": "P1/LOG2/8",
+    "platform": "P1",
+    "tier": "LOG2",
+    "unit": "e11/oned/production/A/P1/fno/LOG2/08"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 9,
+    "cluster": "P1/LOG2/9",
+    "platform": "P1",
+    "tier": "LOG2",
+    "unit": "e11/oned/production/A/P1/fno/LOG2/09"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 10,
+    "cluster": "P1/LOG2/10",
+    "platform": "P1",
+    "tier": "LOG2",
+    "unit": "e11/oned/production/A/P1/fno/LOG2/10"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 11,
+    "cluster": "P1/LOG2/11",
+    "platform": "P1",
+    "tier": "LOG2",
+    "unit": "e11/oned/production/A/P1/fno/LOG2/11"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 0,
+    "cluster": "P1/LOG3/0",
+    "platform": "P1",
+    "tier": "LOG3",
+    "unit": "e11/oned/production/A/P1/fno/LOG3/00"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 1,
+    "cluster": "P1/LOG3/1",
+    "platform": "P1",
+    "tier": "LOG3",
+    "unit": "e11/oned/production/A/P1/fno/LOG3/01"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 2,
+    "cluster": "P1/LOG3/2",
+    "platform": "P1",
+    "tier": "LOG3",
+    "unit": "e11/oned/production/A/P1/fno/LOG3/02"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 3,
+    "cluster": "P1/LOG3/3",
+    "platform": "P1",
+    "tier": "LOG3",
+    "unit": "e11/oned/production/A/P1/fno/LOG3/03"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 4,
+    "cluster": "P1/LOG3/4",
+    "platform": "P1",
+    "tier": "LOG3",
+    "unit": "e11/oned/production/A/P1/fno/LOG3/04"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 5,
+    "cluster": "P1/LOG3/5",
+    "platform": "P1",
+    "tier": "LOG3",
+    "unit": "e11/oned/production/A/P1/fno/LOG3/05"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 6,
+    "cluster": "P1/LOG3/6",
+    "platform": "P1",
+    "tier": "LOG3",
+    "unit": "e11/oned/production/A/P1/fno/LOG3/06"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 7,
+    "cluster": "P1/LOG3/7",
+    "platform": "P1",
+    "tier": "LOG3",
+    "unit": "e11/oned/production/A/P1/fno/LOG3/07"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 8,
+    "cluster": "P1/LOG3/8",
+    "platform": "P1",
+    "tier": "LOG3",
+    "unit": "e11/oned/production/A/P1/fno/LOG3/08"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 9,
+    "cluster": "P1/LOG3/9",
+    "platform": "P1",
+    "tier": "LOG3",
+    "unit": "e11/oned/production/A/P1/fno/LOG3/09"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 10,
+    "cluster": "P1/LOG3/10",
+    "platform": "P1",
+    "tier": "LOG3",
+    "unit": "e11/oned/production/A/P1/fno/LOG3/10"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 11,
+    "cluster": "P1/LOG3/11",
+    "platform": "P1",
+    "tier": "LOG3",
+    "unit": "e11/oned/production/A/P1/fno/LOG3/11"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 0,
+    "cluster": "P1/LOG4/0",
+    "platform": "P1",
+    "tier": "LOG4",
+    "unit": "e11/oned/production/A/P1/fno/LOG4/00"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 1,
+    "cluster": "P1/LOG4/1",
+    "platform": "P1",
+    "tier": "LOG4",
+    "unit": "e11/oned/production/A/P1/fno/LOG4/01"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 2,
+    "cluster": "P1/LOG4/2",
+    "platform": "P1",
+    "tier": "LOG4",
+    "unit": "e11/oned/production/A/P1/fno/LOG4/02"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 3,
+    "cluster": "P1/LOG4/3",
+    "platform": "P1",
+    "tier": "LOG4",
+    "unit": "e11/oned/production/A/P1/fno/LOG4/03"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 4,
+    "cluster": "P1/LOG4/4",
+    "platform": "P1",
+    "tier": "LOG4",
+    "unit": "e11/oned/production/A/P1/fno/LOG4/04"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 5,
+    "cluster": "P1/LOG4/5",
+    "platform": "P1",
+    "tier": "LOG4",
+    "unit": "e11/oned/production/A/P1/fno/LOG4/05"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 6,
+    "cluster": "P1/LOG4/6",
+    "platform": "P1",
+    "tier": "LOG4",
+    "unit": "e11/oned/production/A/P1/fno/LOG4/06"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 7,
+    "cluster": "P1/LOG4/7",
+    "platform": "P1",
+    "tier": "LOG4",
+    "unit": "e11/oned/production/A/P1/fno/LOG4/07"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 8,
+    "cluster": "P1/LOG4/8",
+    "platform": "P1",
+    "tier": "LOG4",
+    "unit": "e11/oned/production/A/P1/fno/LOG4/08"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 9,
+    "cluster": "P1/LOG4/9",
+    "platform": "P1",
+    "tier": "LOG4",
+    "unit": "e11/oned/production/A/P1/fno/LOG4/09"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 10,
+    "cluster": "P1/LOG4/10",
+    "platform": "P1",
+    "tier": "LOG4",
+    "unit": "e11/oned/production/A/P1/fno/LOG4/10"
+  },
+  {
+    "architecture": "fno",
+    "base_seed": 11,
+    "cluster": "P1/LOG4/11",
+    "platform": "P1",
+    "tier": "LOG4",
+    "unit": "e11/oned/production/A/P1/fno/LOG4/11"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 0,
+    "cluster": "P1/EP3/0",
+    "platform": "P1",
+    "tier": "EP3",
+    "unit": "e11/oned/production/A/P1/unet/EP3/00"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 1,
+    "cluster": "P1/EP3/1",
+    "platform": "P1",
+    "tier": "EP3",
+    "unit": "e11/oned/production/A/P1/unet/EP3/01"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 2,
+    "cluster": "P1/EP3/2",
+    "platform": "P1",
+    "tier": "EP3",
+    "unit": "e11/oned/production/A/P1/unet/EP3/02"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 3,
+    "cluster": "P1/EP3/3",
+    "platform": "P1",
+    "tier": "EP3",
+    "unit": "e11/oned/production/A/P1/unet/EP3/03"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 4,
+    "cluster": "P1/EP3/4",
+    "platform": "P1",
+    "tier": "EP3",
+    "unit": "e11/oned/production/A/P1/unet/EP3/04"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 5,
+    "cluster": "P1/EP3/5",
+    "platform": "P1",
+    "tier": "EP3",
+    "unit": "e11/oned/production/A/P1/unet/EP3/05"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 6,
+    "cluster": "P1/EP3/6",
+    "platform": "P1",
+    "tier": "EP3",
+    "unit": "e11/oned/production/A/P1/unet/EP3/06"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 7,
+    "cluster": "P1/EP3/7",
+    "platform": "P1",
+    "tier": "EP3",
+    "unit": "e11/oned/production/A/P1/unet/EP3/07"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 8,
+    "cluster": "P1/EP3/8",
+    "platform": "P1",
+    "tier": "EP3",
+    "unit": "e11/oned/production/A/P1/unet/EP3/08"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 9,
+    "cluster": "P1/EP3/9",
+    "platform": "P1",
+    "tier": "EP3",
+    "unit": "e11/oned/production/A/P1/unet/EP3/09"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 10,
+    "cluster": "P1/EP3/10",
+    "platform": "P1",
+    "tier": "EP3",
+    "unit": "e11/oned/production/A/P1/unet/EP3/10"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 11,
+    "cluster": "P1/EP3/11",
+    "platform": "P1",
+    "tier": "EP3",
+    "unit": "e11/oned/production/A/P1/unet/EP3/11"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 0,
+    "cluster": "P1/EP4/0",
+    "platform": "P1",
+    "tier": "EP4",
+    "unit": "e11/oned/production/A/P1/unet/EP4/00"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 1,
+    "cluster": "P1/EP4/1",
+    "platform": "P1",
+    "tier": "EP4",
+    "unit": "e11/oned/production/A/P1/unet/EP4/01"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 2,
+    "cluster": "P1/EP4/2",
+    "platform": "P1",
+    "tier": "EP4",
+    "unit": "e11/oned/production/A/P1/unet/EP4/02"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 3,
+    "cluster": "P1/EP4/3",
+    "platform": "P1",
+    "tier": "EP4",
+    "unit": "e11/oned/production/A/P1/unet/EP4/03"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 4,
+    "cluster": "P1/EP4/4",
+    "platform": "P1",
+    "tier": "EP4",
+    "unit": "e11/oned/production/A/P1/unet/EP4/04"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 5,
+    "cluster": "P1/EP4/5",
+    "platform": "P1",
+    "tier": "EP4",
+    "unit": "e11/oned/production/A/P1/unet/EP4/05"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 6,
+    "cluster": "P1/EP4/6",
+    "platform": "P1",
+    "tier": "EP4",
+    "unit": "e11/oned/production/A/P1/unet/EP4/06"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 7,
+    "cluster": "P1/EP4/7",
+    "platform": "P1",
+    "tier": "EP4",
+    "unit": "e11/oned/production/A/P1/unet/EP4/07"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 8,
+    "cluster": "P1/EP4/8",
+    "platform": "P1",
+    "tier": "EP4",
+    "unit": "e11/oned/production/A/P1/unet/EP4/08"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 9,
+    "cluster": "P1/EP4/9",
+    "platform": "P1",
+    "tier": "EP4",
+    "unit": "e11/oned/production/A/P1/unet/EP4/09"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 10,
+    "cluster": "P1/EP4/10",
+    "platform": "P1",
+    "tier": "EP4",
+    "unit": "e11/oned/production/A/P1/unet/EP4/10"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 11,
+    "cluster": "P1/EP4/11",
+    "platform": "P1",
+    "tier": "EP4",
+    "unit": "e11/oned/production/A/P1/unet/EP4/11"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 0,
+    "cluster": "P1/LOG0/0",
+    "platform": "P1",
+    "tier": "LOG0",
+    "unit": "e11/oned/production/A/P1/unet/LOG0/00"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 1,
+    "cluster": "P1/LOG0/1",
+    "platform": "P1",
+    "tier": "LOG0",
+    "unit": "e11/oned/production/A/P1/unet/LOG0/01"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 2,
+    "cluster": "P1/LOG0/2",
+    "platform": "P1",
+    "tier": "LOG0",
+    "unit": "e11/oned/production/A/P1/unet/LOG0/02"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 3,
+    "cluster": "P1/LOG0/3",
+    "platform": "P1",
+    "tier": "LOG0",
+    "unit": "e11/oned/production/A/P1/unet/LOG0/03"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 4,
+    "cluster": "P1/LOG0/4",
+    "platform": "P1",
+    "tier": "LOG0",
+    "unit": "e11/oned/production/A/P1/unet/LOG0/04"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 5,
+    "cluster": "P1/LOG0/5",
+    "platform": "P1",
+    "tier": "LOG0",
+    "unit": "e11/oned/production/A/P1/unet/LOG0/05"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 6,
+    "cluster": "P1/LOG0/6",
+    "platform": "P1",
+    "tier": "LOG0",
+    "unit": "e11/oned/production/A/P1/unet/LOG0/06"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 7,
+    "cluster": "P1/LOG0/7",
+    "platform": "P1",
+    "tier": "LOG0",
+    "unit": "e11/oned/production/A/P1/unet/LOG0/07"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 8,
+    "cluster": "P1/LOG0/8",
+    "platform": "P1",
+    "tier": "LOG0",
+    "unit": "e11/oned/production/A/P1/unet/LOG0/08"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 9,
+    "cluster": "P1/LOG0/9",
+    "platform": "P1",
+    "tier": "LOG0",
+    "unit": "e11/oned/production/A/P1/unet/LOG0/09"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 10,
+    "cluster": "P1/LOG0/10",
+    "platform": "P1",
+    "tier": "LOG0",
+    "unit": "e11/oned/production/A/P1/unet/LOG0/10"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 11,
+    "cluster": "P1/LOG0/11",
+    "platform": "P1",
+    "tier": "LOG0",
+    "unit": "e11/oned/production/A/P1/unet/LOG0/11"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 0,
+    "cluster": "P1/LOG2/0",
+    "platform": "P1",
+    "tier": "LOG2",
+    "unit": "e11/oned/production/A/P1/unet/LOG2/00"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 1,
+    "cluster": "P1/LOG2/1",
+    "platform": "P1",
+    "tier": "LOG2",
+    "unit": "e11/oned/production/A/P1/unet/LOG2/01"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 2,
+    "cluster": "P1/LOG2/2",
+    "platform": "P1",
+    "tier": "LOG2",
+    "unit": "e11/oned/production/A/P1/unet/LOG2/02"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 3,
+    "cluster": "P1/LOG2/3",
+    "platform": "P1",
+    "tier": "LOG2",
+    "unit": "e11/oned/production/A/P1/unet/LOG2/03"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 4,
+    "cluster": "P1/LOG2/4",
+    "platform": "P1",
+    "tier": "LOG2",
+    "unit": "e11/oned/production/A/P1/unet/LOG2/04"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 5,
+    "cluster": "P1/LOG2/5",
+    "platform": "P1",
+    "tier": "LOG2",
+    "unit": "e11/oned/production/A/P1/unet/LOG2/05"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 6,
+    "cluster": "P1/LOG2/6",
+    "platform": "P1",
+    "tier": "LOG2",
+    "unit": "e11/oned/production/A/P1/unet/LOG2/06"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 7,
+    "cluster": "P1/LOG2/7",
+    "platform": "P1",
+    "tier": "LOG2",
+    "unit": "e11/oned/production/A/P1/unet/LOG2/07"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 8,
+    "cluster": "P1/LOG2/8",
+    "platform": "P1",
+    "tier": "LOG2",
+    "unit": "e11/oned/production/A/P1/unet/LOG2/08"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 9,
+    "cluster": "P1/LOG2/9",
+    "platform": "P1",
+    "tier": "LOG2",
+    "unit": "e11/oned/production/A/P1/unet/LOG2/09"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 10,
+    "cluster": "P1/LOG2/10",
+    "platform": "P1",
+    "tier": "LOG2",
+    "unit": "e11/oned/production/A/P1/unet/LOG2/10"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 11,
+    "cluster": "P1/LOG2/11",
+    "platform": "P1",
+    "tier": "LOG2",
+    "unit": "e11/oned/production/A/P1/unet/LOG2/11"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 0,
+    "cluster": "P1/LOG3/0",
+    "platform": "P1",
+    "tier": "LOG3",
+    "unit": "e11/oned/production/A/P1/unet/LOG3/00"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 1,
+    "cluster": "P1/LOG3/1",
+    "platform": "P1",
+    "tier": "LOG3",
+    "unit": "e11/oned/production/A/P1/unet/LOG3/01"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 2,
+    "cluster": "P1/LOG3/2",
+    "platform": "P1",
+    "tier": "LOG3",
+    "unit": "e11/oned/production/A/P1/unet/LOG3/02"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 3,
+    "cluster": "P1/LOG3/3",
+    "platform": "P1",
+    "tier": "LOG3",
+    "unit": "e11/oned/production/A/P1/unet/LOG3/03"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 4,
+    "cluster": "P1/LOG3/4",
+    "platform": "P1",
+    "tier": "LOG3",
+    "unit": "e11/oned/production/A/P1/unet/LOG3/04"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 5,
+    "cluster": "P1/LOG3/5",
+    "platform": "P1",
+    "tier": "LOG3",
+    "unit": "e11/oned/production/A/P1/unet/LOG3/05"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 6,
+    "cluster": "P1/LOG3/6",
+    "platform": "P1",
+    "tier": "LOG3",
+    "unit": "e11/oned/production/A/P1/unet/LOG3/06"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 7,
+    "cluster": "P1/LOG3/7",
+    "platform": "P1",
+    "tier": "LOG3",
+    "unit": "e11/oned/production/A/P1/unet/LOG3/07"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 8,
+    "cluster": "P1/LOG3/8",
+    "platform": "P1",
+    "tier": "LOG3",
+    "unit": "e11/oned/production/A/P1/unet/LOG3/08"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 9,
+    "cluster": "P1/LOG3/9",
+    "platform": "P1",
+    "tier": "LOG3",
+    "unit": "e11/oned/production/A/P1/unet/LOG3/09"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 10,
+    "cluster": "P1/LOG3/10",
+    "platform": "P1",
+    "tier": "LOG3",
+    "unit": "e11/oned/production/A/P1/unet/LOG3/10"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 11,
+    "cluster": "P1/LOG3/11",
+    "platform": "P1",
+    "tier": "LOG3",
+    "unit": "e11/oned/production/A/P1/unet/LOG3/11"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 0,
+    "cluster": "P1/LOG4/0",
+    "platform": "P1",
+    "tier": "LOG4",
+    "unit": "e11/oned/production/A/P1/unet/LOG4/00"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 1,
+    "cluster": "P1/LOG4/1",
+    "platform": "P1",
+    "tier": "LOG4",
+    "unit": "e11/oned/production/A/P1/unet/LOG4/01"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 2,
+    "cluster": "P1/LOG4/2",
+    "platform": "P1",
+    "tier": "LOG4",
+    "unit": "e11/oned/production/A/P1/unet/LOG4/02"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 3,
+    "cluster": "P1/LOG4/3",
+    "platform": "P1",
+    "tier": "LOG4",
+    "unit": "e11/oned/production/A/P1/unet/LOG4/03"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 4,
+    "cluster": "P1/LOG4/4",
+    "platform": "P1",
+    "tier": "LOG4",
+    "unit": "e11/oned/production/A/P1/unet/LOG4/04"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 5,
+    "cluster": "P1/LOG4/5",
+    "platform": "P1",
+    "tier": "LOG4",
+    "unit": "e11/oned/production/A/P1/unet/LOG4/05"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 6,
+    "cluster": "P1/LOG4/6",
+    "platform": "P1",
+    "tier": "LOG4",
+    "unit": "e11/oned/production/A/P1/unet/LOG4/06"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 7,
+    "cluster": "P1/LOG4/7",
+    "platform": "P1",
+    "tier": "LOG4",
+    "unit": "e11/oned/production/A/P1/unet/LOG4/07"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 8,
+    "cluster": "P1/LOG4/8",
+    "platform": "P1",
+    "tier": "LOG4",
+    "unit": "e11/oned/production/A/P1/unet/LOG4/08"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 9,
+    "cluster": "P1/LOG4/9",
+    "platform": "P1",
+    "tier": "LOG4",
+    "unit": "e11/oned/production/A/P1/unet/LOG4/09"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 10,
+    "cluster": "P1/LOG4/10",
+    "platform": "P1",
+    "tier": "LOG4",
+    "unit": "e11/oned/production/A/P1/unet/LOG4/10"
+  },
+  {
+    "architecture": "unet",
+    "base_seed": 11,
+    "cluster": "P1/LOG4/11",
+    "platform": "P1",
+    "tier": "LOG4",
+    "unit": "e11/oned/production/A/P1/unet/LOG4/11"
+  }
+]

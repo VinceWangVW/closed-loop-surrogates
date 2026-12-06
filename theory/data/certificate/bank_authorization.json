@@ -1,0 +1,14 @@
+{
+  "bank": {
+    "format": "npy",
+    "key": "evaluation_initial",
+    "path": "source/evaluation_only.npy",
+    "provenance": "theory coordinator bank only",
+    "role": "evaluation_initial",
+    "sha256": "20be90c0ba600a22483ff0fca0c6b671f7d332e95a66f67cfc17db180e30b43c"
+  },
+  "forecast_sha256": "23bc494917a25977e075731c28e5e2a061d60ed9e40352d720e7d42510e82ff6",
+  "issued_utc": "2000-01-01T00:00:07+00:00",
+  "manager_release_sha256": "9cfe00e27969505b87a672c564b1e85fe47de717ddda16f5bbccb286e7f79c6d",
+  "scope": "bank_only"
+}

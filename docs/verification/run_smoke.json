@@ -1,0 +1,83 @@
+{
+  "scope": "P1 one-epoch rehearsal",
+  "cohort": "e10",
+  "completed": true,
+  "members": 5,
+  "controller_rows": 5,
+  "wall_seconds": 5.345,
+  "device": "CPU",
+  "events": [
+    {
+      "kind": "seal",
+      "method": "LR"
+    },
+    {
+      "kind": "seal",
+      "method": "DPC"
+    },
+    {
+      "kind": "seal",
+      "method": "PESS"
+    },
+    {
+      "kind": "seal",
+      "method": "PESS_LOW"
+    },
+    {
+      "kind": "seal",
+      "method": "PESS_HIGH"
+    },
+    {
+      "kind": "free_model",
+      "method": ""
+    },
+    {
+      "kind": "decision",
+      "method": ""
+    },
+    {
+      "kind": "free_controller",
+      "method": "LR"
+    },
+    {
+      "kind": "free_controller",
+      "method": "DPC"
+    },
+    {
+      "kind": "free_controller",
+      "method": "PESS"
+    },
+    {
+      "kind": "free_controller",
+      "method": "PESS_LOW"
+    },
+    {
+      "kind": "free_controller",
+      "method": "PESS_HIGH"
+    },
+    {
+      "kind": "outcome",
+      "method": "LR"
+    },
+    {
+      "kind": "outcome",
+      "method": "DPC"
+    },
+    {
+      "kind": "outcome",
+      "method": "PESS"
+    },
+    {
+      "kind": "outcome",
+      "method": "PESS_LOW"
+    },
+    {
+      "kind": "outcome",
+      "method": "PESS_HIGH"
+    },
+    {
+      "kind": "truth",
+      "method": ""
+    }
+  ]
+}

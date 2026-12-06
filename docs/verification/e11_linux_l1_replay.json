@@ -1,0 +1,108 @@
+{
+  "platform": "Linux x86-64 offline QEMU guest",
+  "environment_lock": "env/analysis-linux-x86_64.lock",
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1"
+  },
+  "numerical_threads": 1,
+  "command": ".venv-analysis/bin/python -B reproduce/analysis.py --cohort e11 --records release_data/analysis --out build/analysis/e11",
+  "unit_records_verified": 864,
+  "terminal_index": {
+    "bytes": 178748,
+    "sha256": "2bae6f0e9bdf1631da2faf234a0e431d4ee23db4633451ee9f48d5acd0264791"
+  },
+  "verifier_exit_status": 1,
+  "files_matched": 19,
+  "files_expected": 24,
+  "differences": {
+    "claim_status.csv": {
+      "archived": {
+        "bytes": 4010,
+        "sha256": "75e10a4d3ee9286e8b805b031e3088f9fb2e62f1d5518ea22dc68036ce156931"
+      },
+      "regenerated": {
+        "bytes": 4009,
+        "sha256": "861ba2941e165b7801b155fa8c70888c9c0c9b61d890f839ced7ac727fcb33f5"
+      },
+      "rows_with_changed_cells": 1,
+      "changed_cells_by_column": {
+        "new_harm_upper95__truth": 1
+      },
+      "maximum_absolute_decimal_delta": "4E-17"
+    },
+    "figures_data/paired_redesign_cells.csv": {
+      "archived": {
+        "bytes": 3758,
+        "sha256": "9acb15c736812c152f1f8dea62e5be373020263377c023777113c04ea65c69bf"
+      },
+      "regenerated": {
+        "bytes": 3757,
+        "sha256": "942699f303394a789d0a5d9ef605d9d10cc1e27e1a8fe9917bd142219bcd58b2"
+      },
+      "rows_with_changed_cells": 3,
+      "changed_cells_by_column": {
+        "new_harm_upper95__truth": 3,
+        "one_sided_sign_p__truth": 1
+      },
+      "maximum_absolute_decimal_delta": "4E-17"
+    },
+    "figures_data/rule_risk_and_loss.csv": {
+      "archived": {
+        "bytes": 60866,
+        "sha256": "d3971001f27bf55354561eef209b3d9b29b7f54cd849bb87ef3eb03d8f1a8f53"
+      },
+      "regenerated": {
+        "bytes": 60854,
+        "sha256": "c0f0896834b0e5d34f492013331e1fad00e07be8a9a71cea1e2cffd346c68d5c"
+      },
+      "rows_with_changed_cells": 21,
+      "changed_cells_by_column": {
+        "upper95_all_clusters__truth": 14,
+        "upper95_positive_sigma_denominator__truth": 17
+      },
+      "maximum_absolute_decimal_delta": "2E-16"
+    },
+    "paired_redesign.csv": {
+      "archived": {
+        "bytes": 3758,
+        "sha256": "9acb15c736812c152f1f8dea62e5be373020263377c023777113c04ea65c69bf"
+      },
+      "regenerated": {
+        "bytes": 3757,
+        "sha256": "942699f303394a789d0a5d9ef605d9d10cc1e27e1a8fe9917bd142219bcd58b2"
+      },
+      "rows_with_changed_cells": 3,
+      "changed_cells_by_column": {
+        "new_harm_upper95__truth": 3,
+        "one_sided_sign_p__truth": 1
+      },
+      "maximum_absolute_decimal_delta": "4E-17"
+    },
+    "policy_endpoints.csv": {
+      "archived": {
+        "bytes": 60866,
+        "sha256": "d3971001f27bf55354561eef209b3d9b29b7f54cd849bb87ef3eb03d8f1a8f53"
+      },
+      "regenerated": {
+        "bytes": 60854,
+        "sha256": "c0f0896834b0e5d34f492013331e1fad00e07be8a9a71cea1e2cffd346c68d5c"
+      },
+      "rows_with_changed_cells": 21,
+      "changed_cells_by_column": {
+        "upper95_all_clusters__truth": 14,
+        "upper95_positive_sigma_denominator__truth": 17
+      },
+      "maximum_absolute_decimal_delta": "2E-16"
+    }
+  },
+  "decision_labels_equal": true,
+  "integer_counts_equal": true,
+  "paper_overlay": {
+    "unrounded_numbers_json_entries_changed": 6,
+    "formatted_latex_numbers_equal": true,
+    "table_pairs_matched": 7,
+    "paper_number_check_rows_matched": 442
+  }
+}

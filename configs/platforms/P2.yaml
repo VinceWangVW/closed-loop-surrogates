@@ -1,0 +1,114 @@
+platform: P2
+frozen_sources:
+  admission_P2:
+    source: runs/e10/stage0/platforms/p2/admission/attempt01.json
+    historical_sha256: 9cf6f42f9d002d00279d6ed0ab60526322e2dec2a003337be4130f0701c7a335
+    frozen: configs/frozen/documents/runs/e10/stage0/platforms/p2/admission/attempt01.json
+    sha256: 9cf6f42f9d002d00279d6ed0ab60526322e2dec2a003337be4130f0701c7a335
+    fields:
+    - specification
+    - gain_old_sha256
+    - design_initial_sha256
+    - evaluation_initial_sha256
+    - mpc_evaluation_initial_sha256
+    - horizon
+    - divergence_steps
+    - initial_count
+    - mpc_initial_count
+  sigma_P2:
+    source: runs/e10/stage0/calibration/P2/decisions/sigma_bands.json
+    historical_sha256: bb752d50f69bbfa3081961713a3d530a0bca38e3475e088b1965dc09bb8a43c0
+    frozen: configs/frozen/documents/runs/e10/stage0/calibration/P2/decisions/sigma_bands.json
+    sha256: bb752d50f69bbfa3081961713a3d530a0bca38e3475e088b1965dc09bb8a43c0
+    fields:
+    - sigma2
+    - sigma3
+    - sigma4
+parameters:
+  admission_P2:
+    specification:
+      beta: 30.0
+      substeps: 16
+      points: 129
+      method: etdrk4
+      dt: 0.01
+      modes: 64
+      information_source: truth
+    gain_old_sha256: c1199b80b5129883ccc120d918207bf82c5eb0f774a0ff363b939ce8447f8e42
+    design_initial_sha256: af8b308b45efd4a03b1151c87185f0babf0248fc14f068ee4c256180e5eec88d
+    evaluation_initial_sha256: 2d1fc25b5e1c6eabc1d17f94ee12614d23e7cbd2a2b42f28985f919f3d589950
+    mpc_evaluation_initial_sha256: 7b85cf9c591770fa2f2135a4e07af20bf1ed8a538da42b0c83868b3317c0af6d
+    horizon: 50
+    divergence_steps: 400
+    initial_count: 256
+    mpc_initial_count: 64
+  sigma_P2:
+    sigma2: 0.009
+    sigma3: 0.027
+    sigma4: 0.081
+tiers:
+  LOG0: 0.0
+  LOG2: 0.009
+  LOG3: 0.027
+  LOG4: 0.081
+  EP3: 0.027
+  EP4: 0.081
+physical:
+  coordinate_dimension: 64
+  dt: 0.01
+  actuator_centers:
+  - 0.23
+  - 0.51
+  - 0.78
+  actuator_width: 0.05
+  coordinate_system: zero-Dirichlet sine modes
+  diagonal_Q: 1.0
+  diagonal_R: 2.0e-05
+  old_gain_sha256: c1199b80b5129883ccc120d918207bf82c5eb0f774a0ff363b939ce8447f8e42
+  old_gain_shape:
+  - 3
+  - 64
+  design_bank_sha256: af8b308b45efd4a03b1151c87185f0babf0248fc14f068ee4c256180e5eec88d
+  evaluation_bank_sha256: 2d1fc25b5e1c6eabc1d17f94ee12614d23e7cbd2a2b42f28985f919f3d589950
+  truth_references:
+    DPC:
+      path: runs/e10/stage0/platforms/p2/reference/old01/fixed5Q/dpc/summary_03.json
+      bytes: 7904
+      sha256: 5bf4d084009f1f589e93990590cd8584c6c56c70db6c26879c5bc4c010dd9b18
+  source_objects:
+  - path: runs/e10/stage0/platforms/p2/gates12/old01-fixed5Q.json
+    original_sha256: 579acb4b9d2370cb10a16fec1efa765f3cdbf83690f16bb1d73458cd31281e46
+    release_sha256: 579acb4b9d2370cb10a16fec1efa765f3cdbf83690f16bb1d73458cd31281e46
+  - path: runs/e10/stage0/platforms/p2/admission/attempt01.json
+    original_sha256: 9cf6f42f9d002d00279d6ed0ab60526322e2dec2a003337be4130f0701c7a335
+    release_sha256: 9cf6f42f9d002d00279d6ed0ab60526322e2dec2a003337be4130f0701c7a335
+  - path: runs/e5/W0c/canonical_design_v1/manifest.json
+    original_sha256: 6a5faf226521caed8e3072a85311ae417cd9a577ba91ad65138af63f3d783592
+    release_sha256: 6a5faf226521caed8e3072a85311ae417cd9a577ba91ad65138af63f3d783592
+  - path: runs/e5/W0c/canonical_design_v1/arrays.npz
+    original_sha256: b68358a1f1d4bb03a1607c7ede2bec225bdc83c3979d752c690e68af55b953e9
+    release_sha256: b68358a1f1d4bb03a1607c7ede2bec225bdc83c3979d752c690e68af55b953e9
+  - path: runs/e4/W3/beta_lock.json
+    original_sha256: 67d3b6db144b8b52ac82a1f7e76bc7d5b036f47d4c30eb8f12c17dfeda6dfd15
+    release_sha256: 0688877aecbacb76f1e4a8d0eeb24031ef55e81c043708ce04bf970118984b5a
+  - path: runs/e4/W3/online_handoff.json
+    original_sha256: 2e52d232200fce142c00e479d3e72ab6d9c3a5a7eccffff00f706d140175d746
+    release_sha256: 2e52d232200fce142c00e479d3e72ab6d9c3a5a7eccffff00f706d140175d746
+  - path: runs/e4/W3/calibration/r01/solver.json
+    original_sha256: 5ec80a4caf060f4593f3daccb72e680544bcc572be7a755eef71f90157a23774
+    release_sha256: 5ec80a4caf060f4593f3daccb72e680544bcc572be7a755eef71f90157a23774
+  - path: runs/e4/W3/calibration/r01/truth/references.json
+    original_sha256: 3166328c7b0b17817395ac959c6adbc4b5eab1b40284cae1dc63898ef99b3996
+    release_sha256: 3166328c7b0b17817395ac959c6adbc4b5eab1b40284cae1dc63898ef99b3996
+  - path: runs/e4/W3/calibration/r01/truth/truth_arrays.npz
+    original_sha256: cd2b7959a93801aef20206357d727e0d38bd92ee9f1a52738f49d985430bc747
+    release_sha256: cd2b7959a93801aef20206357d727e0d38bd92ee9f1a52738f49d985430bc747
+  source_code:
+    path: pde_control/platform.py
+    sha256: f0a6f047962b8bb949052215d1d605858a05b32368b1a21021cfd058e8d98d48
+  reaction: 48.0
+  incumbent_first_three_poles:
+  - 0.9
+  - 0.95
+  - 0.5
+  initial_covariance: diagonal proportional to ((pi*k)^2 + 9)^(-2), unit trace

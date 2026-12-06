@@ -1,0 +1,335 @@
+frozen_sources:
+  mpc_route:
+    source: docs/e10/preregistration/a100_mpc_reference_routes.json
+    historical_sha256: 8af6b7616418580c782817d953d52520a7491b95a0e785f7a018164f697fe8bc
+    frozen: configs/frozen/documents/docs/e10/preregistration/a100_mpc_reference_routes.json
+    sha256: 8af6b7616418580c782817d953d52520a7491b95a0e785f7a018164f697fe8bc
+    fields: null
+parameters:
+  mpc_route:
+    schema: e10-a100-mpc-reference-routes-v1
+    only_for_registered_compute_choice: A100-only
+    anchor_route: serial
+    P1_MPC: withdrawn
+    original_pro_references_retained: true
+    a100_only_registration_admitted: true
+    platforms:
+      P2:
+        admitted: true
+        matched_mpc_reference:
+          path: runs/e10/pilot/platforms/a100_anchor_mpc/p2/a100_summary_03.json
+          sha256: 874081e3efa35bdbc04ceefb26fe4af8f26b16b4620d4697ce14c8205cc121c0
+        original_pro_stage0_gate:
+          path: runs/e10/stage0/platforms/p2/gates12/old01-fixed5Q.json
+          sha256: 579acb4b9d2370cb10a16fec1efa765f3cdbf83690f16bb1d73458cd31281e46
+        original_pro_mpc_reference:
+          path: runs/e10/stage0/platforms/p2/reference/old01/fixed5Q/mpc/summary_03.json
+          sha256: 997b4edc09351442107ccb4f547c7bec3891cadb18406eaa96218d459fb0440d
+        shared_dpc_reference:
+          path: runs/e10/stage0/platforms/p2/reference/old01/fixed5Q/dpc/summary_03.json
+          sha256: 5bf4d084009f1f589e93990590cd8584c6c56c70db6c26879c5bc4c010dd9b18
+        gate1:
+          status: passed
+          passed: true
+          improvement_space_threshold: 0.3
+          historical_p2_exemption: true
+          improvement_space_truth:
+            MPC: 0.07218963315410779
+            DPC: 0.17986536656269944
+        gate2:
+          passed: true
+          seed_count: 3
+          relative_range: 0.000228089415187573
+          best_seed: 2976655823376914275
+          best_cost: 3.1581642825645915
+          pro_best_seed: 2976655823376914275
+          pro_best_cost: 3.1580160625814115
+        gate3_reference_reclassification:
+          scope: Existing accepted endpoints reclassified on the A100 reference without
+            new fits
+          endpoint_source:
+            device: rtx-pro6000
+            binding:
+              path: runs/e10/stage0/platforms/p2/positive/fno/recipe01/gate3_verdict.json
+              sha256: a4bbcebd3c9c13de83f65bf7e3281f5847f3aedea2dc0b4195fe96131bda5552
+          native_a100_endpoints: false
+          near_optimal: 8
+          required: 7
+          passed: true
+          rows:
+          - receipt:
+              path: runs/e10/stage0/platforms/p2/positive/fno/recipe01/unit00/mpc.json
+              sha256: 1a56a5ef0701740c9f1ff1e8cafa165aefeac5a188cc28deba73405e49504c47
+            data_identity: P2/STD/sigma0/000
+            design_failed: false
+            retained_near_optimal: true
+          - receipt:
+              path: runs/e10/stage0/platforms/p2/positive/fno/recipe01/unit01/mpc.json
+              sha256: 15ae1a2da5a71f88c09ec6aeb0acaa8cb75b615382091d3bc90388fe80b1274b
+            data_identity: P2/STD/sigma0/001
+            design_failed: false
+            retained_near_optimal: true
+          - receipt:
+              path: runs/e10/stage0/platforms/p2/positive/fno/recipe01/unit02/mpc.json
+              sha256: 6164f887dd96dba95743b612a5e9a1c5fcfd28391f2118a03d4305cd1cd3b6de
+            data_identity: P2/STD/sigma0/002
+            design_failed: false
+            retained_near_optimal: true
+          - receipt:
+              path: runs/e10/stage0/platforms/p2/positive/fno/recipe01/unit03/mpc.json
+              sha256: 08a34d2b54165c47d7c19086ada0fa2c45d9d934bc8c7c55801f3e8cba969a84
+            data_identity: P2/STD/sigma0/003
+            design_failed: false
+            retained_near_optimal: true
+          - receipt:
+              path: runs/e10/stage0/platforms/p2/positive/fno/recipe01/unit04/mpc.json
+              sha256: eca1816b888f58a2cbe4ccb88e8308d30f438503fac4532425d379e5d3b638f0
+            data_identity: P2/STD/sigma0/004
+            design_failed: false
+            retained_near_optimal: true
+          - receipt:
+              path: runs/e10/stage0/platforms/p2/positive/fno/recipe01/unit05/mpc.json
+              sha256: efb6c128325daa1761aacdd7c49d0f2687b02d1ec1f851c40acc9422b47576d3
+            data_identity: P2/STD/sigma0/005
+            design_failed: false
+            retained_near_optimal: true
+          - receipt:
+              path: runs/e10/stage0/platforms/p2/positive/fno/recipe01/unit06/mpc.json
+              sha256: 957e014cdb928a0d23353270b2f115c43740ed55bf68a3751fc5f2a8264a1c56
+            data_identity: P2/STD/sigma0/006
+            design_failed: false
+            retained_near_optimal: true
+          - receipt:
+              path: runs/e10/stage0/platforms/p2/positive/fno/recipe01/unit07/mpc.json
+              sha256: 907da93da3782f26cf26057cd09eaecf495d040c90192abac01e9d7c230032b8
+            data_identity: P2/STD/sigma0/007
+            design_failed: false
+            retained_near_optimal: true
+        public_reference_mpc64:
+          method: DPC
+          best_cost: 2.8905302223591125
+          initial_count: 64
+          costs_by_method:
+            MPC: 3.1581642825645915
+            DPC: 2.8905302223591125
+        original_best_seed_cross_device:
+          path: runs/e10/pilot/platforms/a100_anchor_mpc/p2/full.json
+          sha256: 24c6b6e6ae0da95ecc98010862c59d95436b40661b7ab6e868e049a3b12ecff3
+        gate3_native_a100_positive_control:
+          scope: P2 FNO native A100 MPC using the original eight stage-0 standard
+            fits
+          native_a100_endpoints: true
+          paired_units: 8
+          near_optimal: 8
+          required: 7
+          passed: true
+          protected_finite: 8
+          unprotected_finite: 8
+          endpoint_source:
+            device: a100
+            binding:
+              path: runs/e10/stage0/stage2_native_a100/p2/fno_mpc/gate3_verdict.json
+              sha256: f7bf5ecb5026670beedc1315c2e5487ed5b0ef1d73f55a77df4f5afd5faf0bf0
+              bytes: 6793
+      P3:
+        admitted: true
+        matched_mpc_reference:
+          path: runs/e10/pilot/platforms/a100_anchor_mpc/p3/a100_summary_03.json
+          sha256: 3c82bffacfb91afb38b0c5b4e082b161db1a4e3b512df0a92db55f7fff9550c4
+        original_pro_stage0_gate:
+          path: runs/e10/stage0/platforms/p3/gates12/old02-fixed5Q.json
+          sha256: 6eb5faca7beead933bcd9b147f60adbe7b2e021dbd995511bd1aed8fe1828cf0
+        original_pro_mpc_reference:
+          path: runs/e10/stage0/platforms/p3/reference/old02/fixed5Q/mpc/summary_03.json
+          sha256: 3615d8010ef3a862b546299a9fd6908e88b2e6453ab7d84db783ca71586073ca
+        shared_dpc_reference:
+          path: runs/e10/stage0/platforms/p3/reference/old02/fixed5Q/dpc/summary_03.json
+          sha256: a038f9f072f074df470e00a300f003df168189b1e3e444b6706673213648abae
+        gate1:
+          status: passed
+          passed: true
+          improvement_space_threshold: 0.3
+          historical_p2_exemption: false
+          improvement_space_truth:
+            MPC: 0.5574653383561504
+            DPC: 0.6605654830809378
+        gate2:
+          passed: true
+          seed_count: 3
+          relative_range: 4.089965500667904e-07
+          best_seed: 2979965239679474831
+          best_cost: 2.12667173648527
+          pro_best_seed: 2979965239679474831
+          pro_best_cost: 2.1266717522937224
+        gate3_reference_reclassification:
+          scope: Existing accepted endpoints reclassified on the A100 reference without
+            new fits
+          endpoint_source:
+            device: a100
+            binding:
+              path: runs/e10/stage0/review_reduction/mpc_long_cross_device_comparison.json
+              sha256: 633f49845252025413061d9c50dd9101e03233624f27d01a8af0ecc53a12efb5
+          native_a100_endpoints: true
+          near_optimal: 8
+          required: 7
+          passed: true
+          rows:
+          - receipt:
+              path: runs/e10/stage0/review_m1/platforms/p3/positive/fno/recipe01/unit00/mpc.json
+              sha256: 10c1697d5689451b451a61690601190ed47a636c0d816fedb614cf849a338ee2
+            data_identity: P3/STD/sigma0/000
+            design_failed: false
+            retained_near_optimal: true
+          - receipt:
+              path: runs/e10/stage0/review_m1/platforms/p3/positive/fno/recipe01/unit01/mpc.json
+              sha256: d4e9b718b85ae4cb7f2631d44e006b403eb773a49f3e4b1b37f4bd10abba90dd
+            data_identity: P3/STD/sigma0/001
+            design_failed: false
+            retained_near_optimal: true
+          - receipt:
+              path: runs/e10/stage0/review_m1/platforms/p3/positive/fno/recipe01/unit02/mpc.json
+              sha256: a2980fb445365fc2a24e7570d47e938eb9bdb86e63a930cfd168ddb936ac3af0
+            data_identity: P3/STD/sigma0/002
+            design_failed: false
+            retained_near_optimal: true
+          - receipt:
+              path: runs/e10/stage0/review_m1/platforms/p3/positive/fno/recipe01/unit03/mpc.json
+              sha256: fac23051c5ec85a38c4133aabfe3d35bc8fd370704adb50039b435af62132fc1
+            data_identity: P3/STD/sigma0/003
+            design_failed: false
+            retained_near_optimal: true
+          - receipt:
+              path: runs/e10/stage0/review_m1/platforms/p3/positive/fno/recipe01/unit04/mpc.json
+              sha256: 1f4dc41f536edd7d76b0af53c353081f13491e0d253719c99c6fc9a8ef6d837b
+            data_identity: P3/STD/sigma0/004
+            design_failed: false
+            retained_near_optimal: true
+          - receipt:
+              path: runs/e10/stage0/review_m1/platforms/p3/positive/fno/recipe01/unit05/mpc.json
+              sha256: fc431992177cb6312da4f492697a02f7640f776ef7fa5aa337688cb1c3f37a1d
+            data_identity: P3/STD/sigma0/005
+            design_failed: false
+            retained_near_optimal: true
+          - receipt:
+              path: runs/e10/stage0/review_m1/platforms/p3/positive/fno/recipe01/unit06/mpc.json
+              sha256: 63b060a16a6ffc4cd1b8590b46b6d3ee5d78ab4b31ec19f9ce7d85e84006e035
+            data_identity: P3/STD/sigma0/006
+            design_failed: false
+            retained_near_optimal: true
+          - receipt:
+              path: runs/e10/stage0/review_m1/platforms/p3/positive/fno/recipe01/unit07/mpc.json
+              sha256: 374bdf36748d6d6d56fea58658b5a896766cfb4e8490d9b283298492826a25f8
+            data_identity: P3/STD/sigma0/007
+            design_failed: false
+            retained_near_optimal: true
+        public_reference_mpc64:
+          method: DPC
+          best_cost: 2.0766761019092455
+          initial_count: 64
+          costs_by_method:
+            MPC: 2.12667173648527
+            DPC: 2.0766761019092455
+        original_best_seed_cross_device:
+          path: runs/e10/pilot/platforms/a100_anchor_mpc/p3/full.json
+          sha256: f89dca8c2a0a77ec69f6bceeb9595a99f0645260d08f0be49ed559727153d350
+      P4:
+        admitted: true
+        matched_mpc_reference:
+          path: runs/e10/pilot/platforms/a100_anchor_mpc/p4/a100_summary_03.json
+          sha256: bdc1013d61c4605ac01b6ca4916b217b57ee71ae833834ad59c75da90206a33e
+        original_pro_stage0_gate:
+          path: runs/e10/stage0/platforms/p4/gates12/old02-fixed5Q.json
+          sha256: 9bdb2e73c67f102a3afce8b305a3503d613d4d8a688e37338dbaabf6c4c57270
+        original_pro_mpc_reference:
+          path: runs/e10/stage0/platforms/p4/reference/old02/fixed5Q/mpc/summary_03.json
+          sha256: 820a6adb8a21c3ea2404a497e6ef0e79633183424caf8d3f9fed0fa972160bcc
+        shared_dpc_reference:
+          path: runs/e10/stage0/platforms/p4/reference/old02/fixed5Q/dpc/summary_03.json
+          sha256: 719a2c9d82a7bb33633001f44cd2bb6fea83177833b7467db073645c42c447b9
+        gate1:
+          status: passed
+          passed: true
+          improvement_space_threshold: 0.3
+          historical_p2_exemption: false
+          improvement_space_truth:
+            MPC: 0.5840678771911897
+            DPC: 0.6231088376502557
+        gate2:
+          passed: true
+          seed_count: 3
+          relative_range: 2.9080358493378756e-07
+          best_seed: 2974250922942562461
+          best_cost: 3.401425621081862
+          pro_best_seed: 2974250922942562461
+          pro_best_cost: 3.401425620163516
+        gate3_reference_reclassification:
+          scope: Existing accepted endpoints reclassified on the A100 reference without
+            new fits
+          endpoint_source:
+            device: rtx-pro6000
+            binding:
+              path: runs/e10/stage0/platforms/p4/positive/fno/recipe01/gate3_verdict.json
+              sha256: 46f3a7a8e04f6ca5031018c0f198e534b84c6135a4d0ae3f4eec521aa9cb0238
+          native_a100_endpoints: false
+          near_optimal: 8
+          required: 7
+          passed: true
+          rows:
+          - receipt:
+              path: runs/e10/stage0/platforms/p4/positive/fno/recipe01/unit00/mpc.json
+              sha256: bdaa6c3971286cf6ad490a93616826ab9149b90d35c87d8cbb261b7634cb2b28
+            data_identity: P4/STD/sigma0/000
+            design_failed: false
+            retained_near_optimal: true
+          - receipt:
+              path: runs/e10/stage0/platforms/p4/positive/fno/recipe01/unit01/mpc.json
+              sha256: b546004b9f3e9f624c540a6e457c8d67d8ffe3e0a4baa0ae0142b3b3c511d194
+            data_identity: P4/STD/sigma0/001
+            design_failed: false
+            retained_near_optimal: true
+          - receipt:
+              path: runs/e10/stage0/platforms/p4/positive/fno/recipe01/unit02/mpc.json
+              sha256: f112e5dd2e2bb8e81a9b93eb07242ef3b7048c5ed5e2d14fe1c44f34ba90f7d6
+            data_identity: P4/STD/sigma0/002
+            design_failed: false
+            retained_near_optimal: true
+          - receipt:
+              path: runs/e10/stage0/platforms/p4/positive/fno/recipe01/unit03/mpc.json
+              sha256: 1b0204ec75b1febbe391faff72f0c8da01ffb73ef33e763225588a944c6eb493
+            data_identity: P4/STD/sigma0/003
+            design_failed: false
+            retained_near_optimal: true
+          - receipt:
+              path: runs/e10/stage0/platforms/p4/positive/fno/recipe01/unit04/mpc.json
+              sha256: 7b03fc9ccc81a4cee06df13f65eb8b31e09a9cc6e7f58a17a1d697f3f028644a
+            data_identity: P4/STD/sigma0/004
+            design_failed: false
+            retained_near_optimal: true
+          - receipt:
+              path: runs/e10/stage0/platforms/p4/positive/fno/recipe01/unit05/mpc.json
+              sha256: abfcac82d3c67d28069668c6880b5641f8217b5c7098c3059f65e950f4467db4
+            data_identity: P4/STD/sigma0/005
+            design_failed: false
+            retained_near_optimal: true
+          - receipt:
+              path: runs/e10/stage0/platforms/p4/positive/fno/recipe01/unit06/mpc.json
+              sha256: becba6835f9ff96dd6e2249aaa10c55ce6d8593b9b5c4f57635a19823305916b
+            data_identity: P4/STD/sigma0/006
+            design_failed: false
+            retained_near_optimal: true
+          - receipt:
+              path: runs/e10/stage0/platforms/p4/positive/fno/recipe01/unit07/mpc.json
+              sha256: 3fa1a0af9ec2979a3ab8995d787bfedff42fce32c7419f99c8748bb6cdee1a83
+            data_identity: P4/STD/sigma0/007
+            design_failed: false
+            retained_near_optimal: true
+        public_reference_mpc64:
+          method: DPC
+          best_cost: 3.329175113842278
+          initial_count: 64
+          costs_by_method:
+            MPC: 3.401425621081862
+            DPC: 3.329175113842278
+        original_best_seed_cross_device:
+          path: runs/e10/pilot/platforms/a100_anchor_mpc/p4/full.json
+          sha256: 519f4333a9a823193f7461852a2d82fda624d65b84fe5db103a37ba56fa7d461

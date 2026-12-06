@@ -1,0 +1,6 @@
+pytest
+PyYAML
+pypdf
+pypdfium2
+nbclient
+ipykernel

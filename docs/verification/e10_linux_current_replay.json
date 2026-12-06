@@ -1,0 +1,365 @@
+{
+  "scope": "Fresh execution of the release CLI inside an offline local Linux x86_64 virtual machine.",
+  "hardware_and_boot": {
+    "host_system": "Darwin",
+    "host_machine": "arm64",
+    "accelerator": "QEMU TCG software emulation",
+    "cpu_model": "max",
+    "vcpu_count": 3,
+    "memory_mib": 1792,
+    "guest_network": "disabled",
+    "guest_userspace": "Ubuntu Base 24.04.5 amd64",
+    "guest_kernel_distribution": "Alpine netboot virt",
+    "qemu_version": "QEMU emulator version 11.0.2",
+    "emulator_binary_sha256": "9055448a20d4696e0edeea2d5ddd2227efa1d0740417409f6c5a35487b63211e",
+    "emulator_package": "qemu-portable-darwin-arm64",
+    "emulator_package_sha512_sri": "sha512-RaaT8SLj7L7zOMddSs1yt7ROucdnNk/hS2TX7htOE38Mq3yipSB5xVN0Ti6bddcHRDKwfTkUGHr7ro9z9Nf4UA==",
+    "emulator_package_version": "0.2.0"
+  },
+  "commit": "9573347e24ee4f100c957a8ad835fd9c7dd72a70",
+  "release_intake_manifest_sha256": "95fb2f858531342a5c3463d864f506d515f06df0f4967ecca3485f48746f3db2",
+  "launch_inputs": {
+    "release-9573347.tar": {
+      "bytes": 47564800,
+      "sha256": "bcfa000829e046f7beab3d52dd2c60b011be955209e813b4f1a824add8f3d74b"
+    },
+    "ubuntu.tgz": {
+      "bytes": 30028293,
+      "sha256": "e77b6f10c2590cef872b33ee9f635a0e3fd1f57fb074c0e52b5c7f56147a0c86"
+    },
+    "python.tgz": {
+      "bytes": 67368051,
+      "sha256": "a73ba777b5d55ca89edef709e6b8521e3f3d4289581f174c8699adfb608d09d6"
+    },
+    "vmlinuz-virt": {
+      "bytes": 11838464,
+      "sha256": "8ce908a8cb28d55adcacacf8a16609fa400e07a8826f0084ae5b13b8cb91b9ab"
+    },
+    "numpy-2.3.2-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl": {
+      "bytes": 16641317,
+      "sha256": "8145dd6d10df13c559d1e4314df29695613575183fa2e2d11fac4c208c8a1f73"
+    },
+    "scipy-1.16.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl": {
+      "bytes": 35162637,
+      "sha256": "f965bbf3235b01c776115ab18f092a95aa74c271a52577bcb0563e85738fd618"
+    },
+    "e10-initramfs.cpio.gz": {
+      "bytes": 185855171,
+      "sha256": "55ddb0bcac32588385e5b4e14d2f8d95371c1c5a150f068f6a7f2d0783f316de"
+    }
+  },
+  "guest_metadata": {
+    "cpus": 3,
+    "kernel": "6.12.115-0-virt",
+    "libc": [
+      "glibc",
+      "2.39"
+    ],
+    "machine": "x86_64",
+    "numpy": "2.3.2",
+    "python": "3.12.3",
+    "scipy": "1.16.1",
+    "system": "Linux",
+    "thread_environment": {
+      "CUDA_VISIBLE_DEVICES": "",
+      "MKL_NUM_THREADS": "3",
+      "OMP_NUM_THREADS": "3",
+      "OPENBLAS_NUM_THREADS": "3",
+      "PYTHONHASHSEED": "0",
+      "VECLIB_MAXIMUM_THREADS": "3"
+    }
+  },
+  "routes": {
+    "e10": {
+      "cli_exit_code": 0,
+      "verification": {
+        "cohort": "e10",
+        "elapsed_seconds": 943.402,
+        "files": 26,
+        "matched": 26,
+        "mismatches": []
+      },
+      "verified_outputs": [
+        "A/decisions.csv",
+        "A/measures.csv",
+        "A/units.csv",
+        "A_readout.txt",
+        "B/measures.csv",
+        "B/units.csv",
+        "B_readout.txt",
+        "C/decisions.csv",
+        "C/measures.csv",
+        "C/units.csv",
+        "C_readout.txt",
+        "claim_status.csv",
+        "descriptive/design_failure_counts.csv",
+        "descriptive/endpoints_descriptive.csv",
+        "descriptive/gate_rules_descriptive.csv",
+        "descriptive/lstd_invalidity.csv",
+        "descriptive/lstd_unet_sensitivity.csv",
+        "descriptive/rank_and_lcons.csv",
+        "descriptive/released_cost_pairs.csv",
+        "descriptive/stage0_pessimism_frontier.csv",
+        "figures_data/budget_pairs.csv",
+        "figures_data/dose_outcomes.csv",
+        "figures_data/mechanism_interventions.csv",
+        "figures_data/natural_outcomes.csv",
+        "practitioner_note.txt",
+        "report.txt"
+      ],
+      "observed_outputs": {
+        "A/decisions.csv": {
+          "bytes": 136428,
+          "sha256": "0cc6d8e3d0dd88bfbcf391d076db5385b566f3a6f0c59b20219c112eea087f03"
+        },
+        "A/measures.csv": {
+          "bytes": 899245,
+          "sha256": "b08b094c3fb7ee694494863870e91f77e96fa22ec199a4045eac442327d3b1a0"
+        },
+        "A/units.csv": {
+          "bytes": 1818513,
+          "sha256": "07a9f36def799ed901bff2600d1dd7c0b166d7d9bb714fd7f31fc6b949fa5480"
+        },
+        "A_readout.txt": {
+          "bytes": 1517,
+          "sha256": "8f07f18ba9202f4bd2b65ec40a732b8137efca569cb3accbdda9619a0aa3ab16"
+        },
+        "B/measures.csv": {
+          "bytes": 189468,
+          "sha256": "fb1d67fbb90fb7c64c2f6f6e727e4a92a339a7eb261c4d4f4a82826bb1f97e36"
+        },
+        "B/units.csv": {
+          "bytes": 502530,
+          "sha256": "5060d885069b33a9e0b9878299b1700391bcadc7e0ddf3964d2414f0dbd1af9c"
+        },
+        "B_readout.txt": {
+          "bytes": 2332,
+          "sha256": "62cb5348976a9384bc282b0062320adcadcf2030f7eb8d9d87cb99e14758a7f7"
+        },
+        "C/decisions.csv": {
+          "bytes": 65252,
+          "sha256": "6bc5c18db2a50f358fc5449f16a11763addc05c2a6225fe200ffc2095c46c666"
+        },
+        "C/measures.csv": {
+          "bytes": 140175,
+          "sha256": "92845b0cc27ac8c7afd279d064988da866bb44d6416558da6ee66cfe16f3e1f5"
+        },
+        "C/units.csv": {
+          "bytes": 445857,
+          "sha256": "775c8b2c9e5a5cc70a67f53dbe5b6d3575a1a244dec46bc25b79a3eafa09d2ba"
+        },
+        "C_readout.txt": {
+          "bytes": 2670,
+          "sha256": "319b40dd8a7aefb218d629e3bf3ed5cb76f954568589c85980ca1677a4a1163b"
+        },
+        "claim_status.csv": {
+          "bytes": 76019,
+          "sha256": "87ab8b8cc8f1d1c89f7511aa5784ca7851bd4575632d60c7bc7a0793466bb6c9"
+        },
+        "descriptive/design_failure_counts.csv": {
+          "bytes": 9043,
+          "sha256": "aacca8d2e63995a620c246a0b5613951c59677f68129e3ade1f8f0a2cddd74fc"
+        },
+        "descriptive/endpoints_descriptive.csv": {
+          "bytes": 740183,
+          "sha256": "32f44078259531873911162ee15a90e967f5c5b132d8943da60410094b484254"
+        },
+        "descriptive/gate_rules_descriptive.csv": {
+          "bytes": 42202,
+          "sha256": "07e5a52117b6be0f3b774180944ba20c4c28e09232e8c6b375464b1f3bd8bb2a"
+        },
+        "descriptive/lstd_invalidity.csv": {
+          "bytes": 1204,
+          "sha256": "858e9f0fc5fecb4d315eb97f334a7db2d2a8bf4459307b53260f7c9b11017b8c"
+        },
+        "descriptive/lstd_unet_sensitivity.csv": {
+          "bytes": 377,
+          "sha256": "7b764a7d089c93de266b447cb306b5e7d35c9466db0e73b21eab3cbc64d71ed6"
+        },
+        "descriptive/rank_and_lcons.csv": {
+          "bytes": 614,
+          "sha256": "ffb5a3ceef73d602ac8c875a52b1bfc4cdb548057fd3fee2ce04e449c34e3aac"
+        },
+        "descriptive/released_cost_pairs.csv": {
+          "bytes": 2048,
+          "sha256": "d1c0ca4e449a92f7e41df937a334f06700623c6bde241f5c1eddd79c9ad1d533"
+        },
+        "descriptive/stage0_pessimism_frontier.csv": {
+          "bytes": 732,
+          "sha256": "3b962c4f0446c1883bd4a4de47a30f5fd94b2baa49586980fccee2bdff7649e2"
+        },
+        "figures_data/budget_pairs.csv": {
+          "bytes": 2706,
+          "sha256": "b7f6374225456790bc0e5237aa48b4e51688161e5719c4978d61d62554834946"
+        },
+        "figures_data/dose_outcomes.csv": {
+          "bytes": 28452,
+          "sha256": "eed2456dfdf3cd440f22c5f8d31114a78c4e302c2bc5ee5ed2445925f2099ebb"
+        },
+        "figures_data/mechanism_interventions.csv": {
+          "bytes": 33697,
+          "sha256": "19f3ad5cef6ad4b06c0bbb6a3276cdf0c8e11bfbaf55b53a6a9aeedf92d8f7ae"
+        },
+        "figures_data/natural_outcomes.csv": {
+          "bytes": 91788,
+          "sha256": "73554f712ff3e009324affc92e98da1de3398d83e8da52600a60dc7ebe26c643"
+        },
+        "practitioner_note.txt": {
+          "bytes": 286,
+          "sha256": "4a7b4a7e6cc873f21328611435a7c2a4529826052c4efe1b6e2b979d96c721c3"
+        },
+        "report.txt": {
+          "bytes": 2152,
+          "sha256": "8e39700fd965da2d752d7f9c7d11aa09a3bceb5f2af7d5ab07f7276365621c06"
+        }
+      }
+    },
+    "e10-mpc": {
+      "cli_exit_code": 0,
+      "verification": {
+        "cohort": "e10-mpc",
+        "elapsed_seconds": 29.567,
+        "files": 26,
+        "matched": 26,
+        "mismatches": []
+      },
+      "verified_outputs": [
+        "A/decisions.csv",
+        "A/measures.csv",
+        "A/units.csv",
+        "A_readout.txt",
+        "B/measures.csv",
+        "B/units.csv",
+        "B_readout.txt",
+        "C/decisions.csv",
+        "C/measures.csv",
+        "C/units.csv",
+        "C_readout.txt",
+        "claim_status.csv",
+        "descriptive/design_failure_counts.csv",
+        "descriptive/endpoints_descriptive.csv",
+        "descriptive/gate_rules_descriptive.csv",
+        "descriptive/lstd_invalidity.csv",
+        "descriptive/lstd_unet_sensitivity.csv",
+        "descriptive/rank_and_lcons.csv",
+        "descriptive/released_cost_pairs.csv",
+        "descriptive/stage0_pessimism_frontier.csv",
+        "figures_data/budget_pairs.csv",
+        "figures_data/dose_outcomes.csv",
+        "figures_data/mechanism_interventions.csv",
+        "figures_data/natural_outcomes.csv",
+        "practitioner_note.txt",
+        "report.txt"
+      ],
+      "observed_outputs": {
+        "A/decisions.csv": {
+          "bytes": 10589,
+          "sha256": "b35feed44ea7c475441cb8134d602bec17422aa252156807b0a4105fe82cabf4"
+        },
+        "A/measures.csv": {
+          "bytes": 60998,
+          "sha256": "c2c36386d5c29ef91d3f1921bee6f1e88d0bcea59f9bee008b72a726663aba9d"
+        },
+        "A/units.csv": {
+          "bytes": 134131,
+          "sha256": "a1c229330cccad327f453bd5d3307e5a8b1f3c2fb4804d8dc68918526cd5fc95"
+        },
+        "A_readout.txt": {
+          "bytes": 296,
+          "sha256": "2e6f51de520447d3e1efa86082dc6f2715ea3b09445c12333d559f6f7fd1a47c"
+        },
+        "B/measures.csv": {
+          "bytes": 24288,
+          "sha256": "c8cfdfb4b4391388b25dd96b94b902b378ffd8606e61f632090baa66c41f4ea4"
+        },
+        "B/units.csv": {
+          "bytes": 71098,
+          "sha256": "d73a4ffaa53e36a10da6bb921530c9c0ceafda64557e2c891b4745a005daba52"
+        },
+        "B_readout.txt": {
+          "bytes": 148,
+          "sha256": "2ee2868dc834971e43397fa39037883dac09d96c184474aad7b32634d9019512"
+        },
+        "C/decisions.csv": {
+          "bytes": 88,
+          "sha256": "dd792fe0b730a0e3c7012e6a0d5a621cda46fa33f3c70600e0b485b6bae80964"
+        },
+        "C/measures.csv": {
+          "bytes": 99,
+          "sha256": "fd8c70bd7d8728e2943a34df814489176ea91dc96980c0843bd548220b4f9a40"
+        },
+        "C/units.csv": {
+          "bytes": 99,
+          "sha256": "fd8c70bd7d8728e2943a34df814489176ea91dc96980c0843bd548220b4f9a40"
+        },
+        "C_readout.txt": {
+          "bytes": 46,
+          "sha256": "f77496e96d9370c8f66c0582eee9e2a01d95eefe7e9953b0feaa8e6997435b2e"
+        },
+        "claim_status.csv": {
+          "bytes": 10115,
+          "sha256": "a2bab13f9439676c8719e7b7579e77662680ac30ec9651dc284ce1b11c9c15da"
+        },
+        "descriptive/design_failure_counts.csv": {
+          "bytes": 756,
+          "sha256": "2f2e647c0a077c6963a151e3c5677ad1ddb2252132c46bc1bc828b2aab822405"
+        },
+        "descriptive/endpoints_descriptive.csv": {
+          "bytes": 51077,
+          "sha256": "ae0e01877c9a5b61cedbbcb3d8d1e6365631dcb77355fed9efeecb54c735fd65"
+        },
+        "descriptive/gate_rules_descriptive.csv": {
+          "bytes": 3648,
+          "sha256": "7277c0bea17fa93802d7d7102bcb6147d8b908d1d1995155abe44dd67cc4a2b4"
+        },
+        "descriptive/lstd_invalidity.csv": {
+          "bytes": 44,
+          "sha256": "b08694828239145176ad3a33c02c1255a43b0d80ee46cb063dd992444671e2ce"
+        },
+        "descriptive/lstd_unet_sensitivity.csv": {
+          "bytes": 156,
+          "sha256": "407048810f70a656819e856cc6645346735bcebee45fe0b98d71724d31e73343"
+        },
+        "descriptive/rank_and_lcons.csv": {
+          "bytes": 20,
+          "sha256": "34283e82ab65fb53d4731d2602927894cb762870fc9523a5080f9b870625213a"
+        },
+        "descriptive/released_cost_pairs.csv": {
+          "bytes": 588,
+          "sha256": "44ed1255d96149d18fc40687f20ce26aab14d28a2a0a044d95e3c46e7f9df9a2"
+        },
+        "descriptive/stage0_pessimism_frontier.csv": {
+          "bytes": 732,
+          "sha256": "3b962c4f0446c1883bd4a4de47a30f5fd94b2baa49586980fccee2bdff7649e2"
+        },
+        "figures_data/budget_pairs.csv": {
+          "bytes": 61,
+          "sha256": "c5a4e148d007f7e4dd24161e50fcfe8e84e6056d3e97f400742ecba483b649cb"
+        },
+        "figures_data/dose_outcomes.csv": {
+          "bytes": 62,
+          "sha256": "3c8fdb29abcd7d8b945c512f809c19e4d5cf4190dbe936bbbb87ccbe75eb2e25"
+        },
+        "figures_data/mechanism_interventions.csv": {
+          "bytes": 57,
+          "sha256": "cbaa23d250be8bde907d7c1b94be0644eba5ac5707358e60960092283da5a557"
+        },
+        "figures_data/natural_outcomes.csv": {
+          "bytes": 5641,
+          "sha256": "6e1842ad6ad8946c9842b7e4424efb6e0b281a2e708ece0b0e47567f466f323c"
+        },
+        "practitioner_note.txt": {
+          "bytes": 287,
+          "sha256": "d73cac88a4adcca5af393444266d76cf1f3b41ca895435d6e8e0eab648910573"
+        },
+        "report.txt": {
+          "bytes": 926,
+          "sha256": "414e9b86f9f5dce7790221ea0b3b1ec5a845bc1bd83af53fa65737ebe492be60"
+        }
+      }
+    }
+  },
+  "serial_log_sha256": "a0a1c18452904d33451fb445314c2758ff1632649f94e4035377d73c2205178c",
+  "original_receipt_sha256": "9792fceb7e98c0244f91eb9244c390c33dbbf8bc3eb126253a9fcebe9cf2f656",
+  "candidate_binding_sha256": "ba5763b75d0d5a53f737249ea9471da588416d8ee6795a9105f3657994cff135"
+}

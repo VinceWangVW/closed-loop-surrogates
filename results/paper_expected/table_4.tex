@@ -1,0 +1,25 @@
+\begingroup
+\setlength{\tabcolsep}{3pt}
+\par
+\begin{longtable}{@{}p{\dimexpr0.12\linewidth-2\tabcolsep\relax}p{\dimexpr0.42\linewidth-2\tabcolsep\relax}p{\dimexpr0.46\linewidth-2\tabcolsep\relax}@{}}
+\hline
+Claim & Description & Observed verdict \\
+\hline
+\endhead
+C1.1 & Response agreement at the queries predicts near-optimal control (BA \ensuremath{\geq} .8). DPC also uses on-graph state-part error on P2--P4. On P2--P4, FNO MPC uses response agreement and on-graph state-part error. & DPC: P1 pass; P2 fail; P3 pass; P4 pass. MPC (FNO): P2 pass; P3 pass; P4 pass. \\
+C1.2 & Directional contrast: repair only the action response versus repair only the on-graph prediction & P1 DeepONet pass; P1 FNO pass; P2 inconclusive; P3 fail; P4 fail. \\
+C1.3 & Excitation, coverage and contamination drive response and outcome & Excitation: P1 pass; P2 inconclusive; P3 pass; P4 inconclusive. Coverage: P1 pass; P2 inconclusive; P3 pass; P4 inconclusive. Contamination: fail. \\
+C2.1 & Open-loop error is insensitive to the action response & P1: pass; across tiers: fail. \\
+C2.2 & The preregistered readout identifies harm better than practice checks & fail \\
+C2.3 & Transfer of a frozen readout threshold & fail (32 of 96 clusters had harmful deployments) \\
+C3.1 & LR deployed under the preregistered readout is safe and beats practice & fail \\
+C3.2 & Short excited episodes improve DPC dose-dependently; a 10\% share beats doubling logs & Dose: P1 pass; P2 pass; P3 pass; P4 pass. Doubling: fail, p=0.135. \\
+C2.2'a & The gate admits fewer harmful designs than ten matched checks per method. Each comparison requires at least 5 non-tied clusters, one-sided p < 0.05, and excess harms of at least 5\% of harmful designs in the comparator scope. The pooled method requires complete outcomes, at least 10 harmful models and 50\% safe release. & LR pass. DPC pass. Comparator checks 20/20. \\
+C2.2'b & On excited DPC, kappa at least 0.31 predicts near-optimality. Point BA is at least 0.8 with complete observations and 10 or more per class. Abstentions count as negative predictions. & P1 pass; P2 fail; P3 pass; P4 pass \\
+C2.3' & LR under the gate has a one-sided upper harm bound at most 5\%. Require no unknown harm outcomes, at least 10 naturally harmful excited clusters, and at least 50\% release of safe valid LR. & pass. 1 of 240 harmful, including 0 routine harms in the numerator. Upper bound 1.96\%. Safe release 431/540. Naturally harmful excited clusters 98. Unknown outcomes 0. \\
+C3.1' & Cluster harm upper bound at most 5\%. Corrected LR deploys at least 50\% of excited candidate models. Require zero unknown correction outcomes. Compare with always LR, always DPC and the incumbent in both the full and excited cohorts. All 6 paired intervals must be complete and below zero. & pass. Unknown corrected harm outcomes 0. \\
+C3.3' & Redesign improves DPC by PDE and family among eligible excited pairs. Complete finite pairs, at least 5 non-ties and one-sided sign p < 0.05. & 11 of 12 cells pass. P2 DeepONet fail. The smallest observed non-tie count is 36. \\
+\hline
+\end{longtable}
+\par
+\endgroup

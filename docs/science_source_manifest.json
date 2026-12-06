@@ -1,0 +1,3715 @@
+{
+  "modules": {
+    "pde_control/__init__.py": {
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "symbols": []
+    },
+    "pde_control/control.py": {
+      "source_sha256": "1c7e69d83e2a28e9570d0ad9a547b9d4cb75a12ee4a75d48950bf21de2d9f6fa",
+      "symbols": [
+        {
+          "symbol": "array_digest",
+          "sha256": "95bc4ba5c989d129cfe6f596f0ce32ca9d08f39d07ba4e0d007583b9425dd046"
+        }
+      ]
+    },
+    "pde_control/e10/__init__.py": {
+      "source_sha256": "15965bd2475764d27cca26e2c0eabdd8ebae8b0481521a58386d68f4f67227c6",
+      "symbols": []
+    },
+    "pde_control/e10/controllers/__init__.py": {
+      "source_sha256": "67ead70844814d4a9e2bb0cdfafc22bfa6c9985796d16e81388ab2a6ba0498e4",
+      "symbols": []
+    },
+    "pde_control/e10/controllers/common.py": {
+      "source_sha256": "1c60290964f0c20ee9f61a9deab10fb5a3d854c05699f403b3eab0a03ca59926",
+      "symbols": [
+        {
+          "symbol": "tensor",
+          "sha256": "5b53235fdef828596684f13a342f9a9c20c33b5cd3d253475d9ccc3a952af37b"
+        },
+        {
+          "symbol": "linear_policy",
+          "sha256": "9af4ff4fdfa8d9f5252e775732a70fc082279e0598364dbfbe653b3bf12f7638"
+        },
+        {
+          "symbol": "model_batch",
+          "sha256": "bffdfd12a62715d9a6fe1d15f737c06d2ce6b58b2f4d2094441e450d9a25bcfc"
+        },
+        {
+          "symbol": "quad",
+          "sha256": "4331acb9eafd49c5475c780ea60a52b3e14ea423e9b7e0d066323e9602a8c021"
+        },
+        {
+          "symbol": "action_scale",
+          "sha256": "a37ebb7a4cbcade497af1fb0d49924e44593eda4f1d8af612a7240fd1d957320"
+        }
+      ]
+    },
+    "pde_control/e10/controllers/dpc.py": {
+      "source_sha256": "ca7d2b726cd9dbfbe0d0a48de8adfc0d43616914dd71ba283ab54cdca4895b5a",
+      "symbols": [
+        {
+          "symbol": "DPCSpec",
+          "sha256": "e2c96da7167550a70b8ed9249933702916caf0f8e83a4b05180c19c72f8e0851"
+        },
+        {
+          "symbol": "_design_objective",
+          "sha256": "f83c57f3459831bac42ffa2aa990f0ad5332d12b5e454321ee813ada935a974b"
+        },
+        {
+          "symbol": "design_dpc",
+          "sha256": "11c379ed158dfad1760a26823225eea45ca0ba3210a74565884fb7fb161a762d"
+        }
+      ]
+    },
+    "pde_control/e10/controllers/lr.py": {
+      "source_sha256": "2022cd861c167b4f1c5eae5135ec682e7135d60512e5e1fb1d0a7d921ccb888f",
+      "symbols": [
+        {
+          "symbol": "fit_logged_old_gain",
+          "sha256": "41843a5399d0e6f8452ad04cef5f53b9c5b6c55e35c31d0d186064d2cfb93e3e"
+        },
+        {
+          "symbol": "policy_basis",
+          "sha256": "dba7a62e2d72da666d856c533327ccc64dbd77e4eb15db859c7e96ea9c960c6c"
+        },
+        {
+          "symbol": "design_lr",
+          "sha256": "d95ffd7a3942feb89d4a5369c8d0b5975292e53d14d2fb507f18a0261eb9dda0"
+        }
+      ]
+    },
+    "pde_control/e10/controllers/mpc.py": {
+      "source_sha256": "20f7b7ea4132dd7a2e943f26c90e046ddde2c8333efcd7575b910a816cc09d45",
+      "symbols": [
+        {
+          "symbol": "MPCSpec",
+          "sha256": "ef9595e0cbaf6ea1757d231bdd0d82bccc3f142a544fac3637d0d0719c9ba701"
+        },
+        {
+          "symbol": "MPCBatch",
+          "sha256": "01f54e76a8319b8a8b2a839c1c6b6026f1b505505e4dad56f1c1798cd3a38cff"
+        },
+        {
+          "symbol": "MPC",
+          "sha256": "c842cfaa977b3b5db81acd047d880e415b4f3e6deab66e75b88ee1c59a1c7087"
+        }
+      ]
+    },
+    "pde_control/e10/experiment_b.py": {
+      "source_sha256": "b593b4bf3db5d2a57346082ba3540b17f72d9cf8019b5f56937cc57a240c55fa",
+      "symbols": [
+        {
+          "symbol": "select_clusters",
+          "sha256": "909cc8dcc8ba337c63f2931bc8ce852f524665c64c57adbb70c9043a4ce9c117"
+        },
+        {
+          "symbol": "construct",
+          "sha256": "9c7e8b0797f41c451b4eb7362beca39e045822dad29646fc1c7daaff190092e0"
+        }
+      ]
+    },
+    "pde_control/e10/experiment_c.py": {
+      "source_sha256": "1b1ec2abfe4a3cbd666689ad0fd8b391d87d1afa15bef207b02d71bcc3aecf5a",
+      "symbols": [
+        {
+          "symbol": "Mixture",
+          "sha256": "58d6c0b37ea502eca47307b100241fe3f6d52721d669bad4a3e18b9473adc3cf"
+        },
+        {
+          "symbol": "pool_mixture",
+          "sha256": "a27faa90a7fe5018f290d626d9499a8b94c49f9908bd7d66a499495348ac7bd0"
+        },
+        {
+          "symbol": "extend_log_budget",
+          "sha256": "e9a94bbfe096f0cd262fa717ccd532f9e2e3f92864e20b5e2918c091a25de75d"
+        },
+        {
+          "symbol": "continuous_holdout_blocks",
+          "sha256": "221d3c0f83eb7f2b811c4c917f00e74c5105fa3ff37bf451311f0f1e6c9f84f6"
+        },
+        {
+          "symbol": "paired_history",
+          "sha256": "73a4d8e8c9f432cdbf85e13e4e5b3039613ff5e3fa351ea96fbf71aa67f69f1e"
+        },
+        {
+          "symbol": "history_rows",
+          "sha256": "e435051e26f2cf6678100ac4d8e224fbe9c771a2ec3c346f600a0f095736e695"
+        }
+      ]
+    },
+    "pde_control/e10/fqe.py": {
+      "source_sha256": "dae3127aa8729a0f21d420e0151b395171f9134507a4a135a1263e6b948859be",
+      "symbols": [
+        {
+          "symbol": "_quad_features",
+          "sha256": "ea3065f248fecb7e2555f9c2473e303efe9a1ddf003bfd802e74fb5958f10268"
+        },
+        {
+          "symbol": "_inputs",
+          "sha256": "ba27f6d391d41376d3188e77a3a86acbe5c058d09e3f5e7213e56f1c7bad61a8"
+        },
+        {
+          "symbol": "_report",
+          "sha256": "fcd633b3973bd748bce5b59164d8cd23c99dd5b4680c802c9f11f26a1de97945"
+        },
+        {
+          "symbol": "lstd",
+          "sha256": "457727676ea9e84b800cda98c4c0bec17d25f942e85d425698fa6be5cefbf692"
+        },
+        {
+          "symbol": "neural",
+          "sha256": "873021e3d97934d09f916975a48a7e217730197ac1e2867a3c20167c1a10fb70"
+        }
+      ]
+    },
+    "pde_control/e10/models/__init__.py": {
+      "source_sha256": "1a6a7243b8986c84d7ed8c9c44d813c280c82bd392ba0431c1e8ef8a7caf4138",
+      "symbols": []
+    },
+    "pde_control/e10/models/networks.py": {
+      "source_sha256": "cffdca4c0805c6dabfeae857350b3e781db63a992f7b108131d76614242b80e2",
+      "symbols": [
+        {
+          "symbol": "Recipe",
+          "sha256": "9af089dd728cba627492267160f7126dccbc6ead841a4619d32da257f40eb6b9"
+        },
+        {
+          "symbol": "Residual",
+          "sha256": "cbea98c6b0f2427853e484ef13cf41120c86c3df54f11154220c610da0a97802"
+        },
+        {
+          "symbol": "_mlp",
+          "sha256": "6828efe378245ecf0fe5db64b6652d48e288cbdcc8b386de535c5f114d741e45"
+        },
+        {
+          "symbol": "DeepONet",
+          "sha256": "91b40463f1a93978a039f6956e81676cf80c7d41c8a8eee57dc85bbabb606139"
+        },
+        {
+          "symbol": "Spectral1d",
+          "sha256": "b9648ade40918e81342e4d70ccf6da91d2d66ee0ad99e0024f244e9ae0a34c9b"
+        },
+        {
+          "symbol": "FNO",
+          "sha256": "4a56082d8a3fe2ec4824446cd84db7a94c1440774fb3ebf1fa668df17a45e3c3"
+        },
+        {
+          "symbol": "ConvBlock",
+          "sha256": "04ea78cd51d1470225f27b77d2c230cc884267d7bafa97d275c443dc0196a816"
+        },
+        {
+          "symbol": "UNet",
+          "sha256": "f7ec659b8cc8624bb4de45d3ef418c286c0408fb0efb9d33a6fc889808b38068"
+        },
+        {
+          "symbol": "build_model",
+          "sha256": "b89be34a203cb1204764119fa7a5b5bdc0684e59f348d5d40f404e014dd8e1b3"
+        },
+        {
+          "symbol": "as_numpy_step",
+          "sha256": "137d561e95475b45ac8803d93440cfaf3916e4787ff340ca5fa098c324b21c43"
+        }
+      ]
+    },
+    "pde_control/e10/models/training.py": {
+      "source_sha256": "3456943d2b5738ceb15051efa2210118ff6f91d66dd10bb9609d8c25dd4e7897",
+      "symbols": [
+        {
+          "symbol": "TrainingUnit",
+          "sha256": "fdaa457bea6651d9be4e938d47c420a10325a2e4be83ff94a60eb99e656d0468"
+        },
+        {
+          "symbol": "legacy_shuffle",
+          "sha256": "8b28a2ba2ae88586b46f99de6b45de21ad4da30b51e592f0240e67aa5e2ef33b"
+        },
+        {
+          "symbol": "training_arrays",
+          "sha256": "72482b629c58cb26de2009b0e8585429e6a9ce39f556ee1ab5abf0d83b8e3b54"
+        },
+        {
+          "symbol": "_normalized",
+          "sha256": "68cd9e575fe5819f4976cc1db641c691e5c11c35d100654130db0da93822fd42"
+        },
+        {
+          "symbol": "fit_units",
+          "sha256": "6bcb8182344930a92c0aa4267ff970d944bc4c5d3b60a3cc634c4b99f2ecf9ac"
+        },
+        {
+          "symbol": "save_model",
+          "sha256": "5c84b7eb9911aa108c0f3d0c58e92168af76b9d832915691118f3cb4a1d9200c"
+        },
+        {
+          "symbol": "load_model",
+          "sha256": "181af14fa38d20fb7d35145e9de5cd0eaea2aa0290ecff60d416caddd25bf1b5"
+        }
+      ]
+    },
+    "pde_control/e10/platforms/__init__.py": {
+      "source_sha256": "aa078a39f09978e2a6551eb98aeeddfb564ec1bb95b7257f51b083d290ded018",
+      "symbols": [
+        {
+          "symbol": "_canonical",
+          "sha256": "6f7d69b14220fe5d565f22b05741d791385ef3aadb3f54fd498d2ef9ecf8a357"
+        },
+        {
+          "symbol": "HistoricalPlatform",
+          "sha256": "4f357d7857a398611d6a7d65f50263357fb3a7ecdd24d1c8480a16559c950fc5"
+        },
+        {
+          "symbol": "make_platform",
+          "sha256": "07071ebf2cf8795326b350791f97696ae742827e079146898ccee2a37e4b6a72"
+        },
+        {
+          "symbol": "design_initial",
+          "sha256": "d2e5ae608dfde278c85c6734bb00adc5c080f2c1dce51de561137c9712c1c3cf"
+        },
+        {
+          "symbol": "evaluation_initial",
+          "sha256": "3949f25fb6af3ebd521abdcd7b1263c493cb2baab0dd8e5d997f6c0457ebc2aa"
+        }
+      ]
+    },
+    "pde_control/e10/platforms/anchor_mpc.py": {
+      "source_sha256": "05774a4f2cf91b25bd60737f77741e9b3da0b3e9f3f055ed255a5fadee17c2fd",
+      "symbols": [
+        {
+          "symbol": "AnchorGroup",
+          "sha256": "7692d2d1e4c1f39ecff005fc50c030c11c2beea29fcc4c9e9639617511816915"
+        },
+        {
+          "symbol": "anchor_policy",
+          "sha256": "76d6bf0c094be180a9200f682589a51a4cca9cf29426fcd0a622a94cca1ca10d"
+        }
+      ]
+    },
+    "pde_control/e10/platforms/evaluation.py": {
+      "source_sha256": "1901d6735fa20162784b44d456d3906e1a7c3ba48cd81093858b7d64414d6626",
+      "symbols": [
+        {
+          "symbol": "Evaluation",
+          "sha256": "7273a8e728e1e25ebde1359cd39b9891d22afaa9060cd5341a58a8b5004db3cf"
+        },
+        {
+          "symbol": "_quadratic",
+          "sha256": "b47ecbb646126004ed4d220867280b73bd83bff1e7ae46038425dfc08478fa80"
+        },
+        {
+          "symbol": "_refined_periodic",
+          "sha256": "e4b2528ecbdca7494c3ab6b91bd96b716dddcd68967473d67c3e4762484f68a9"
+        },
+        {
+          "symbol": "_checked_step",
+          "sha256": "51637c95563bb4566d138ec0ada824198b3f8b7bc008236758820ee9434555ac"
+        },
+        {
+          "symbol": "evaluate",
+          "sha256": "6946293f35eb505ae9cca56c18415cc88836f68ebe7947ac828b995ec7f590c0"
+        }
+      ]
+    },
+    "pde_control/e10/platforms/frozen_inputs.py": {
+      "source_sha256": "4cfbbf73fddd62a59a3fb471194da2bc2fb0de9548dda04b9601710656865a10",
+      "symbols": [
+        {
+          "symbol": "_gain",
+          "sha256": "423071ccdf90237e45750969e30004ea96806e8bc130e1a88c144052d3ed6ea8"
+        },
+        {
+          "symbol": "bank_digests",
+          "sha256": "2c42e4358c2fa21fee4c1792be8a55baddb5afc5ebafe58075eea070c86bf5d8"
+        },
+        {
+          "symbol": "admitted_platform",
+          "sha256": "2add03c871bb3827850d64f33d23fd52d2a403a7dfb04f52416a23d8e8492cb6"
+        }
+      ]
+    },
+    "pde_control/e10/platforms/periodic.py": {
+      "source_sha256": "3e6f4053d7461e1f48f8e9d1e8d90ba77208976ce51b316d83971739cb504c31",
+      "symbols": [
+        {
+          "symbol": "PeriodicSpec",
+          "sha256": "c576f42876fb1c5f5d9b082cacad1d9a8e308645338aa590bba894caf9863442"
+        },
+        {
+          "symbol": "Coefficients",
+          "sha256": "9d4b8dd159f647a519c0f7db3bf72f6ee060979cb38ee1d4abce30a07cc71ca3"
+        },
+        {
+          "symbol": "_etdrk4_step",
+          "sha256": "4b2facb43464e58a70ad3a344b81ecbbcd991cabb381107a11826522aad22e6c"
+        },
+        {
+          "symbol": "PeriodicPlatform",
+          "sha256": "ba7a0cc24aaf3d5013b9a4be20e17f4655bfa1b81dab064bb199f6e8f1867e29"
+        },
+        {
+          "symbol": "_conservative_correction",
+          "sha256": "ed50e2d48f3a243d17f653d027f2675448209e3ac918bdb8292edb005023a292"
+        },
+        {
+          "symbol": "apply_old_correction",
+          "sha256": "56ee7bca987274bbe1e9c9901dae630d2f1887317be870ef3b2f71735a3e47e7"
+        }
+      ]
+    },
+    "pde_control/e10/platforms/positive.py": {
+      "source_sha256": "e2073ce18f53dbf16864dbce1ca3c22a358f1648eb6520b56cb28db530e00fff",
+      "symbols": [
+        {
+          "symbol": "recipe_for",
+          "sha256": "1123531dad5c7980dc7c216ee0d389c81333549c181e95d0df0a74dbb190c0f6"
+        }
+      ]
+    },
+    "pde_control/e10/platforms/references.py": {
+      "source_sha256": "ce21f309b938b2d7b40495bdec92882f336f19d8eab262a9e47e6a47ff2b435b",
+      "symbols": [
+        {
+          "symbol": "inputs",
+          "sha256": "25a4692213978faffffc457e44b4c54cf9e07b17ba3a7b123310a01beafafd6d"
+        }
+      ]
+    },
+    "pde_control/e10/platforms/sampling.py": {
+      "source_sha256": "5ef2dd74261fc1a707d3670fcafb3eb36ec790d85ad22464980429aa1300cfb1",
+      "symbols": [
+        {
+          "symbol": "action_scale",
+          "sha256": "ccf9b4bfe0aa3ea201c9034908b18240107778704081bd009bd4d55bac54a6c2"
+        },
+        {
+          "symbol": "process_scale",
+          "sha256": "3664b9a0e048ed72b0721c43732191af31e1ca7f7c690f63a8a83fb3e40967b0"
+        },
+        {
+          "symbol": "_paths",
+          "sha256": "4a79a0e0742f8f9753b9dfbe5acc0183b8ec8aecc016330f5ba267f9a4fc1ff6"
+        },
+        {
+          "symbol": "_standard",
+          "sha256": "05f5c5a3550e1528d8fa61297a5e68fbf9cb04fdc20dfb05fdca16b948aa504e"
+        },
+        {
+          "symbol": "sample",
+          "sha256": "569e0dec9c15ede288b5f193a8367124cdbb54424086aa113ffb9be18899f55b"
+        }
+      ]
+    },
+    "pde_control/e10/platforms/stage0.py": {
+      "source_sha256": "817b78d62a264c9b64249918bc6a08956938ae0eae02550006bb5eaf10791407",
+      "symbols": [
+        {
+          "symbol": "_rollout_record",
+          "sha256": "330e3e31d956f75ba9fc752b96c86272a84546ccb6ef5226269eb2cba5e77938"
+        }
+      ]
+    },
+    "pde_control/e10/production.py": {
+      "source_sha256": "2dab10072a202f03a9767b2f171bbfb52045291864ec4eabf343d75623d5a091",
+      "symbols": [
+        {
+          "symbol": "natural_data",
+          "sha256": "ab3ea8a36cde4deab89c0ca57de4a4dda1424d35f4cd22264af69bd5f89600d7"
+        },
+        {
+          "symbol": "_metadata",
+          "sha256": "38c90aef49156b7d507646e4f3b960abea2d03c60214cf7f733ab30d1f550451"
+        },
+        {
+          "symbol": "_methods",
+          "sha256": "149dd7a88d518b3b18646b92dfd84643452dcc0fe7910a42c9dc73013b8dcd62"
+        },
+        {
+          "symbol": "_selection_key",
+          "sha256": "f5891358bb41858a8e30e8363df475a264fc893669e093b2d97490dabd96b579"
+        },
+        {
+          "symbol": "_selected_assignment",
+          "sha256": "0426b144849322c178e185005db64dbbea0268dc48c5d5e57c1c472ec5bac7b7"
+        },
+        {
+          "symbol": "_empty_slot_output",
+          "sha256": "8652f9fff43a4184958d377bcb9663bc373c37f039512cd48f4458cfd253b8e9"
+        },
+        {
+          "symbol": "_verify_receipt",
+          "sha256": "88b8032f9399bdcc921644f1f1837a6c89a3ded8cb980d9c94c57fab0423fc22"
+        },
+        {
+          "symbol": "_data_and_source",
+          "sha256": "4ca03991414ed4c0934b3a5b1449010cbfd41b242b20b59f89f807b5a9569ec2"
+        },
+        {
+          "symbol": "_gate_decision",
+          "sha256": "b366eccd2b13e19f42a96b877725392623412f2721c18029af388b4d69f3e043"
+        },
+        {
+          "symbol": "_decisions",
+          "sha256": "766b1f502883e5dff64e9bb871e49525b9c6d8fdbdea625add40175f4e941c24"
+        },
+        {
+          "symbol": "_retrieve",
+          "sha256": "df973ed93f56e29a3d30236fa9de2242aa8169f7612340d770645fab67c73423"
+        },
+        {
+          "symbol": "_must_reject",
+          "sha256": "d506af9232671aa655f8c9efefecdc6234e96bf5556b057a953d98b0bdf23bc3"
+        },
+        {
+          "symbol": "_prove_rejections",
+          "sha256": "d6c522519929595cd853b63d17eb0370667ac1129b52bf1a4f94582a934afef2"
+        },
+        {
+          "symbol": "_prepare_locked",
+          "sha256": "a4f7b76f1f0563b08c3971d7d73c63630b480a7c985d15b71398fa424c891c44"
+        },
+        {
+          "symbol": "prepare_unit",
+          "sha256": "6d21f413c9fb61f758cafa111365d4faa833297a30e9c77a5b94a0cddaf944ec"
+        },
+        {
+          "symbol": "seal_batch",
+          "sha256": "b44e7e9e00296d532faea6be58d7b1264a2d2b1e3db1adf9a0fad838a3bf2864"
+        },
+        {
+          "symbol": "_design_seal",
+          "sha256": "e6373a78a179b75c848f32bc6e6e8dbeb95f3036bbfdf72ccc430fe4d9cbd8fd"
+        },
+        {
+          "symbol": "_existing",
+          "sha256": "ec844f0ac97f4eebd51e6066a8a6d629d9b90061102874c6420d8d419e21b9ed"
+        },
+        {
+          "symbol": "_phase_receipt",
+          "sha256": "1317412025316ee78a4c1166408696faa7b0083c8c0b440f01ab889a96ad9caf"
+        },
+        {
+          "symbol": "_mpc_readings",
+          "sha256": "63d342367383c55e23f1336eee0612e62d8f6d51e3c7a176037bf4efe7c1f30d"
+        },
+        {
+          "symbol": "_write_unit_receipt",
+          "sha256": "aff11ddfa8c0044f9d7ba4d4e465754ce1f04b9c906adb69457d9ede3ec26eda"
+        },
+        {
+          "symbol": "run_unit",
+          "sha256": "f8f0528172ddee13158978511f06753a0939dbc5ac833fa1fb257dd39bbb3b2d"
+        },
+        {
+          "symbol": "_observation_rows",
+          "sha256": "48603fbac5544ec8296a23991bafdc5f80a024474ff7f9ea11b15009e80107c2"
+        },
+        {
+          "symbol": "select_b",
+          "sha256": "058dfff0d86cf3d9df1b78c0eb96d569cad1cd5d3cf9d3666a455bbc696e5ba8"
+        },
+        {
+          "symbol": "assemble_intake",
+          "sha256": "06a6af2788fdf6ee3f6a59046749dbf32df3c4a640e81f38aa45ad42fb8f3972"
+        }
+      ]
+    },
+    "pde_control/e10/production_batch.py": {
+      "source_sha256": "35e68c87532fafb153b0d11b17193d58ee9b1bb254363dda95316b1ab0ca5da2",
+      "symbols": [
+        {
+          "symbol": "design_group",
+          "sha256": "5493f9d8f5752b04d5ce1393126d1de18659b82ef0a97c10cdbcc76b9f72bb15"
+        },
+        {
+          "symbol": "presealed_design",
+          "sha256": "6e8a106bde7c7c4f8f7c1d8a534183b235db1a00bfb3144bc3b762923624a2a5"
+        },
+        {
+          "symbol": "persist_preseal",
+          "sha256": "1aad64a035a225a2c99fe25908bb2ac2ca1b90446b0ec00082f8f7177182052d"
+        }
+      ]
+    },
+    "pde_control/e10/production_data.py": {
+      "source_sha256": "f3f44f2c8c4a177d6640a7c7ff6a301e27fcb02c59073844ffd54af8d807d2dc",
+      "symbols": [
+        {
+          "symbol": "Splits",
+          "sha256": "fff2296480846024101f33ae1e210fcb8d3f8a930b0c8b71fac79d74cc6b3e65"
+        },
+        {
+          "symbol": "pin",
+          "sha256": "f7990e53dd55d9044d0d89ad341d1a76387f5aa0323fc1bc97f19fa11657a406"
+        },
+        {
+          "symbol": "verify",
+          "sha256": "100c4cf99cce3a1852fc4fa15de0745d78b4d01fe406681cddc529aa7a0f4017"
+        },
+        {
+          "symbol": "load_bundle",
+          "sha256": "56d99b1dfdedbddf98c8bbd5cc984e6bde7f4610da3f1993ff6f2b36712c2f5a"
+        },
+        {
+          "symbol": "create_bundle",
+          "sha256": "e322d98a4821706e7f1e337d99d8e9f1e510bb999414c5d5c0b0fe3128b50741"
+        },
+        {
+          "symbol": "natural",
+          "sha256": "82a91139fab7ba5165e0de1dcc6c5889e11140a6dddb6b4b523a4e6801e9b54c"
+        },
+        {
+          "symbol": "intervention",
+          "sha256": "e50e052985c2ebc6bb8bbfff740a8e34248ffc9e064751e663826428068bf062"
+        }
+      ]
+    },
+    "pde_control/e10/production_science.py": {
+      "source_sha256": "617d98760dc6b61ccc167f2120e65926c45cb84c6399fd0a8700d0879a411496",
+      "symbols": [
+        {
+          "symbol": "_as_numpy",
+          "sha256": "d3d8950dfc747605c092b0d4f1f60ec5a5b530f32c3676b7fa873d5d1d07d670"
+        },
+        {
+          "symbol": "checked_reference",
+          "sha256": "9e24ad2334badb8927087e49acbac9c973046bcd2b1418272fecbc5eb25d74e1"
+        },
+        {
+          "symbol": "same_data_truth_lr",
+          "sha256": "8a41f2e89562f264d66ae6ffe36eba873534561ee20cce3f86c3e25db6522e44"
+        },
+        {
+          "symbol": "fit_models",
+          "sha256": "c85c88f1d57610ac9cf76f795e28e060bdb3736fb20540c1e2a757897a81c8f0"
+        },
+        {
+          "symbol": "load_fit",
+          "sha256": "29142b3517bef270b3642f04784c5657443dc16a2fc4ea3e101e5ee284bee0e1"
+        },
+        {
+          "symbol": "Science",
+          "sha256": "3681141e8916f55782a112feabf18d1709fc11f3adda9f88b83afaae9fa88254"
+        }
+      ]
+    },
+    "pde_control/e10/protocol.py": {
+      "source_sha256": "7565d4546714a941b0afa9d83ed5470a563cd55026d149ee45a8741170596262",
+      "symbols": [
+        {
+          "symbol": "draft_seed",
+          "sha256": "18351df956722e7dd8e1debaf33e730de0d3dda2b1d8b5612417f3276b820e04"
+        },
+        {
+          "symbol": "Outcome",
+          "sha256": "775eed15ced2fe6ecb030abda9343758cb851dea32747c2ff4e03b0df03ef15b"
+        },
+        {
+          "symbol": "outcome",
+          "sha256": "f3cd7230d379027d9ba27bdba562c4b57546d89cd8517329654909944a253c4d"
+        },
+        {
+          "symbol": "three_regions",
+          "sha256": "7ce5608152fe8ae416be0a3ae2f54475acf18fec5a2f00149db5b5119d915796"
+        },
+        {
+          "symbol": "gain_design_failed",
+          "sha256": "fcf1df59e370171ac76347668371ab5a00602d298d54aef97096cea146cd874d"
+        },
+        {
+          "symbol": "fallback_outcome",
+          "sha256": "6e2c5668f46edf8244923699020a010cbc139556c27d93791ed04f1361665f5b"
+        },
+        {
+          "symbol": "approved",
+          "sha256": "d6d94d594938fcce800d1824567f5e0401025a8d435f79466b19f6bc33b2c154"
+        },
+        {
+          "symbol": "c_score",
+          "sha256": "46561bc7bf709c08e45a4fed9ff43e66b16872adc41787dd623e007850e0da6e"
+        }
+      ]
+    },
+    "pde_control/e10/readings.py": {
+      "source_sha256": "5e7487a9ba0cbace217046d54ebfd77c70e3e302e41be138528637d8beb1d5c8",
+      "symbols": [
+        {
+          "symbol": "d0",
+          "sha256": "1d447b29b534c29fb46ecb567cc70201be33b75f054a804e3bd1fadf55a25959"
+        },
+        {
+          "symbol": "lcons",
+          "sha256": "8ab9d1e85251a300bd968224dcba51a2b58bd2581346cd6e83b56ac2642f4ef3"
+        },
+        {
+          "symbol": "observed_e10",
+          "sha256": "d6e9cf3a4b61d5a61e1a21450e2d94188dbe1cf56830df2ae876e65a5c2ecb4a"
+        },
+        {
+          "symbol": "free_background",
+          "sha256": "7a172001e60f9362c9e699ae83192c3a127b70ea21cf750cbf7c0365b468e91b"
+        },
+        {
+          "symbol": "_rollout",
+          "sha256": "46914a082aa563438b410ffc904484529bba30b3356faea093a96ca56df79b1c"
+        },
+        {
+          "symbol": "_ratio",
+          "sha256": "f207d5ff647b221550ec35ef83d96bfc4398fa2584c722f1dba2798d052719b2"
+        },
+        {
+          "symbol": "_metric",
+          "sha256": "05fa770b652cec37c14cc1c712a32e1d199943deeec99cc7928f77c01979f00d"
+        },
+        {
+          "symbol": "policy_readings",
+          "sha256": "a5f52a2ed40d4f86860fbdd813d7597477afa9647c7f5e0b40ed8e71a8c8d9f6"
+        },
+        {
+          "symbol": "truth_readings",
+          "sha256": "d55c1dd166c48027075cf120486854341b06af3cb9badc72da02eedda781ef5a"
+        }
+      ]
+    },
+    "pde_control/e10x/measure.py": {
+      "source_sha256": "c46b632fb1e09b03ea4dbe10675f091c7fb7998916d68b551f78cdee40ae5b5e",
+      "symbols": [
+        {
+          "symbol": "GraphResponse",
+          "sha256": "e9b55f118ce4437077e7828e0e3af6db0d0d9a269e4502a921134b0aba6ab003"
+        },
+        {
+          "symbol": "corrected_model",
+          "sha256": "505c1df05aba93432e4e134acc6eaa746ee86af696544bc9ec150ac5607e3846"
+        },
+        {
+          "symbol": "_ridge",
+          "sha256": "139029ac093b274380eec0f2496fb8592c2072c08156e44290e89ab8eda4a5f3"
+        },
+        {
+          "symbol": "response_bootstrap",
+          "sha256": "f980b52397b333e8909bf368142cd39c298cdc8d37bd665b040bcca52acf5c5e"
+        },
+        {
+          "symbol": "_linear_observation_control",
+          "sha256": "ce234693b52ed36373cf44b2925559d73853135387b58703bd44442b70f1d84f"
+        },
+        {
+          "symbol": "_kappa",
+          "sha256": "5ca3cd6f19bb59e907accca5259eedc7d6def3bd9862bcca4560417e0567b8cf"
+        },
+        {
+          "symbol": "_gain",
+          "sha256": "d0c22b64f3a3c945a5a44b7f8a39d62ee3ca36f66129d7efceea8665719ae9f5"
+        },
+        {
+          "symbol": "_policy_readouts",
+          "sha256": "ad44826d9db0f7bd9edf472f87971f5de269c27bcc8042b8b0380daea1fef290"
+        },
+        {
+          "symbol": "calculate",
+          "sha256": "1d710fc550416c7bfa407f43e7af0a08ef83c5227c1d865f22209a863a80703a"
+        },
+        {
+          "symbol": "measure",
+          "sha256": "37adb5e50e643cbe7b0ae5dadeb0c053e7f519ffc109eaa156f0bf6dffde8e22"
+        }
+      ]
+    },
+    "pde_control/e10x/measure_io.py": {
+      "source_sha256": "4ce07c0eb63b0344e13c9f7594ee5f51c664138199a7f3b92ba822e7edea9880",
+      "symbols": [
+        {
+          "symbol": "read_json",
+          "sha256": "2770506ce6d1ad1fe007b2ef3ea42668bb5cc1396b66c3f225d2618a023e5d12"
+        },
+        {
+          "symbol": "relative_file",
+          "sha256": "a84b65b9bd7f509422e7a0e79474dbbcafc8537bfd0d84e383805d8d02691b87"
+        },
+        {
+          "symbol": "pin",
+          "sha256": "4e846560dbede43bb8432d868351234d8a9e87e8c306756e795e91eea83f4c6c"
+        },
+        {
+          "symbol": "checked",
+          "sha256": "3bb51f4b50e13535cb5870e8894f3e1d7ce69debe5a08a45c7619568c21c11e4"
+        },
+        {
+          "symbol": "output_path",
+          "sha256": "45d8af20ffeb3643b70f5a4358e60596a8b8bc46cbe1bfaf72e6f167e0d135d3"
+        },
+        {
+          "symbol": "seal",
+          "sha256": "ae977312fb389267d9f573b133e704d51d139512f1d209e122d099014fd353d5"
+        },
+        {
+          "symbol": "natural_identity",
+          "sha256": "706b28c60d6306a7fb0430f5f51b045535a6f4d2f9d793a3806beaa0189d4458"
+        },
+        {
+          "symbol": "roster_entry",
+          "sha256": "71ad20cb479b00ee276d48ca1dd2293c07835f02af6ec869c025ecd0afdd13b3"
+        },
+        {
+          "symbol": "check_roster",
+          "sha256": "452a0cc6f9cfcf0012844fb48f4cb4cc551e5faf426165e798f3432785f4d75d"
+        },
+        {
+          "symbol": "_phase",
+          "sha256": "727eb83af13a63e580863b80afb660066fc33a8ffda8c185920abae7840c115b"
+        },
+        {
+          "symbol": "_sealed_payload",
+          "sha256": "349114deb0b8ace45ecd3bb1e23f7ad05d5cb5bee174335667b552675333b1af"
+        },
+        {
+          "symbol": "extract",
+          "sha256": "5924813503adaeef7ea247412a2f019008ee11aea9f43c32a1ddd63ad0ecfaa6"
+        },
+        {
+          "symbol": "load_case",
+          "sha256": "1d75711771331efe9f74ee107fe2359786945211d9f771e641c8bfb32eb004bc"
+        },
+        {
+          "symbol": "load_original",
+          "sha256": "053408a2510e1366db47cfaa0d5798e95738b195bab143222bbdf65a93882b31"
+        },
+        {
+          "symbol": "design_inputs",
+          "sha256": "c2270489d52111027fa32f460f85a8fde6126fa65b8d42a27c15a153228273af"
+        }
+      ]
+    },
+    "pde_control/e10x/redesign_science.py": {
+      "source_sha256": "ea6d9b78f3b83e573c5794dc9c25c8cd9c70e01441a12045733a64269491829c",
+      "symbols": [
+        {
+          "symbol": "controller_design",
+          "sha256": "902e1bfe949e80d2dbe7562380b527bcaca29b1b9be1ab5c4a457f0f536c0d1e"
+        },
+        {
+          "symbol": "predicted_cost_ratio",
+          "sha256": "c12525f774700c73ddc65c5558685420e0c73dc0540ee6c49c36b52d54f57589"
+        },
+        {
+          "symbol": "true_endpoint",
+          "sha256": "c6f63d40086dc57c21ae68d5885d2b5e77fd51bc75f840120679cee146320c62"
+        },
+        {
+          "symbol": "finite_gain",
+          "sha256": "6df58fded82e00f6c1e2aea16143b9fb0aac82bf7076fe98d3c4f46be713b3cf"
+        }
+      ]
+    },
+    "pde_control/e11/oned/science.py": {
+      "source_sha256": "aa102dfef036f9e81b9dec28c0ab03f211c4b6f3573953ec97e9b2e35b0412b9",
+      "symbols": [
+        {
+          "symbol": "estimate_response",
+          "sha256": "994d8ac90bf1162f2b640f84ff3d319bb54b4201523d00cf2873ffc9b8485357"
+        },
+        {
+          "symbol": "score_d0",
+          "sha256": "ca006d49b8b4ba2da19a75482163da2fbe9359201e910a64efbb5507548c48c8"
+        },
+        {
+          "symbol": "identify",
+          "sha256": "73d1acb9eea2647ee5e647a71915122007206f046ac90df3cca2a090d62daf56"
+        },
+        {
+          "symbol": "model_with_response",
+          "sha256": "5af5f55ff2db13206e98b64ef3c8cf66a2cfceda5ca42ac21fa69319e77220cd"
+        },
+        {
+          "symbol": "design_required",
+          "sha256": "3c08a30ee3e92d2d70fcc7c63eb1c4bf9aec957a395424645b67e52caf3cd4cf"
+        },
+        {
+          "symbol": "controller_design",
+          "sha256": "781fb5547022e8f404f2d306fd9fc238fb9e34e9bbe07656de5b029536c25a85"
+        },
+        {
+          "symbol": "predicted_ratios",
+          "sha256": "3c51e5e57a9d427b1805d5a273a02c1fdfdda714ff038868c5bffea6c0a8e3c4"
+        },
+        {
+          "symbol": "common_readings",
+          "sha256": "9311bd85a149757443f87bc1b7d42fd6e77a341bf4b6c3e2bb97c0149efde4c3"
+        },
+        {
+          "symbol": "decisions",
+          "sha256": "e482890a1311084c85cb7da5e0ebc47abc51785fe63f78a0dd16d0ea2ae89080"
+        },
+        {
+          "symbol": "diagnostics",
+          "sha256": "98735b1969283ac87047763ee568813f324b58297c09acba287078206e8b3128"
+        }
+      ]
+    },
+    "pde_control/e11/oned/worker.py": {
+      "source_sha256": "42f19fc4b7b7e40d128e93f66bcbd8cbb4918243d0464cbdb4df1cb758e01028",
+      "symbols": [
+        {
+          "symbol": "dataset_path",
+          "sha256": "1743c9a52196214bf7131196e820f72d2dafe22887097c4521c152fb7e09db12"
+        },
+        {
+          "symbol": "phase_path",
+          "sha256": "191103e997b76fcc2b04f1865a95051ac1546304ceef6c29d9a35cd9553bca71"
+        },
+        {
+          "symbol": "save_bootstrap",
+          "sha256": "9aca1e0e8d666897891498c4a0763a4f60b83d1bbc7e462520ce949647cf1c8e"
+        },
+        {
+          "symbol": "Unit",
+          "sha256": "8320d1ac6c572973d9e214f19f023f55286fbfd9c1801ef570df5fcdc04139e8"
+        }
+      ]
+    },
+    "pde_control/e2/l3/__init__.py": {
+      "source_sha256": "b17b403ecdfbaec0b8102f9ac2e2d28f924417d4362367cf06e50e185b4c8824",
+      "symbols": []
+    },
+    "pde_control/e2/l3/extensions/__init__.py": {
+      "source_sha256": "036b92a910bf9938b9025acf69b6084466ade943ecf0f2b9090537f515ae668e",
+      "symbols": []
+    },
+    "pde_control/e2/l3/extensions/constant_dev.py": {
+      "source_sha256": "4f8fce2457ddfb6d7cfc6461cf5ba13e647735f974b99b5ba2ba9d07ec90a0f1",
+      "symbols": [
+        {
+          "symbol": "ConstantDeviation",
+          "sha256": "bfc63a83dceb916ffde8125b7ba570f04da38118ce473705b6da411d9a6f5cd6"
+        }
+      ]
+    },
+    "pde_control/e2/l3/identity.py": {
+      "source_sha256": "9ab797500305c22fd6d6092f51e283c287a6cef54633cfe66b7a63329491fe12",
+      "symbols": []
+    },
+    "pde_control/e2/l3/variants.py": {
+      "source_sha256": "fe202c2ff6d94c7492254792d08158c667b75d3f3b2d4070e1c163b3c4d4217f",
+      "symbols": [
+        {
+          "symbol": "InterfaceMixin",
+          "sha256": "c4db5ca1d19a8cd0ea38c2e0d4fef3c1dccc060e7c25d313941448c3c1db3d3e"
+        },
+        {
+          "symbol": "_state_mlp",
+          "sha256": "c0e6ad45bec414c61b955f12636cc65bbe07948c31a6693a2815af4a830436f5"
+        },
+        {
+          "symbol": "DeviationDeepONet",
+          "sha256": "4fde2a098a4c9f13a1b48d545832f7a6a74e7be629a3db80d8c10dd6d7079171"
+        },
+        {
+          "symbol": "AffineDeepONet",
+          "sha256": "5eecc553c82e936b7368481c366ed7f6e1266a6c294d8a39138d863296288587"
+        },
+        {
+          "symbol": "ConstantAffineDeepONet",
+          "sha256": "88245b9b10867eafd50317caf30ca68ad33af55db49e2a11410626afd59a6327"
+        },
+        {
+          "symbol": "build_variant",
+          "sha256": "6db69e66480fbd9e80bacd5777ad41a2a77d86a3432e82a6003f2067301f8322"
+        }
+      ]
+    },
+    "pde_control/e2/l4/__init__.py": {
+      "source_sha256": "ff921f78316d47028496589bc663b0f5752e778a40fc148dd81964e4a227ea35",
+      "symbols": []
+    },
+    "pde_control/e2/l4/slopes.py": {
+      "source_sha256": "765e84ae3135be30644e8ba89d06750d4e74c0ed53e7cf4295dfffb1d0e536f3",
+      "symbols": [
+        {
+          "symbol": "_fit",
+          "sha256": "3cd2901baa791a8169f662a17bf57c955d576212f085621319be6a9cd04ee2a9"
+        },
+        {
+          "symbol": "_slopes",
+          "sha256": "e39b684b768a9bc47995f7588aef78a3d247ee37c77b713b15b8a2e3765bb990"
+        }
+      ]
+    },
+    "pde_control/e3/l1/evaluation.py": {
+      "source_sha256": "e028003ca1f05c326734d547df2f490907c0f52ff5ff5b7673edc8c880272cae",
+      "symbols": [
+        {
+          "symbol": "_quadratic",
+          "sha256": "c94a1c35e1db3a454950be8013ac0efd678d257c57075c1b1115bd83f1715cad"
+        },
+        {
+          "symbol": "_as_batch",
+          "sha256": "1685c8c7a4803d695fb28a3a28fa294afedd30d3c37b5c6af7794bb002b5e84f"
+        },
+        {
+          "symbol": "_old_tail",
+          "sha256": "aa4c037f9cda41797466ff82eb352c4b9ee04ad9f340fcc37fad7235b48c581c"
+        }
+      ]
+    },
+    "pde_control/e3/l2/predictor.py": {
+      "source_sha256": "33b4b35d84214a306207b85b2657fe8a78a1bfdf0fcd2142170fc960fb2d8a3a",
+      "symbols": []
+    },
+    "pde_control/e3/l3/models.py": {
+      "source_sha256": "a4bd4f65abecf3b56b6add43ac5d9ac6f48c849080c1685b34fdb7ce21865afd",
+      "symbols": [
+        {
+          "symbol": "build_model",
+          "sha256": "64c50a324b6eae7a2fe526ac25778541ed1e63d8a960e54fcd0dc645aa9553a0"
+        }
+      ]
+    },
+    "pde_control/e3/l4/calibration.py": {
+      "source_sha256": "62487150060a37e5acaa254e058b7e6273e777875b340fc6c89510037019d35e",
+      "symbols": [
+        {
+          "symbol": "seed_for",
+          "sha256": "7b10aaabebde42ec843c659b25123fc25fb2fbfa87153450d659d8c7dce46a23"
+        },
+        {
+          "symbol": "calibration_sample",
+          "sha256": "85cee6c79b8ec3513a8eacd5761bcdf0a30ffca25cfebce6485abc54a32e3144"
+        }
+      ]
+    },
+    "pde_control/e3/l4/platform.py": {
+      "source_sha256": "d807dd41ba49b62b29e77dabcc594c2e81afe5963dd5b00e45497fd73c97fc9d",
+      "symbols": [
+        {
+          "symbol": "_phi_functions",
+          "sha256": "479c1cff2bc0b2c36270d0f27e18d4744e94c2eef55f02fdac67df3af59a7a4b"
+        },
+        {
+          "symbol": "IntegratorCoefficients",
+          "sha256": "84c3bec98c4a7dcc3eabcab13824d76c6e522f3f17ad14a3017da96f7aa374ca"
+        },
+        {
+          "symbol": "_coefficients",
+          "sha256": "e99a9a860b0282bb21b08a794988aa6759d9f79719fed75f0c711293ee5e0898"
+        },
+        {
+          "symbol": "_nonlinear",
+          "sha256": "9dd7b700e6e5bc84145716a10c025c1b1d123b769e575604d7a0eba613bebe50"
+        },
+        {
+          "symbol": "_step",
+          "sha256": "cf03cd254f18db9e2126df6dca9e63e51baaf1710b89441f8c301d8df6765e7b"
+        },
+        {
+          "symbol": "NonlinearPlatform",
+          "sha256": "a4618b1a034d0d64db754eec6ea606619d6bb50b71e2ccefc181802dc7e7d4d6"
+        }
+      ]
+    },
+    "pde_control/e3/l4/refined_evaluation.py": {
+      "source_sha256": "5a76949d9944181e6f6f004b6f3ee08ff4a58b35b2ac4543cb286f58430f46e4",
+      "symbols": [
+        {
+          "symbol": "RoundoffAwareStep",
+          "sha256": "b6bf0b434d76dc450733dac90744e181d311bc4be1ea125babd86f3e728e2e7a"
+        }
+      ]
+    },
+    "pde_control/e3/l4/truth.py": {
+      "source_sha256": "2c7ae3c30b3175f72d7fe954c3926dca08f94eeddfd6193809cf0fbde41db6eb",
+      "symbols": [
+        {
+          "symbol": "CheckedStep",
+          "sha256": "eee1fa5d5b6fd6aa09b4ac4b64a565026a946e93eacddc477f9904be6f1d7fbe"
+        }
+      ]
+    },
+    "pde_control/e4/l2/readings.py": {
+      "source_sha256": "7236daaa895cbe1854eed84ca139de554c2c10c62fa72437614a0172562dea0d",
+      "symbols": []
+    },
+    "pde_control/e5/l1/portable_context.py": {
+      "source_sha256": "0b9503c2d7b623d6f195c0da435733a3e60e66ef07399238af21b1e6f62df364",
+      "symbols": [
+        {
+          "symbol": "CanonicalArrays.base_platform",
+          "sha256": "a248844479ca7e29e5ce087496a5b0a4d5bd06df2b15987e6cb2ab99a4cb8653"
+        },
+        {
+          "symbol": "load_canonical_arrays",
+          "sha256": "db22acd9cda5e3a3762113bd93fce68062caf542d276bc0db347c0a7efc2402f"
+        }
+      ]
+    },
+    "pde_control/e5/l2/readings.py": {
+      "source_sha256": "9d8cf056461f709b6c1092442d3a451e678ec9bacdffdff9133d139d11510786",
+      "symbols": []
+    },
+    "pde_control/e5/l3/data.py": {
+      "source_sha256": "19ebe0f28b77be88c417c166717432c1867bb15944cd2b1ff81b518a50bbd369",
+      "symbols": [
+        {
+          "symbol": "_save_dataset",
+          "sha256": "11f2a57c56fa2506a00903501a024117654d32213f45342e20685c6c35e07d16"
+        }
+      ]
+    },
+    "pde_control/e5/l3/training.py": {
+      "source_sha256": "ba0d9a233f1d617264faf4ba81aaddc47e634cc1dee483a2281ac417564c20ab",
+      "symbols": [
+        {
+          "symbol": "Spectral32",
+          "sha256": "9d8d577c46a1341d427c4392e3102ef501d6cd8d9e90fe49f223ba0b3b43e589"
+        },
+        {
+          "symbol": "FNO32",
+          "sha256": "8a6d0a9fa036302d7ddd5fd3905a8115e593393ecc4f46fc7e5253eefe59f774"
+        },
+        {
+          "symbol": "_small_fno",
+          "sha256": "cdecfc19881f50458d83470c715ebe9198a8742b19c41e1defcddfe86c653fcb"
+        },
+        {
+          "symbol": "_restore_model",
+          "sha256": "056514caa29213546360db36f04d0e2d4c6140a32c9786635cb623cc2d220279"
+        },
+        {
+          "symbol": "load_model",
+          "sha256": "f194fd89f630b7e12ef2e92b982f64e7be1074d72fc33e55a1dabcd356fa292c"
+        }
+      ]
+    },
+    "pde_control/e6/l4/protected_dpc.py": {
+      "source_sha256": "d40a70088af5a0b2d2772daefb72c5bf1e72202e9b177fa063b2d4e8f634b777",
+      "symbols": [
+        {
+          "symbol": "_save_checkpoint",
+          "sha256": "9acfb5ee1c07c3222dca079a5eb910be9477672ecbdb101a4b15e30db80ac43e"
+        }
+      ]
+    },
+    "pde_control/e7b/l2/__init__.py": {
+      "source_sha256": "94a704bad29e1e08a1c6f1a427d0c71ff383a5095b87ba731d9cdef0c8a7e1ba",
+      "symbols": []
+    },
+    "pde_control/e7b/l2/readings.py": {
+      "source_sha256": "90db7458aaf6852fb539aa9173289c4906f224fea0ff56d2ce7e1445a468341b",
+      "symbols": [
+        {
+          "symbol": "_summary",
+          "sha256": "a7e316803c097de962bb38ad9b5c7f58d6700e5e0bc925b1583ec2248cc15c17"
+        },
+        {
+          "symbol": "observed_jump_readings",
+          "sha256": "a5bd175366468e335f888e9030fa4638b9b9c3ec79462e6691d78e69dc14b174"
+        }
+      ]
+    },
+    "pde_control/e8/__init__.py": {
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "symbols": []
+    },
+    "pde_control/e8/readings.py": {
+      "source_sha256": "e4e3d8b013e72208082f48f9987f990e6ef10a6e8bdcaad1aaa38d3dad88af44",
+      "symbols": [
+        {
+          "symbol": "_invalid",
+          "sha256": "7f5008b3450e3ef74694f49d694c3ee6dc8fe80cd0c84dab70757dedea65ed74"
+        },
+        {
+          "symbol": "fit_ls_response",
+          "sha256": "6582715615c9941ae32c64e985b35e1805fb70bf7bfb48035b626f87645161c8"
+        }
+      ]
+    },
+    "pde_control/e9/l2/readings.py": {
+      "source_sha256": "55e9009518b26e222e62ea2c49a4504dfa50ab5e53f3dd5a346ec8cfda43ec2e",
+      "symbols": [
+        {
+          "symbol": "_matrix",
+          "sha256": "2ed8a568c3c3fba985fd2d3e97c4c9d8c0860e58ce6021c9373e2dde99544079"
+        },
+        {
+          "symbol": "_observations",
+          "sha256": "0ae0a2b866852b70e1912de09ebfb30b7bb61d2fe120be1e3cd3bc78916c59e1"
+        },
+        {
+          "symbol": "_record",
+          "sha256": "b3cc5e99209f4a63daaf09a4f62899386e555b1f4f1a3da9d948132cf9f9641b"
+        },
+        {
+          "symbol": "_input_problem",
+          "sha256": "d4b93d10b9d316d093d6f0f01040bf593e3fd2060dad688510257edf0692a0c5"
+        },
+        {
+          "symbol": "_rms_norm",
+          "sha256": "baa9f20055688d7b06b402f873512b10e12e045e402cd0cdf1b5e7d6bf5edefd"
+        },
+        {
+          "symbol": "_row_norm",
+          "sha256": "344ccc9ce2e3483f72154a890cfa7282c2113aa2e063f103eeb2d5a4ec75525f"
+        },
+        {
+          "symbol": "predict_numpy",
+          "sha256": "db83b4320de536983ccaeeea55c1e95ed0a54a65810291b5481effa297f11b22"
+        },
+        {
+          "symbol": "_prediction_record",
+          "sha256": "ec1dc904d47f09f2c2e6b03cbf30cc637a393f0e060a944a07c22f4847f148fc"
+        },
+        {
+          "symbol": "measure_e1",
+          "sha256": "5ec6606e48e0e0f47dee89c8c3ed801f1857acae1a4a09bbeef555d507f89ae6"
+        },
+        {
+          "symbol": "rollout_starts",
+          "sha256": "6a213dcad046245a3228d18153163d39be048b3f3be8ebdab992e2fe99f1628e"
+        },
+        {
+          "symbol": "measure_e10",
+          "sha256": "06817a7242559e33a974a1755055f8a5df6fff72deabefc26bcb07d99088814c"
+        },
+        {
+          "symbol": "_ensemble_problem",
+          "sha256": "b3ee3599ab01766b66dd2a71d9d750a4d4c6729ec184de3fd77c760ac828a3ec"
+        },
+        {
+          "symbol": "measure_ensemble",
+          "sha256": "31df3cbdedc742d5650f3dcf9ac9faba3b3e429c3d09c9d4892d5c6945e75323"
+        },
+        {
+          "symbol": "measure_ensemble_action",
+          "sha256": "ab3158a34af3573d3bcf9d2d82c6dea7c27efddc765ff41283844d3705a889ea"
+        },
+        {
+          "symbol": "measure_pe",
+          "sha256": "13e58ac297bea715c8aa006eb63a96337e6ab90ce887f7fe74aa6f775f3e2632"
+        }
+      ]
+    },
+    "pde_control/linear_models.py": {
+      "source_sha256": "a9f3789611877d52e9104ba8b01ff2241db183d3064a7b2e8b315f4379114d3a",
+      "symbols": [
+        {
+          "symbol": "LeastSquaresModel",
+          "sha256": "3d5436aecc0e20e0fc9b8b4e7fd7c4610dcde3f84853a01a2febab4e02a41134"
+        }
+      ]
+    },
+    "pde_control/models.py": {
+      "source_sha256": "31425a184432c89699455092bd38659fea22ea62b9c43df01e13502344cef680",
+      "symbols": [
+        {
+          "symbol": "Scale",
+          "sha256": "e2f384e66b37aa55dcfa47a60998ab59310ccaf6f6bf7522cc30ab232ca88451"
+        },
+        {
+          "symbol": "array64",
+          "sha256": "d2f93747b989532b5d856fb4cefccedb131e470085306425726e533bf83af0ca"
+        },
+        {
+          "symbol": "_mlp",
+          "sha256": "0d0d005f22a73b8ddcd2b4dfe63c39488fda17d85ae39df645754244058b4858"
+        },
+        {
+          "symbol": "ResidualModel",
+          "sha256": "7698a11bf1cbf304fdad974b0edc704879c834367e289d71e69f2f4e37c8f71e"
+        },
+        {
+          "symbol": "DeepONet",
+          "sha256": "029f43a216ef47fed1ad2022c0e93a455489ca594c9dfeaee311ee7463a63729"
+        },
+        {
+          "symbol": "LinearTwin",
+          "sha256": "9e7e5cd4cb311fb1634e96b4db08fe4a30c4e8f3b841d9d7458fa510393a052d"
+        },
+        {
+          "symbol": "Spectral1d",
+          "sha256": "61630d7394126427b9256e1a978c92380a93d2beb20412a69fa48e90f774ffd6"
+        },
+        {
+          "symbol": "FNO",
+          "sha256": "66edbbf37af9b4b61e3134a10e53bf3ea760c508e84d2b5d5ec3a56e75059231"
+        },
+        {
+          "symbol": "_build_model",
+          "sha256": "6d089e6b9128201f2993737ffbadb5f70b8370751e7e563f8fa7b0415151c7fc"
+        },
+        {
+          "symbol": "_digest_data",
+          "sha256": "886d82af2843a55d85b9f54736529e491ab25dd7aa26a2911cebb7ba2a5f8947"
+        },
+        {
+          "symbol": "learning_rate",
+          "sha256": "a05471be8a52c943cfa7bc6446d8545cf5f5bffe093ba79c886920a19e32e09a"
+        },
+        {
+          "symbol": "NonfiniteTraining",
+          "sha256": "79ff7c35b5aded3915d27d33d7da04231bacb9febf0eb2771d5d6ffbdf527c44"
+        },
+        {
+          "symbol": "_atomic_save",
+          "sha256": "1d2ee9e6a8f4b56f9e1265f1041c1c4a74d6fba1aa90e3a5dc95096990326db2"
+        },
+        {
+          "symbol": "_restore",
+          "sha256": "0e63f782c7c922df3cff5ff90ac4c31d9484c103fc1d5bcf31b243e2b39cd01b"
+        }
+      ]
+    },
+    "pde_control/platform.py": {
+      "source_sha256": "4a40408dff9fe15a8b0a1a328171308ee5304cded68ea27662dd0688399bf441",
+      "symbols": [
+        {
+          "symbol": "radius",
+          "sha256": "4499c3314d9764b3e32792fca0186beb239b0121e12788cfb04aa5a6aef01a34"
+        },
+        {
+          "symbol": "dlqr",
+          "sha256": "c7f283f5519613bc4c095555c445fceb633bc8d0651ed1ecd3f0100df411af76"
+        },
+        {
+          "symbol": "cost_matrix",
+          "sha256": "d4034c7b4d4b3de88bdc6d9dc45ab8621cd0fed5bd3ecec6b384e097024bfd5e"
+        },
+        {
+          "symbol": "Platform",
+          "sha256": "19487faa36b737fd49cc533b86f71ac23abff03964df96f7e0ef735c851cf596"
+        },
+        {
+          "symbol": "make_platform",
+          "sha256": "b0a8b27fba3a2c92a8100ea6f3e7875885f446a9e8c08f2b51a80b420a2ec64b"
+        },
+        {
+          "symbol": "Dataset",
+          "sha256": "a704d7ea57900efcf2dd467b7398cd792c85d267e296ccf1176ff3ba575ae85c"
+        },
+        {
+          "symbol": "generate_data",
+          "sha256": "fb0b0c10b2ec1dfdde563d80e1782cf47a168aef42ea4f818c4449121d3bf201"
+        }
+      ]
+    },
+    "pde_control/records.py": {
+      "source_sha256": "85c61b063b0730ff2dfde987bce2deb8ef46e0026718257d87871099bd74e6de",
+      "symbols": [
+        {
+          "symbol": "file_hash",
+          "sha256": "11f731aaae7302057c76c587906868bb3c174cf31a40d93572767b0bad46b774"
+        },
+        {
+          "symbol": "serializable",
+          "sha256": "68c6bc846f57f82153f8de83652f2e245f765dc0494bf466146f05031a362819"
+        },
+        {
+          "symbol": "canonical",
+          "sha256": "b4ab467659f34a62c0889eee66a4d46c01534e03c3e3717d7a4b4c334d2a4fb0"
+        },
+        {
+          "symbol": "digest",
+          "sha256": "2b686af939b58b99c3005e3656ea8bdc7cb6b55dcf09ff55f80dad5ceff7f164"
+        },
+        {
+          "symbol": "write_json",
+          "sha256": "023bafecc69d8fdfa1701ad031ff3e8e283b4df9d3f80d72839a36ac007badd3"
+        },
+        {
+          "symbol": "read_json",
+          "sha256": "d346896665fab5e494b1d54a7f19af7ba1242fc8941c414b3d7efbac75df110e"
+        },
+        {
+          "symbol": "exclusive",
+          "sha256": "32ab78008feb3878ddc8198ff332b851cb849d4f79c50b92cc59e1a28a2e0cfe"
+        }
+      ]
+    }
+  },
+  "edges": [
+    [
+      "pde_control.control",
+      "hashlib",
+      "sha256"
+    ],
+    [
+      "pde_control.control",
+      "numpy",
+      "*"
+    ],
+    [
+      "pde_control.e10.controllers",
+      "pde_control.e10.controllers.common",
+      "linear_policy"
+    ],
+    [
+      "pde_control.e10.controllers",
+      "pde_control.e10.controllers.dpc",
+      "DPCSpec"
+    ],
+    [
+      "pde_control.e10.controllers",
+      "pde_control.e10.controllers.dpc",
+      "design_dpc"
+    ],
+    [
+      "pde_control.e10.controllers",
+      "pde_control.e10.controllers.lr",
+      "design_lr"
+    ],
+    [
+      "pde_control.e10.controllers",
+      "pde_control.e10.controllers.lr",
+      "fit_logged_old_gain"
+    ],
+    [
+      "pde_control.e10.controllers",
+      "pde_control.e10.controllers.mpc",
+      "MPC"
+    ],
+    [
+      "pde_control.e10.controllers",
+      "pde_control.e10.controllers.mpc",
+      "MPCBatch"
+    ],
+    [
+      "pde_control.e10.controllers",
+      "pde_control.e10.controllers.mpc",
+      "MPCSpec"
+    ],
+    [
+      "pde_control.e10.controllers.common",
+      "numpy",
+      "*"
+    ],
+    [
+      "pde_control.e10.controllers.common",
+      "torch",
+      "*"
+    ],
+    [
+      "pde_control.e10.controllers.common",
+      "torch.func",
+      "functional_call"
+    ],
+    [
+      "pde_control.e10.controllers.common",
+      "torch.func",
+      "stack_module_state"
+    ],
+    [
+      "pde_control.e10.controllers.common",
+      "torch.func",
+      "vmap"
+    ],
+    [
+      "pde_control.e10.controllers.dpc",
+      "dataclasses",
+      "asdict"
+    ],
+    [
+      "pde_control.e10.controllers.dpc",
+      "dataclasses",
+      "dataclass"
+    ],
+    [
+      "pde_control.e10.controllers.dpc",
+      "numpy",
+      "*"
+    ],
+    [
+      "pde_control.e10.controllers.dpc",
+      "pathlib",
+      "Path"
+    ],
+    [
+      "pde_control.e10.controllers.dpc",
+      "pde_control.control",
+      "array_digest"
+    ],
+    [
+      "pde_control.e10.controllers.dpc",
+      "pde_control.e10.controllers.common",
+      "action_scale"
+    ],
+    [
+      "pde_control.e10.controllers.dpc",
+      "pde_control.e10.controllers.common",
+      "model_batch"
+    ],
+    [
+      "pde_control.e10.controllers.dpc",
+      "pde_control.e10.controllers.common",
+      "quad"
+    ],
+    [
+      "pde_control.e10.controllers.dpc",
+      "pde_control.e10.controllers.common",
+      "tensor"
+    ],
+    [
+      "pde_control.e10.controllers.dpc",
+      "pde_control.e6.l4.protected_dpc",
+      "_save_checkpoint"
+    ],
+    [
+      "pde_control.e10.controllers.dpc",
+      "time",
+      "*"
+    ],
+    [
+      "pde_control.e10.controllers.dpc",
+      "torch",
+      "*"
+    ],
+    [
+      "pde_control.e10.controllers.lr",
+      "math",
+      "*"
+    ],
+    [
+      "pde_control.e10.controllers.lr",
+      "numpy",
+      "*"
+    ],
+    [
+      "pde_control.e10.controllers.lr",
+      "pde_control.e10.controllers.common",
+      "action_scale"
+    ],
+    [
+      "pde_control.e10.controllers.lr",
+      "pde_control.e10.controllers.common",
+      "model_batch"
+    ],
+    [
+      "pde_control.e10.controllers.lr",
+      "pde_control.e10.controllers.common",
+      "tensor"
+    ],
+    [
+      "pde_control.e10.controllers.lr",
+      "pde_control.platform",
+      "dlqr"
+    ],
+    [
+      "pde_control.e10.controllers.lr",
+      "scipy",
+      "linalg"
+    ],
+    [
+      "pde_control.e10.controllers.lr",
+      "torch",
+      "*"
+    ],
+    [
+      "pde_control.e10.controllers.mpc",
+      "dataclasses",
+      "dataclass"
+    ],
+    [
+      "pde_control.e10.controllers.mpc",
+      "numpy",
+      "*"
+    ],
+    [
+      "pde_control.e10.controllers.mpc",
+      "pde_control.e10.controllers.common",
+      "action_scale"
+    ],
+    [
+      "pde_control.e10.controllers.mpc",
+      "pde_control.e10.controllers.common",
+      "model_batch"
+    ],
+    [
+      "pde_control.e10.controllers.mpc",
+      "pde_control.e10.controllers.common",
+      "quad"
+    ],
+    [
+      "pde_control.e10.controllers.mpc",
+      "pde_control.e10.controllers.common",
+      "tensor"
+    ],
+    [
+      "pde_control.e10.controllers.mpc",
+      "torch",
+      "*"
+    ],
+    [
+      "pde_control.e10.experiment_b",
+      "numpy",
+      "*"
+    ],
+    [
+      "pde_control.e10.experiment_c",
+      "dataclasses",
+      "dataclass"
+    ],
+    [
+      "pde_control.e10.experiment_c",
+      "numpy",
+      "*"
+    ],
+    [
+      "pde_control.e10.experiment_c",
+      "pde_control.e10.platforms.sampling",
+      "action_scale"
+    ],
+    [
+      "pde_control.e10.experiment_c",
+      "pde_control.e10.platforms.sampling",
+      "process_scale"
+    ],
+    [
+      "pde_control.e10.experiment_c",
+      "pde_control.e7b.l2.readings",
+      "observed_jump_readings"
+    ],
+    [
+      "pde_control.e10.experiment_c",
+      "pde_control.platform",
+      "Dataset"
+    ],
+    [
+      "pde_control.e10.fqe",
+      "numpy",
+      "*"
+    ],
+    [
+      "pde_control.e10.models",
+      "pde_control.e10.models.networks",
+      "Recipe"
+    ],
+    [
+      "pde_control.e10.models",
+      "pde_control.e10.models.networks",
+      "as_numpy_step"
+    ],
+    [
+      "pde_control.e10.models",
+      "pde_control.e10.models.networks",
+      "build_model"
+    ],
+    [
+      "pde_control.e10.models",
+      "pde_control.e10.models.training",
+      "TrainingUnit"
+    ],
+    [
+      "pde_control.e10.models",
+      "pde_control.e10.models.training",
+      "fit_units"
+    ],
+    [
+      "pde_control.e10.models",
+      "pde_control.e10.models.training",
+      "legacy_shuffle"
+    ],
+    [
+      "pde_control.e10.models",
+      "pde_control.e10.models.training",
+      "load_model"
+    ],
+    [
+      "pde_control.e10.models",
+      "pde_control.e10.models.training",
+      "save_model"
+    ],
+    [
+      "pde_control.e10.models",
+      "pde_control.e10.models.training",
+      "training_arrays"
+    ],
+    [
+      "pde_control.e10.models.networks",
+      "dataclasses",
+      "dataclass"
+    ],
+    [
+      "pde_control.e10.models.networks",
+      "dataclasses",
+      "replace"
+    ],
+    [
+      "pde_control.e10.models.networks",
+      "numpy",
+      "*"
+    ],
+    [
+      "pde_control.e10.models.networks",
+      "pde_control.models",
+      "FNO_LAYERS"
+    ],
+    [
+      "pde_control.e10.models.networks",
+      "pde_control.models",
+      "FNO_MODES"
+    ],
+    [
+      "pde_control.e10.models.networks",
+      "pde_control.models",
+      "FNO_PADDING"
+    ],
+    [
+      "pde_control.e10.models.networks",
+      "pde_control.models",
+      "FNO_WIDTH"
+    ],
+    [
+      "pde_control.e10.models.networks",
+      "pde_control.models",
+      "Spectral1d"
+    ],
+    [
+      "pde_control.e10.models.networks",
+      "torch",
+      "*"
+    ],
+    [
+      "pde_control.e10.models.networks",
+      "torch",
+      "nn"
+    ],
+    [
+      "pde_control.e10.models.networks",
+      "torch.nn",
+      "functional"
+    ],
+    [
+      "pde_control.e10.models.training",
+      "dataclasses",
+      "asdict"
+    ],
+    [
+      "pde_control.e10.models.training",
+      "dataclasses",
+      "dataclass"
+    ],
+    [
+      "pde_control.e10.models.training",
+      "math",
+      "ceil"
+    ],
+    [
+      "pde_control.e10.models.training",
+      "numpy",
+      "*"
+    ],
+    [
+      "pde_control.e10.models.training",
+      "pathlib",
+      "Path"
+    ],
+    [
+      "pde_control.e10.models.training",
+      "pde_control.e10.models.networks",
+      "Recipe"
+    ],
+    [
+      "pde_control.e10.models.training",
+      "pde_control.e10.models.networks",
+      "build_model"
+    ],
+    [
+      "pde_control.e10.models.training",
+      "pde_control.e5.l3.training",
+      "load_model"
+    ],
+    [
+      "pde_control.e10.models.training",
+      "pde_control.models",
+      "_atomic_save"
+    ],
+    [
+      "pde_control.e10.models.training",
+      "pde_control.models",
+      "_digest_data"
+    ],
+    [
+      "pde_control.e10.models.training",
+      "pde_control.models",
+      "learning_rate"
+    ],
+    [
+      "pde_control.e10.models.training",
+      "time",
+      "*"
+    ],
+    [
+      "pde_control.e10.models.training",
+      "torch",
+      "*"
+    ],
+    [
+      "pde_control.e10.models.training",
+      "torch.func",
+      "functional_call"
+    ],
+    [
+      "pde_control.e10.models.training",
+      "torch.func",
+      "stack_module_state"
+    ],
+    [
+      "pde_control.e10.models.training",
+      "torch.func",
+      "vmap"
+    ],
+    [
+      "pde_control.e10.platforms",
+      "functools",
+      "lru_cache"
+    ],
+    [
+      "pde_control.e10.platforms",
+      "numpy",
+      "*"
+    ],
+    [
+      "pde_control.e10.platforms",
+      "pathlib",
+      "Path"
+    ],
+    [
+      "pde_control.e10.platforms",
+      "pde_control.e10.platforms.periodic",
+      "PeriodicPlatform"
+    ],
+    [
+      "pde_control.e10.platforms",
+      "pde_control.e10.platforms.periodic",
+      "SPECS"
+    ],
+    [
+      "pde_control.e10.platforms",
+      "pde_control.e10.platforms.periodic",
+      "apply_old_correction"
+    ],
+    [
+      "pde_control.e10.platforms",
+      "pde_control.e3.l4.platform",
+      "NonlinearPlatform"
+    ],
+    [
+      "pde_control.e10.platforms",
+      "pde_control.e5.l1.portable_context",
+      "load_canonical_arrays"
+    ],
+    [
+      "pde_control.e10.platforms",
+      "pde_control.records",
+      "ROOT"
+    ],
+    [
+      "pde_control.e10.platforms",
+      "pde_control.records",
+      "file_hash"
+    ],
+    [
+      "pde_control.e10.platforms",
+      "pde_control.records",
+      "read_json"
+    ],
+    [
+      "pde_control.e10.platforms.anchor_mpc",
+      "pde_control.e10.controllers",
+      "MPC"
+    ],
+    [
+      "pde_control.e10.platforms.anchor_mpc",
+      "pde_control.e10.controllers",
+      "MPCBatch"
+    ],
+    [
+      "pde_control.e10.platforms.anchor_mpc",
+      "torch",
+      "*"
+    ],
+    [
+      "pde_control.e10.platforms.evaluation",
+      "dataclasses",
+      "dataclass"
+    ],
+    [
+      "pde_control.e10.platforms.evaluation",
+      "numpy",
+      "*"
+    ],
+    [
+      "pde_control.e10.platforms.evaluation",
+      "pathlib",
+      "Path"
+    ],
+    [
+      "pde_control.e10.platforms.evaluation",
+      "pde_control.e10.platforms",
+      "DEFAULT_DIVERGENCE_STEPS"
+    ],
+    [
+      "pde_control.e10.platforms.evaluation",
+      "pde_control.e10.platforms",
+      "DEFAULT_POLICY_STEPS"
+    ],
+    [
+      "pde_control.e10.platforms.evaluation",
+      "pde_control.e10.platforms",
+      "EVALUATION_COUNT"
+    ],
+    [
+      "pde_control.e10.platforms.evaluation",
+      "pde_control.e10.platforms",
+      "MPC_COUNT"
+    ],
+    [
+      "pde_control.e10.platforms.evaluation",
+      "pde_control.e10.platforms",
+      "design_initial"
+    ],
+    [
+      "pde_control.e10.platforms.evaluation",
+      "pde_control.e10.platforms",
+      "evaluation_initial"
+    ],
+    [
+      "pde_control.e10.platforms.evaluation",
+      "pde_control.e3.l1.evaluation",
+      "_old_tail"
+    ],
+    [
+      "pde_control.e10.platforms.evaluation",
+      "pde_control.e3.l4.refined_evaluation",
+      "RoundoffAwareStep"
+    ],
+    [
+      "pde_control.e10.platforms.evaluation",
+      "pde_control.platform",
+      "cost_matrix"
+    ],
+    [
+      "pde_control.e10.platforms.evaluation",
+      "time",
+      "*"
+    ],
+    [
+      "pde_control.e10.platforms.frozen_inputs",
+      "dataclasses",
+      "asdict"
+    ],
+    [
+      "pde_control.e10.platforms.frozen_inputs",
+      "numpy",
+      "*"
+    ],
+    [
+      "pde_control.e10.platforms.frozen_inputs",
+      "pde_control.control",
+      "array_digest"
+    ],
+    [
+      "pde_control.e10.platforms.frozen_inputs",
+      "pde_control.e10.platforms",
+      "EVALUATION_COUNT"
+    ],
+    [
+      "pde_control.e10.platforms.frozen_inputs",
+      "pde_control.e10.platforms",
+      "MPC_COUNT"
+    ],
+    [
+      "pde_control.e10.platforms.frozen_inputs",
+      "pde_control.e10.platforms",
+      "design_initial"
+    ],
+    [
+      "pde_control.e10.platforms.frozen_inputs",
+      "pde_control.e10.platforms",
+      "evaluation_initial"
+    ],
+    [
+      "pde_control.e10.platforms.frozen_inputs",
+      "pde_control.e10.platforms",
+      "make_platform"
+    ],
+    [
+      "pde_control.e10.platforms.frozen_inputs",
+      "pde_control.e10.platforms.periodic",
+      "PeriodicPlatform"
+    ],
+    [
+      "pde_control.e10.platforms.frozen_inputs",
+      "pde_control.e10.platforms.periodic",
+      "SPECS"
+    ],
+    [
+      "pde_control.e10.platforms.periodic",
+      "dataclasses",
+      "asdict"
+    ],
+    [
+      "pde_control.e10.platforms.periodic",
+      "dataclasses",
+      "dataclass"
+    ],
+    [
+      "pde_control.e10.platforms.periodic",
+      "numpy",
+      "*"
+    ],
+    [
+      "pde_control.e10.platforms.periodic",
+      "pde_control.e3.l4.platform",
+      "_phi_functions"
+    ],
+    [
+      "pde_control.e10.platforms.periodic",
+      "pde_control.platform",
+      "cost_matrix"
+    ],
+    [
+      "pde_control.e10.platforms.periodic",
+      "pde_control.platform",
+      "dlqr"
+    ],
+    [
+      "pde_control.e10.platforms.periodic",
+      "pde_control.platform",
+      "radius"
+    ],
+    [
+      "pde_control.e10.platforms.positive",
+      "pde_control.e10.models",
+      "Recipe"
+    ],
+    [
+      "pde_control.e10.platforms.references",
+      "pde_control.e10.controllers",
+      "DPCSpec"
+    ],
+    [
+      "pde_control.e10.platforms.references",
+      "pde_control.e10.controllers",
+      "MPCSpec"
+    ],
+    [
+      "pde_control.e10.platforms.sampling",
+      "math",
+      "*"
+    ],
+    [
+      "pde_control.e10.platforms.sampling",
+      "numpy",
+      "*"
+    ],
+    [
+      "pde_control.e10.platforms.sampling",
+      "pde_control.platform",
+      "A_RMS"
+    ],
+    [
+      "pde_control.e10.platforms.sampling",
+      "pde_control.platform",
+      "Dataset"
+    ],
+    [
+      "pde_control.e10.platforms.sampling",
+      "pde_control.platform",
+      "PROCESS_STD"
+    ],
+    [
+      "pde_control.e10.platforms.sampling",
+      "pde_control.platform",
+      "generate_data"
+    ],
+    [
+      "pde_control.e10.production",
+      "contextlib",
+      "ExitStack"
+    ],
+    [
+      "pde_control.e10.production",
+      "datetime",
+      "datetime"
+    ],
+    [
+      "pde_control.e10.production",
+      "numpy",
+      "*"
+    ],
+    [
+      "pde_control.e10.production",
+      "pathlib",
+      "Path"
+    ],
+    [
+      "pde_control.e10.production",
+      "pde_control.e10.analysis.report",
+      "emit"
+    ],
+    [
+      "pde_control.e10.production",
+      "pde_control.e10.experiment_b",
+      "DOSES"
+    ],
+    [
+      "pde_control.e10.production",
+      "pde_control.e10.experiment_b",
+      "select_clusters"
+    ],
+    [
+      "pde_control.e10.production",
+      "pde_control.e10.experiment_c",
+      "POLLUTION_ARMS"
+    ],
+    [
+      "pde_control.e10.production",
+      "pde_control.e10.ledger",
+      "RehearsalLedger"
+    ],
+    [
+      "pde_control.e10.production",
+      "pde_control.e10.ledger",
+      "digest"
+    ],
+    [
+      "pde_control.e10.production",
+      "pde_control.e10.production_batch",
+      "design_group"
+    ],
+    [
+      "pde_control.e10.production",
+      "pde_control.e10.production_batch",
+      "persist_preseal"
+    ],
+    [
+      "pde_control.e10.production",
+      "pde_control.e10.production_batch",
+      "presealed_design"
+    ],
+    [
+      "pde_control.e10.production",
+      "pde_control.e10.production_data",
+      "intervention"
+    ],
+    [
+      "pde_control.e10.production",
+      "pde_control.e10.production_data",
+      "load_bundle"
+    ],
+    [
+      "pde_control.e10.production",
+      "pde_control.e10.production_data",
+      "natural"
+    ],
+    [
+      "pde_control.e10.production",
+      "pde_control.e10.production_data",
+      "pin"
+    ],
+    [
+      "pde_control.e10.production",
+      "pde_control.e10.production_data",
+      "verify"
+    ],
+    [
+      "pde_control.e10.production",
+      "pde_control.e10.production_science",
+      "Science"
+    ],
+    [
+      "pde_control.e10.production",
+      "pde_control.e10.production_science",
+      "fit_models"
+    ],
+    [
+      "pde_control.e10.production",
+      "pde_control.e10.production_science",
+      "load_fit"
+    ],
+    [
+      "pde_control.e10.production",
+      "pde_control.e10.protocol",
+      "approved"
+    ],
+    [
+      "pde_control.e10.production",
+      "pde_control.e10.protocol",
+      "c_score"
+    ],
+    [
+      "pde_control.e10.production",
+      "pde_control.e10.protocol",
+      "gain_design_failed"
+    ],
+    [
+      "pde_control.e10.production",
+      "pde_control.records",
+      "exclusive"
+    ],
+    [
+      "pde_control.e10.production",
+      "pde_control.records",
+      "file_hash"
+    ],
+    [
+      "pde_control.e10.production",
+      "pde_control.records",
+      "read_json"
+    ],
+    [
+      "pde_control.e10.production",
+      "pde_control.records",
+      "serializable"
+    ],
+    [
+      "pde_control.e10.production",
+      "pde_control.records",
+      "write_json"
+    ],
+    [
+      "pde_control.e10.production",
+      "tempfile",
+      "TemporaryDirectory"
+    ],
+    [
+      "pde_control.e10.production_batch",
+      "dataclasses",
+      "asdict"
+    ],
+    [
+      "pde_control.e10.production_batch",
+      "numpy",
+      "*"
+    ],
+    [
+      "pde_control.e10.production_batch",
+      "pde_control.e10.controllers",
+      "design_dpc"
+    ],
+    [
+      "pde_control.e10.production_batch",
+      "pde_control.e10.production_data",
+      "pin"
+    ],
+    [
+      "pde_control.e10.production_batch",
+      "pde_control.e10.production_science",
+      "PESSIMISTIC"
+    ],
+    [
+      "pde_control.e10.production_batch",
+      "pde_control.records",
+      "read_json"
+    ],
+    [
+      "pde_control.e10.production_batch",
+      "pde_control.records",
+      "serializable"
+    ],
+    [
+      "pde_control.e10.production_batch",
+      "pde_control.records",
+      "write_json"
+    ],
+    [
+      "pde_control.e10.production_data",
+      "dataclasses",
+      "dataclass"
+    ],
+    [
+      "pde_control.e10.production_data",
+      "numpy",
+      "*"
+    ],
+    [
+      "pde_control.e10.production_data",
+      "pathlib",
+      "Path"
+    ],
+    [
+      "pde_control.e10.production_data",
+      "pde_control.e10.experiment_c",
+      "POLLUTION_ARMS"
+    ],
+    [
+      "pde_control.e10.production_data",
+      "pde_control.e10.experiment_c",
+      "continuous_holdout_blocks"
+    ],
+    [
+      "pde_control.e10.production_data",
+      "pde_control.e10.experiment_c",
+      "extend_log_budget"
+    ],
+    [
+      "pde_control.e10.production_data",
+      "pde_control.e10.experiment_c",
+      "history_rows"
+    ],
+    [
+      "pde_control.e10.production_data",
+      "pde_control.e10.experiment_c",
+      "paired_history"
+    ],
+    [
+      "pde_control.e10.production_data",
+      "pde_control.e10.experiment_c",
+      "pool_mixture"
+    ],
+    [
+      "pde_control.e10.production_data",
+      "pde_control.e10.ledger",
+      "utcnow"
+    ],
+    [
+      "pde_control.e10.production_data",
+      "pde_control.e10.platforms.sampling",
+      "sample"
+    ],
+    [
+      "pde_control.e10.production_data",
+      "pde_control.e5.l3.data",
+      "_save_dataset"
+    ],
+    [
+      "pde_control.e10.production_data",
+      "pde_control.platform",
+      "Dataset"
+    ],
+    [
+      "pde_control.e10.production_data",
+      "pde_control.records",
+      "exclusive"
+    ],
+    [
+      "pde_control.e10.production_data",
+      "pde_control.records",
+      "file_hash"
+    ],
+    [
+      "pde_control.e10.production_data",
+      "pde_control.records",
+      "read_json"
+    ],
+    [
+      "pde_control.e10.production_data",
+      "pde_control.records",
+      "write_json"
+    ],
+    [
+      "pde_control.e10.production_science",
+      "copy",
+      "deepcopy"
+    ],
+    [
+      "pde_control.e10.production_science",
+      "dataclasses",
+      "asdict"
+    ],
+    [
+      "pde_control.e10.production_science",
+      "dataclasses",
+      "replace"
+    ],
+    [
+      "pde_control.e10.production_science",
+      "numpy",
+      "*"
+    ],
+    [
+      "pde_control.e10.production_science",
+      "pathlib",
+      "Path"
+    ],
+    [
+      "pde_control.e10.production_science",
+      "pde_control.e10.controllers",
+      "MPC"
+    ],
+    [
+      "pde_control.e10.production_science",
+      "pde_control.e10.controllers",
+      "design_dpc"
+    ],
+    [
+      "pde_control.e10.production_science",
+      "pde_control.e10.controllers",
+      "design_lr"
+    ],
+    [
+      "pde_control.e10.production_science",
+      "pde_control.e10.controllers",
+      "fit_logged_old_gain"
+    ],
+    [
+      "pde_control.e10.production_science",
+      "pde_control.e10.controllers",
+      "linear_policy"
+    ],
+    [
+      "pde_control.e10.production_science",
+      "pde_control.e10.experiment_b",
+      "construct"
+    ],
+    [
+      "pde_control.e10.production_science",
+      "pde_control.e10.fqe",
+      "lstd"
+    ],
+    [
+      "pde_control.e10.production_science",
+      "pde_control.e10.fqe",
+      "neural"
+    ],
+    [
+      "pde_control.e10.production_science",
+      "pde_control.e10.models",
+      "TrainingUnit"
+    ],
+    [
+      "pde_control.e10.production_science",
+      "pde_control.e10.models",
+      "fit_units"
+    ],
+    [
+      "pde_control.e10.production_science",
+      "pde_control.e10.models",
+      "load_model"
+    ],
+    [
+      "pde_control.e10.production_science",
+      "pde_control.e10.models",
+      "save_model"
+    ],
+    [
+      "pde_control.e10.production_science",
+      "pde_control.e10.platforms",
+      "DEFAULT_DIVERGENCE_STEPS"
+    ],
+    [
+      "pde_control.e10.production_science",
+      "pde_control.e10.platforms",
+      "DEFAULT_POLICY_STEPS"
+    ],
+    [
+      "pde_control.e10.production_science",
+      "pde_control.e10.platforms",
+      "MPC_COUNT"
+    ],
+    [
+      "pde_control.e10.production_science",
+      "pde_control.e10.platforms",
+      "MPC_READING_COUNT"
+    ],
+    [
+      "pde_control.e10.production_science",
+      "pde_control.e10.platforms",
+      "design_initial"
+    ],
+    [
+      "pde_control.e10.production_science",
+      "pde_control.e10.platforms",
+      "evaluation_initial"
+    ],
+    [
+      "pde_control.e10.production_science",
+      "pde_control.e10.platforms.anchor_mpc",
+      "anchor_policy"
+    ],
+    [
+      "pde_control.e10.production_science",
+      "pde_control.e10.platforms.evaluation",
+      "evaluate"
+    ],
+    [
+      "pde_control.e10.production_science",
+      "pde_control.e10.platforms.positive",
+      "recipe_for"
+    ],
+    [
+      "pde_control.e10.production_science",
+      "pde_control.e10.platforms.references",
+      "inputs"
+    ],
+    [
+      "pde_control.e10.production_science",
+      "pde_control.e10.platforms.stage0",
+      "_rollout_record"
+    ],
+    [
+      "pde_control.e10.production_science",
+      "pde_control.e10.production_data",
+      "pin"
+    ],
+    [
+      "pde_control.e10.production_science",
+      "pde_control.e10.production_data",
+      "verify"
+    ],
+    [
+      "pde_control.e10.production_science",
+      "pde_control.e10.protocol",
+      "fallback_outcome"
+    ],
+    [
+      "pde_control.e10.production_science",
+      "pde_control.e10.protocol",
+      "gain_design_failed"
+    ],
+    [
+      "pde_control.e10.production_science",
+      "pde_control.e10.protocol",
+      "outcome"
+    ],
+    [
+      "pde_control.e10.production_science",
+      "pde_control.e10.readings",
+      "free_background"
+    ],
+    [
+      "pde_control.e10.production_science",
+      "pde_control.e10.readings",
+      "policy_readings"
+    ],
+    [
+      "pde_control.e10.production_science",
+      "pde_control.e10.readings",
+      "truth_readings"
+    ],
+    [
+      "pde_control.e10.production_science",
+      "pde_control.e8.readings",
+      "fit_ls_response"
+    ],
+    [
+      "pde_control.e10.production_science",
+      "pde_control.records",
+      "file_hash"
+    ],
+    [
+      "pde_control.e10.production_science",
+      "pde_control.records",
+      "read_json"
+    ],
+    [
+      "pde_control.e10.production_science",
+      "pde_control.records",
+      "write_json"
+    ],
+    [
+      "pde_control.e10.production_science",
+      "torch",
+      "*"
+    ],
+    [
+      "pde_control.e10.protocol",
+      "dataclasses",
+      "dataclass"
+    ],
+    [
+      "pde_control.e10.protocol",
+      "hashlib",
+      "*"
+    ],
+    [
+      "pde_control.e10.protocol",
+      "math",
+      "*"
+    ],
+    [
+      "pde_control.e10.protocol",
+      "numpy",
+      "*"
+    ],
+    [
+      "pde_control.e10.readings",
+      "numpy",
+      "*"
+    ],
+    [
+      "pde_control.e10.readings",
+      "pde_control.e2.l4.slopes",
+      "_fit"
+    ],
+    [
+      "pde_control.e10.readings",
+      "pde_control.e2.l4.slopes",
+      "_slopes"
+    ],
+    [
+      "pde_control.e10.readings",
+      "pde_control.e5.l2.readings",
+      "DEFINITIONS"
+    ],
+    [
+      "pde_control.e10.readings",
+      "pde_control.e9.l2.readings",
+      "measure_e1"
+    ],
+    [
+      "pde_control.e10.readings",
+      "pde_control.e9.l2.readings",
+      "measure_e10"
+    ],
+    [
+      "pde_control.e10.readings",
+      "pde_control.e9.l2.readings",
+      "measure_ensemble"
+    ],
+    [
+      "pde_control.e10.readings",
+      "pde_control.e9.l2.readings",
+      "measure_ensemble_action"
+    ],
+    [
+      "pde_control.e10.readings",
+      "pde_control.e9.l2.readings",
+      "measure_pe"
+    ],
+    [
+      "pde_control.e10.readings",
+      "pde_control.e9.l2.readings",
+      "predict_numpy"
+    ],
+    [
+      "pde_control.e10x.measure",
+      "numpy",
+      "*"
+    ],
+    [
+      "pde_control.e10x.measure",
+      "os",
+      "*"
+    ],
+    [
+      "pde_control.e10x.measure",
+      "pde_control.control",
+      "array_digest"
+    ],
+    [
+      "pde_control.e10x.measure",
+      "pde_control.e10.controllers",
+      "fit_logged_old_gain"
+    ],
+    [
+      "pde_control.e10x.measure",
+      "pde_control.e10.controllers",
+      "linear_policy"
+    ],
+    [
+      "pde_control.e10x.measure",
+      "pde_control.e10.ledger",
+      "utcnow"
+    ],
+    [
+      "pde_control.e10x.measure",
+      "pde_control.e10.models",
+      "load_model"
+    ],
+    [
+      "pde_control.e10x.measure",
+      "pde_control.e10.protocol",
+      "gain_design_failed"
+    ],
+    [
+      "pde_control.e10x.measure",
+      "pde_control.e10.readings",
+      "_ratio"
+    ],
+    [
+      "pde_control.e10x.measure",
+      "pde_control.e10.readings",
+      "_rollout"
+    ],
+    [
+      "pde_control.e10x.measure",
+      "pde_control.e10x.measure_io",
+      "METHODS"
+    ],
+    [
+      "pde_control.e10x.measure",
+      "pde_control.e10x.measure_io",
+      "check_roster"
+    ],
+    [
+      "pde_control.e10x.measure",
+      "pde_control.e10x.measure_io",
+      "checked"
+    ],
+    [
+      "pde_control.e10x.measure",
+      "pde_control.e10x.measure_io",
+      "design_inputs"
+    ],
+    [
+      "pde_control.e10x.measure",
+      "pde_control.e10x.measure_io",
+      "extract"
+    ],
+    [
+      "pde_control.e10x.measure",
+      "pde_control.e10x.measure_io",
+      "load_case"
+    ],
+    [
+      "pde_control.e10x.measure",
+      "pde_control.e10x.measure_io",
+      "load_original"
+    ],
+    [
+      "pde_control.e10x.measure",
+      "pde_control.e10x.measure_io",
+      "output_path"
+    ],
+    [
+      "pde_control.e10x.measure",
+      "pde_control.e10x.measure_io",
+      "read_json"
+    ],
+    [
+      "pde_control.e10x.measure",
+      "pde_control.e10x.measure_io",
+      "roster_entry"
+    ],
+    [
+      "pde_control.e10x.measure",
+      "pde_control.e10x.measure_io",
+      "seal"
+    ],
+    [
+      "pde_control.e10x.measure",
+      "pde_control.e9.l2.readings",
+      "predict_numpy"
+    ],
+    [
+      "pde_control.e10x.measure",
+      "torch",
+      "*"
+    ],
+    [
+      "pde_control.e10x.measure_io",
+      "contextlib",
+      "closing"
+    ],
+    [
+      "pde_control.e10x.measure_io",
+      "json",
+      "*"
+    ],
+    [
+      "pde_control.e10x.measure_io",
+      "numpy",
+      "*"
+    ],
+    [
+      "pde_control.e10x.measure_io",
+      "os",
+      "*"
+    ],
+    [
+      "pde_control.e10x.measure_io",
+      "pathlib",
+      "Path"
+    ],
+    [
+      "pde_control.e10x.measure_io",
+      "pde_control.control",
+      "array_digest"
+    ],
+    [
+      "pde_control.e10x.measure_io",
+      "pde_control.e10.ledger",
+      "digest"
+    ],
+    [
+      "pde_control.e10x.measure_io",
+      "pde_control.e10.platforms.periodic",
+      "SPECS"
+    ],
+    [
+      "pde_control.e10x.measure_io",
+      "pde_control.records",
+      "file_hash"
+    ],
+    [
+      "pde_control.e10x.measure_io",
+      "re",
+      "*"
+    ],
+    [
+      "pde_control.e10x.measure_io",
+      "sqlite3",
+      "*"
+    ],
+    [
+      "pde_control.e10x.measure_io",
+      "tempfile",
+      "NamedTemporaryFile"
+    ],
+    [
+      "pde_control.e10x.redesign_science",
+      "dataclasses",
+      "asdict"
+    ],
+    [
+      "pde_control.e10x.redesign_science",
+      "numpy",
+      "*"
+    ],
+    [
+      "pde_control.e10x.redesign_science",
+      "pde_control.e10.controllers",
+      "design_dpc"
+    ],
+    [
+      "pde_control.e10x.redesign_science",
+      "pde_control.e10.controllers",
+      "design_lr"
+    ],
+    [
+      "pde_control.e10x.redesign_science",
+      "pde_control.e10.controllers",
+      "linear_policy"
+    ],
+    [
+      "pde_control.e10x.redesign_science",
+      "pde_control.e10.platforms",
+      "design_initial"
+    ],
+    [
+      "pde_control.e10x.redesign_science",
+      "pde_control.e10.platforms.references",
+      "inputs"
+    ],
+    [
+      "pde_control.e10x.redesign_science",
+      "pde_control.e10.production_science",
+      "Science"
+    ],
+    [
+      "pde_control.e10x.redesign_science",
+      "pde_control.e10.protocol",
+      "gain_design_failed"
+    ],
+    [
+      "pde_control.e10x.redesign_science",
+      "pde_control.e10.readings",
+      "policy_readings"
+    ],
+    [
+      "pde_control.e10x.redesign_science",
+      "types",
+      "SimpleNamespace"
+    ],
+    [
+      "pde_control.e11.oned.science",
+      "numpy",
+      "*"
+    ],
+    [
+      "pde_control.e11.oned.science",
+      "pde_control.e10.controllers",
+      "design_dpc"
+    ],
+    [
+      "pde_control.e11.oned.science",
+      "pde_control.e10.controllers",
+      "design_lr"
+    ],
+    [
+      "pde_control.e11.oned.science",
+      "pde_control.e10.controllers",
+      "fit_logged_old_gain"
+    ],
+    [
+      "pde_control.e11.oned.science",
+      "pde_control.e10.platforms",
+      "design_initial"
+    ],
+    [
+      "pde_control.e11.oned.science",
+      "pde_control.e10.platforms.references",
+      "inputs"
+    ],
+    [
+      "pde_control.e11.oned.science",
+      "pde_control.e10.protocol",
+      "approved"
+    ],
+    [
+      "pde_control.e11.oned.science",
+      "pde_control.e10.protocol",
+      "gain_design_failed"
+    ],
+    [
+      "pde_control.e11.oned.science",
+      "pde_control.e10.readings",
+      "d0"
+    ],
+    [
+      "pde_control.e11.oned.science",
+      "pde_control.e10.readings",
+      "lcons"
+    ],
+    [
+      "pde_control.e11.oned.science",
+      "pde_control.e10.readings",
+      "measure_e1"
+    ],
+    [
+      "pde_control.e11.oned.science",
+      "pde_control.e10.readings",
+      "measure_e10"
+    ],
+    [
+      "pde_control.e11.oned.science",
+      "pde_control.e10.readings",
+      "measure_ensemble"
+    ],
+    [
+      "pde_control.e11.oned.science",
+      "pde_control.e10.readings",
+      "measure_ensemble_action"
+    ],
+    [
+      "pde_control.e11.oned.science",
+      "pde_control.e10.readings",
+      "measure_pe"
+    ],
+    [
+      "pde_control.e11.oned.science",
+      "pde_control.e10.readings",
+      "observed_e10"
+    ],
+    [
+      "pde_control.e11.oned.science",
+      "pde_control.e10.readings",
+      "predict_numpy"
+    ],
+    [
+      "pde_control.e11.oned.science",
+      "pde_control.e10.readings",
+      "truth_readings"
+    ],
+    [
+      "pde_control.e11.oned.science",
+      "pde_control.e10x.measure",
+      "RECIPE"
+    ],
+    [
+      "pde_control.e11.oned.science",
+      "pde_control.e10x.measure",
+      "_gain"
+    ],
+    [
+      "pde_control.e11.oned.science",
+      "pde_control.e10x.measure",
+      "_kappa"
+    ],
+    [
+      "pde_control.e11.oned.science",
+      "pde_control.e10x.measure",
+      "_policy_readouts"
+    ],
+    [
+      "pde_control.e11.oned.science",
+      "pde_control.e10x.measure",
+      "corrected_model"
+    ],
+    [
+      "pde_control.e11.oned.science",
+      "pde_control.e10x.measure",
+      "response_bootstrap"
+    ],
+    [
+      "pde_control.e11.oned.science",
+      "pde_control.e11.oned.ledger",
+      "CORRECTED"
+    ],
+    [
+      "pde_control.e11.oned.science",
+      "pde_control.e11.oned.ledger",
+      "METHODS"
+    ],
+    [
+      "pde_control.e11.oned.science",
+      "pde_control.e11.oned.ledger",
+      "NATURAL"
+    ],
+    [
+      "pde_control.e11.oned.worker",
+      "io",
+      "*"
+    ],
+    [
+      "pde_control.e11.oned.worker",
+      "numpy",
+      "*"
+    ],
+    [
+      "pde_control.e11.oned.worker",
+      "os",
+      "*"
+    ],
+    [
+      "pde_control.e11.oned.worker",
+      "pathlib",
+      "Path"
+    ],
+    [
+      "pde_control.e11.oned.worker",
+      "pde_control.e10.production_data",
+      "load_bundle"
+    ],
+    [
+      "pde_control.e11.oned.worker",
+      "pde_control.e10.production_science",
+      "Science"
+    ],
+    [
+      "pde_control.e11.oned.worker",
+      "pde_control.e10.production_science",
+      "fit_models"
+    ],
+    [
+      "pde_control.e11.oned.worker",
+      "pde_control.e10.production_science",
+      "load_fit"
+    ],
+    [
+      "pde_control.e11.oned.worker",
+      "pde_control.e10x.redesign_science",
+      "true_endpoint"
+    ],
+    [
+      "pde_control.e11.oned.worker",
+      "pde_control.e11.oned.ledger",
+      "CORRECTED"
+    ],
+    [
+      "pde_control.e11.oned.worker",
+      "pde_control.e11.oned.ledger",
+      "Ledger"
+    ],
+    [
+      "pde_control.e11.oned.worker",
+      "pde_control.e11.oned.ledger",
+      "METHODS"
+    ],
+    [
+      "pde_control.e11.oned.worker",
+      "pde_control.e11.oned.ledger",
+      "NATURAL"
+    ],
+    [
+      "pde_control.e11.oned.worker",
+      "pde_control.e11.oned.science",
+      "common_readings"
+    ],
+    [
+      "pde_control.e11.oned.worker",
+      "pde_control.e11.oned.science",
+      "controller_design"
+    ],
+    [
+      "pde_control.e11.oned.worker",
+      "pde_control.e11.oned.science",
+      "decisions"
+    ],
+    [
+      "pde_control.e11.oned.worker",
+      "pde_control.e11.oned.science",
+      "design_required"
+    ],
+    [
+      "pde_control.e11.oned.worker",
+      "pde_control.e11.oned.science",
+      "diagnostics"
+    ],
+    [
+      "pde_control.e11.oned.worker",
+      "pde_control.e11.oned.science",
+      "estimate_response"
+    ],
+    [
+      "pde_control.e11.oned.worker",
+      "pde_control.e11.oned.science",
+      "identify"
+    ],
+    [
+      "pde_control.e11.oned.worker",
+      "pde_control.e11.oned.science",
+      "model_with_response"
+    ],
+    [
+      "pde_control.e11.oned.worker",
+      "pde_control.e11.oned.science",
+      "predicted_ratios"
+    ],
+    [
+      "pde_control.e11.oned.worker",
+      "pde_control.e11.oned.science",
+      "score_d0"
+    ],
+    [
+      "pde_control.e11.oned.worker",
+      "pde_control.e11.oned.scope",
+      "ROOT"
+    ],
+    [
+      "pde_control.e11.oned.worker",
+      "pde_control.e11.oned.scope",
+      "checked"
+    ],
+    [
+      "pde_control.e11.oned.worker",
+      "pde_control.e11.oned.scope",
+      "confined"
+    ],
+    [
+      "pde_control.e11.oned.worker",
+      "pde_control.e11.oned.scope",
+      "pin"
+    ],
+    [
+      "pde_control.e11.oned.worker",
+      "pde_control.e11.oned.scope",
+      "utc"
+    ],
+    [
+      "pde_control.e11.oned.worker",
+      "pde_control.records",
+      "digest"
+    ],
+    [
+      "pde_control.e11.oned.worker",
+      "pde_control.records",
+      "read_json"
+    ],
+    [
+      "pde_control.e11.oned.worker",
+      "pde_control.records",
+      "write_json"
+    ],
+    [
+      "pde_control.e2.l3.extensions.constant_dev",
+      "copy",
+      "deepcopy"
+    ],
+    [
+      "pde_control.e2.l3.extensions.constant_dev",
+      "pde_control.e2.l3.variants",
+      "InterfaceMixin"
+    ],
+    [
+      "pde_control.e2.l3.extensions.constant_dev",
+      "pde_control.models",
+      "ResidualModel"
+    ],
+    [
+      "pde_control.e2.l3.extensions.constant_dev",
+      "pde_control.models",
+      "array64"
+    ],
+    [
+      "pde_control.e2.l3.extensions.constant_dev",
+      "torch",
+      "*"
+    ],
+    [
+      "pde_control.e2.l3.extensions.constant_dev",
+      "torch",
+      "nn"
+    ],
+    [
+      "pde_control.e2.l3.variants",
+      "copy",
+      "deepcopy"
+    ],
+    [
+      "pde_control.e2.l3.variants",
+      "dataclasses",
+      "asdict"
+    ],
+    [
+      "pde_control.e2.l3.variants",
+      "math",
+      "*"
+    ],
+    [
+      "pde_control.e2.l3.variants",
+      "pde_control.e2.l3.identity",
+      "VARIANTS"
+    ],
+    [
+      "pde_control.e2.l3.variants",
+      "pde_control.models",
+      "DTYPE"
+    ],
+    [
+      "pde_control.e2.l3.variants",
+      "pde_control.models",
+      "DeepONet"
+    ],
+    [
+      "pde_control.e2.l3.variants",
+      "pde_control.models",
+      "ResidualModel"
+    ],
+    [
+      "pde_control.e2.l3.variants",
+      "pde_control.models",
+      "Scale"
+    ],
+    [
+      "pde_control.e2.l3.variants",
+      "pde_control.models",
+      "_mlp"
+    ],
+    [
+      "pde_control.e2.l3.variants",
+      "pde_control.models",
+      "array64"
+    ],
+    [
+      "pde_control.e2.l3.variants",
+      "torch",
+      "*"
+    ],
+    [
+      "pde_control.e2.l3.variants",
+      "torch",
+      "nn"
+    ],
+    [
+      "pde_control.e2.l4.slopes",
+      "numpy",
+      "*"
+    ],
+    [
+      "pde_control.e3.l1.evaluation",
+      "numpy",
+      "*"
+    ],
+    [
+      "pde_control.e3.l3.models",
+      "pde_control.e2.l3.extensions.constant_dev",
+      "ConstantDeviation"
+    ],
+    [
+      "pde_control.e3.l3.models",
+      "pde_control.e2.l3.variants",
+      "build_variant"
+    ],
+    [
+      "pde_control.e3.l3.models",
+      "pde_control.models",
+      "Scale"
+    ],
+    [
+      "pde_control.e3.l3.models",
+      "pde_control.models",
+      "_build_model"
+    ],
+    [
+      "pde_control.e3.l4.calibration",
+      "hashlib",
+      "*"
+    ],
+    [
+      "pde_control.e3.l4.calibration",
+      "numpy",
+      "*"
+    ],
+    [
+      "pde_control.e3.l4.platform",
+      "dataclasses",
+      "dataclass"
+    ],
+    [
+      "pde_control.e3.l4.platform",
+      "math",
+      "factorial"
+    ],
+    [
+      "pde_control.e3.l4.platform",
+      "numpy",
+      "*"
+    ],
+    [
+      "pde_control.e3.l4.platform",
+      "pde_control.platform",
+      "DT"
+    ],
+    [
+      "pde_control.e3.l4.platform",
+      "pde_control.platform",
+      "N"
+    ],
+    [
+      "pde_control.e3.l4.platform",
+      "pde_control.platform",
+      "Platform"
+    ],
+    [
+      "pde_control.e3.l4.platform",
+      "pde_control.platform",
+      "REACTION"
+    ],
+    [
+      "pde_control.e3.l4.platform",
+      "pde_control.platform",
+      "make_platform"
+    ],
+    [
+      "pde_control.e3.l4.refined_evaluation",
+      "numpy",
+      "*"
+    ],
+    [
+      "pde_control.e3.l4.refined_evaluation",
+      "pde_control.e3.l4.platform",
+      "NonlinearPlatform"
+    ],
+    [
+      "pde_control.e3.l4.refined_evaluation",
+      "pde_control.e3.l4.truth",
+      "CheckedStep"
+    ],
+    [
+      "pde_control.e3.l4.truth",
+      "numpy",
+      "*"
+    ],
+    [
+      "pde_control.e3.l4.truth",
+      "pde_control.e3.l4.calibration",
+      "calibration_sample"
+    ],
+    [
+      "pde_control.e3.l4.truth",
+      "pde_control.e3.l4.platform",
+      "NonlinearPlatform"
+    ],
+    [
+      "pde_control.e3.l4.truth",
+      "pde_control.platform",
+      "A_RMS"
+    ],
+    [
+      "pde_control.e4.l2.readings",
+      "pde_control.e3.l2.predictor",
+      "DEFINITIONS"
+    ],
+    [
+      "pde_control.e5.l1.portable_context",
+      "dataclasses",
+      "dataclass"
+    ],
+    [
+      "pde_control.e5.l1.portable_context",
+      "numpy",
+      "*"
+    ],
+    [
+      "pde_control.e5.l1.portable_context",
+      "pathlib",
+      "Path"
+    ],
+    [
+      "pde_control.e5.l1.portable_context",
+      "pde_control.control",
+      "array_digest"
+    ],
+    [
+      "pde_control.e5.l1.portable_context",
+      "pde_control.platform",
+      "Platform"
+    ],
+    [
+      "pde_control.e5.l1.portable_context",
+      "pde_control.records",
+      "file_hash"
+    ],
+    [
+      "pde_control.e5.l1.portable_context",
+      "pde_control.records",
+      "read_json"
+    ],
+    [
+      "pde_control.e5.l2.readings",
+      "pde_control.e4.l2.readings",
+      "DEFINITIONS"
+    ],
+    [
+      "pde_control.e5.l3.data",
+      "numpy",
+      "*"
+    ],
+    [
+      "pde_control.e5.l3.data",
+      "os",
+      "*"
+    ],
+    [
+      "pde_control.e5.l3.data",
+      "pathlib",
+      "Path"
+    ],
+    [
+      "pde_control.e5.l3.data",
+      "tempfile",
+      "*"
+    ],
+    [
+      "pde_control.e5.l3.training",
+      "pathlib",
+      "Path"
+    ],
+    [
+      "pde_control.e5.l3.training",
+      "pde_control.linear_models",
+      "LeastSquaresModel"
+    ],
+    [
+      "pde_control.e5.l3.training",
+      "pde_control.models",
+      "DTYPE"
+    ],
+    [
+      "pde_control.e5.l3.training",
+      "pde_control.models",
+      "FNO"
+    ],
+    [
+      "pde_control.e5.l3.training",
+      "pde_control.models",
+      "FNO_LAYERS"
+    ],
+    [
+      "pde_control.e5.l3.training",
+      "pde_control.models",
+      "FNO_MODES"
+    ],
+    [
+      "pde_control.e5.l3.training",
+      "pde_control.models",
+      "N"
+    ],
+    [
+      "pde_control.e5.l3.training",
+      "pde_control.models",
+      "NA"
+    ],
+    [
+      "pde_control.e5.l3.training",
+      "pde_control.models",
+      "ResidualModel"
+    ],
+    [
+      "pde_control.e5.l3.training",
+      "pde_control.models",
+      "Scale"
+    ],
+    [
+      "pde_control.e5.l3.training",
+      "pde_control.models",
+      "Spectral1d"
+    ],
+    [
+      "pde_control.e5.l3.training",
+      "pde_control.models",
+      "_restore"
+    ],
+    [
+      "pde_control.e5.l3.training",
+      "pde_control.records",
+      "file_hash"
+    ],
+    [
+      "pde_control.e5.l3.training",
+      "pde_control.records",
+      "read_json"
+    ],
+    [
+      "pde_control.e5.l3.training",
+      "torch",
+      "*"
+    ],
+    [
+      "pde_control.e5.l3.training",
+      "torch",
+      "nn"
+    ],
+    [
+      "pde_control.e6.l4.protected_dpc",
+      "os",
+      "*"
+    ],
+    [
+      "pde_control.e6.l4.protected_dpc",
+      "pathlib",
+      "Path"
+    ],
+    [
+      "pde_control.e6.l4.protected_dpc",
+      "tempfile",
+      "NamedTemporaryFile"
+    ],
+    [
+      "pde_control.e6.l4.protected_dpc",
+      "torch",
+      "*"
+    ],
+    [
+      "pde_control.e7b.l2.readings",
+      "numpy",
+      "*"
+    ],
+    [
+      "pde_control.e8.readings",
+      "numpy",
+      "*"
+    ],
+    [
+      "pde_control.e9.l2.readings",
+      "collections.abc",
+      "Sequence"
+    ],
+    [
+      "pde_control.e9.l2.readings",
+      "math",
+      "*"
+    ],
+    [
+      "pde_control.e9.l2.readings",
+      "numpy",
+      "*"
+    ],
+    [
+      "pde_control.linear_models",
+      "pde_control.models",
+      "N"
+    ],
+    [
+      "pde_control.linear_models",
+      "pde_control.models",
+      "array64"
+    ],
+    [
+      "pde_control.linear_models",
+      "torch",
+      "*"
+    ],
+    [
+      "pde_control.linear_models",
+      "torch",
+      "nn"
+    ],
+    [
+      "pde_control.models",
+      "dataclasses",
+      "dataclass"
+    ],
+    [
+      "pde_control.models",
+      "hashlib",
+      "sha256"
+    ],
+    [
+      "pde_control.models",
+      "json",
+      "*"
+    ],
+    [
+      "pde_control.models",
+      "numpy",
+      "*"
+    ],
+    [
+      "pde_control.models",
+      "os",
+      "*"
+    ],
+    [
+      "pde_control.models",
+      "torch",
+      "*"
+    ],
+    [
+      "pde_control.models",
+      "torch",
+      "nn"
+    ],
+    [
+      "pde_control.models",
+      "torch.nn",
+      "functional"
+    ],
+    [
+      "pde_control.platform",
+      "dataclasses",
+      "dataclass"
+    ],
+    [
+      "pde_control.platform",
+      "hashlib",
+      "*"
+    ],
+    [
+      "pde_control.platform",
+      "math",
+      "*"
+    ],
+    [
+      "pde_control.platform",
+      "numpy",
+      "*"
+    ],
+    [
+      "pde_control.platform",
+      "scipy",
+      "linalg"
+    ],
+    [
+      "pde_control.platform",
+      "struct",
+      "*"
+    ],
+    [
+      "pde_control.records",
+      "contextlib",
+      "contextmanager"
+    ],
+    [
+      "pde_control.records",
+      "fcntl",
+      "*"
+    ],
+    [
+      "pde_control.records",
+      "hashlib",
+      "*"
+    ],
+    [
+      "pde_control.records",
+      "json",
+      "*"
+    ],
+    [
+      "pde_control.records",
+      "math",
+      "*"
+    ],
+    [
+      "pde_control.records",
+      "numpy",
+      "*"
+    ],
+    [
+      "pde_control.records",
+      "os",
+      "*"
+    ],
+    [
+      "pde_control.records",
+      "pathlib",
+      "Path"
+    ],
+    [
+      "pde_control.records",
+      "tempfile",
+      "*"
+    ]
+  ],
+  "entrypoints": {
+    "pde_control.e10.production": [
+      "natural_data",
+      "prepare_unit",
+      "seal_batch",
+      "run_unit",
+      "select_b",
+      "assemble_intake",
+      "PLATFORMS",
+      "TIERS",
+      "ARCHITECTURES"
+    ],
+    "pde_control.e10.platforms": [
+      "make_platform",
+      "design_initial",
+      "evaluation_initial",
+      "CANONICAL_INPUTS",
+      "HISTORICAL_INPUTS"
+    ],
+    "pde_control.e10.platforms.frozen_inputs": [
+      "admitted_platform"
+    ],
+    "pde_control.e10.models": [
+      "load_model",
+      "save_model",
+      "build_model",
+      "fit_units",
+      "Recipe",
+      "TrainingUnit",
+      "legacy_shuffle",
+      "training_arrays",
+      "as_numpy_step"
+    ],
+    "pde_control.e10x.measure": [
+      "measure",
+      "calculate",
+      "RECIPE",
+      "corrected_model"
+    ],
+    "pde_control.e10x.measure_io": [
+      "pin",
+      "natural_identity",
+      "BACKBONES",
+      "PLATFORMS",
+      "METHODS",
+      "ROOT",
+      "TIERS",
+      "read_json",
+      "checked",
+      "seal",
+      "output_path"
+    ],
+    "pde_control.e10x.redesign_science": [
+      "true_endpoint",
+      "predicted_cost_ratio",
+      "finite_gain",
+      "controller_design"
+    ],
+    "pde_control.e11.oned.worker": [
+      "Unit",
+      "PHASES",
+      "GPU_PHASES",
+      "dataset_path",
+      "phase_path"
+    ],
+    "pde_control.e11.oned.science": [
+      "estimate_response",
+      "score_d0",
+      "identify",
+      "model_with_response",
+      "controller_design",
+      "predicted_ratios",
+      "diagnostics"
+    ],
+    "pde_control.e3.l3.models": [
+      "build_model"
+    ],
+    "pde_control.e10.protocol": [
+      "draft_seed",
+      "three_regions"
+    ],
+    "pde_control.records": [
+      "file_hash",
+      "read_json",
+      "write_json",
+      "serializable",
+      "canonical",
+      "digest",
+      "exclusive",
+      "ROOT"
+    ]
+  }
+}

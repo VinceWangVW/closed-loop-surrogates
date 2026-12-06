@@ -1,0 +1,5 @@
+PDE,Equation and discretization,Actuators,"Cost, initials and incumbent",Excitation levels
+P1,"Linear reaction–diffusion on [0,1], zero Dirichlet, reaction 48, 64 sine modes and dt=0.01 with an exact zero-order hold","3 Gaussians at 0.23, 0.51, 0.78 with width 0.05","Q=I64, R=2e-05 I3. Unit-trace initial covariance proportional to ((pi k)^2+9)^-2. Incumbent poles 0.90, 0.95, 0.50.","0.0025, 0.0158, 0.04"
+P2,P1 with a -30 u^3 term; 129 interior projection points; ETDRK4 / 16 substeps; dt=0.01,Same as P1,Same as P1,"0.009, 0.027, 0.081"
+P3,"Viscous Burgers, L=2 pi, viscosity .10; 64 periodic points; Fourier ETDRK4; dt=0.1; 2 substeps","4 equispaced periodic Gaussians, width 0.40","Q=I64/64, R=0.025 I4; initial RMS 0.60, bandwidth 3; incumbent coefficient 0.24","0.002, 0.006, 0.018"
+P4,"Kuramoto–Sivashinsky, L=22; 64 periodic points; Fourier ETDRK4; dt=0.25; 4 substeps","8 equispaced periodic Gaussians, width 0.80","Q=I64/64, R=0.04 I8; initial RMS 0.85, bandwidth 3; incumbent coefficient 0.40","0.002, 0.006, 0.018"

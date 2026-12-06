@@ -1,0 +1,6 @@
+Sealed prediction,Fresh-seed result,Verdict
+Harmful natural DPC designs are response-dominated,351 of 356,Hit
+"Off-policy evaluation wrong admissions are response-dominated, and the true response flips them to rejections",210 of 215; 202 of 206,Hit
+Harmful corrected DPC designs on P2 with DeepONet are anchor-dominated,12 of 13,Hit
+Balanced accuracy of kappa on each PDE within a tolerance,3 of 4 PDEs; P4 higher than predicted,Partial
+Response agreement c of each cell from the learning result,52 of 72 cells; 54 required,Miss

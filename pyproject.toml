@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools==84.2.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "closed-loop-surrogates"
+version = "0.1.0"
+description = "Artifacts for On the Reliability of Neural Surrogates for Control: From Closed-Loop Data"
+requires-python = ">=3.12,<3.14"
+license = "MIT"
+dependencies = []
+
+[project.optional-dependencies]
+analysis = [
+  "numpy==2.5.4",
+  "scipy==1.18.1",
+  "torch==2.15.0",
+  "sympy==1.14.0",
+]
+gpu = [
+  "numpy==2.3.2",
+  "scipy==1.16.1",
+  "torch @ https://download.pytorch.org/whl/cu128/torch-2.8.0%2Bcu128-cp312-cp312-manylinux_2_28_x86_64.whl ; sys_platform == 'linux' and platform_machine == 'x86_64'",
+]
+figures = [
+  "numpy==2.5.3",
+  "pandas==3.0.5",
+  "matplotlib==3.11.2",
+  "pypdfium2==5.15.2",
+  "scipy==1.18.1",
+]
+dev = [
+  "pytest", "PyYAML", "pypdf", "pypdfium2", "nbclient", "ipykernel",
+]
+
+[tool.setuptools.packages.find]
+include = ["pde_control*"]
+exclude = ["pde_control.*tests*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra -m 'not slow'"
+markers = [
+  "figures: uses the Python 3.13 figures environment",
+  "slow: requires external artifact volumes or a production-scale input",
+]

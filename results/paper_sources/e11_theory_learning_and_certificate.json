@@ -1,0 +1,417 @@
+{
+  "W3": {
+    "groups": {
+      "A": {
+        "common_observable_historical_mae": null,
+        "count_interval": {
+          "known": 72,
+          "lower": 52,
+          "met": false,
+          "required": 54,
+          "total": 72,
+          "upper": 52
+        },
+        "coverage": 0.9976851851851852,
+        "coverage_requirement_met": true,
+        "joint_met": false,
+        "mae": 0.09923400255126995,
+        "n": 864,
+        "n_complete": 862,
+        "possible": 72,
+        "required_cells": 54,
+        "scored": 72,
+        "tierblind_full_scope_met": true,
+        "tierblind_mae": 0.20573649714910577,
+        "tol_hits": 52
+      },
+      "C": {
+        "common_observable_historical_mae": null,
+        "count_interval": {
+          "known": 0,
+          "lower": 0,
+          "met": null,
+          "required": 24,
+          "total": 32,
+          "upper": 32
+        },
+        "coverage": null,
+        "coverage_requirement_met": null,
+        "joint_met": null,
+        "mae": null,
+        "n": 0,
+        "n_complete": 0,
+        "possible": 32,
+        "required_cells": 24,
+        "scored": 0,
+        "tierblind_full_scope_met": true,
+        "tierblind_mae": null,
+        "tol_hits": 0
+      }
+    },
+    "paired_primary": {
+      "c/dose_slope": {
+        "hits": 0,
+        "met": null,
+        "scored": 0,
+        "threshold": 3,
+        "total": 4
+      },
+      "ell/dose10_minus_double": {
+        "hits": 0,
+        "met": null,
+        "scored": 0,
+        "threshold": 3,
+        "total": 4
+      },
+      "ell/dose_slope": {
+        "hits": 0,
+        "met": null,
+        "scored": 0,
+        "threshold": 3,
+        "total": 4
+      }
+    }
+  },
+  "W6.2": {
+    "DPC/ALL": {
+      "all_target_price_plus_guard_coverage": 0.7277777777777777,
+      "all_target_price_plus_guard_coverage_bounds": [
+        0.7277777777777777,
+        0.7277777777777777
+      ],
+      "availability_met": true,
+      "available_fraction": 0.8458333333333333,
+      "bootstrap_requested": 2000,
+      "bootstrap_valid": 2000,
+      "coverage_met": true,
+      "delta_ci95": [
+        -0.5150920675568563,
+        -0.3457724073473592
+      ],
+      "finite_coverage": 0.9080459770114943,
+      "finite_coverage_n": 609,
+      "finite_intervals": 609,
+      "guard_failure_count": 36,
+      "harm": 215,
+      "harm_known": 215,
+      "matched_expected_safe": 242.0,
+      "matched_safe_rate_delta": -0.403960396039604,
+      "model_gate_harm": 0,
+      "model_gate_safe": 145,
+      "power_met": false,
+      "rho_harm": 2,
+      "rho_safe": 446,
+      "safe": 505,
+      "safe_known": 505,
+      "target": 720,
+      "unknown_guard": 0,
+      "unknown_harm": 0
+    },
+    "DPC/P1": {
+      "all_target_price_plus_guard_coverage": 0.8166666666666667,
+      "all_target_price_plus_guard_coverage_bounds": [
+        0.8166666666666667,
+        0.8166666666666667
+      ],
+      "availability_met": true,
+      "available_fraction": 1.0,
+      "bootstrap_requested": 2000,
+      "bootstrap_valid": 2000,
+      "coverage_met": true,
+      "delta_ci95": [
+        -0.015503875968992248,
+        0.03187149859943909
+      ],
+      "finite_coverage": 0.9611111111111111,
+      "finite_coverage_n": 180,
+      "finite_intervals": 180,
+      "guard_failure_count": 33,
+      "harm": 51,
+      "harm_known": 51,
+      "matched_expected_safe": 128.0,
+      "matched_safe_rate_delta": 0.007751937984496124,
+      "model_gate_harm": 0,
+      "model_gate_safe": 127,
+      "power_met": true,
+      "rho_harm": 0,
+      "rho_safe": 127,
+      "safe": 129,
+      "safe_known": 129,
+      "target": 180,
+      "unknown_guard": 0,
+      "unknown_harm": 0
+    },
+    "DPC/P2": {
+      "all_target_price_plus_guard_coverage": 0.6944444444444444,
+      "all_target_price_plus_guard_coverage_bounds": [
+        0.6944444444444444,
+        0.6944444444444444
+      ],
+      "availability_met": true,
+      "available_fraction": 0.9666666666666667,
+      "bootstrap_requested": 2000,
+      "bootstrap_valid": 2000,
+      "coverage_met": false,
+      "delta_ci95": [
+        -0.4838709677419355,
+        0.04763824884792616
+      ],
+      "finite_coverage": 0.7183908045977011,
+      "finite_coverage_n": 174,
+      "finite_intervals": 174,
+      "guard_failure_count": 0,
+      "harm": 61,
+      "harm_known": 61,
+      "matched_expected_safe": 84.0,
+      "matched_safe_rate_delta": -0.07563025210084033,
+      "model_gate_harm": 0,
+      "model_gate_safe": 0,
+      "power_met": false,
+      "rho_harm": 2,
+      "rho_safe": 93,
+      "safe": 119,
+      "safe_known": 119,
+      "target": 180,
+      "unknown_guard": 0,
+      "unknown_harm": 0
+    },
+    "DPC/P3": {
+      "all_target_price_plus_guard_coverage": 0.6944444444444444,
+      "all_target_price_plus_guard_coverage_bounds": [
+        0.6944444444444444,
+        0.6944444444444444
+      ],
+      "availability_met": false,
+      "available_fraction": 0.7111111111111111,
+      "bootstrap_requested": 2000,
+      "bootstrap_valid": 2000,
+      "coverage_met": true,
+      "delta_ci95": [
+        -0.7463793631353337,
+        -0.2482758620689655
+      ],
+      "finite_coverage": 1.0,
+      "finite_coverage_n": 128,
+      "finite_intervals": 128,
+      "guard_failure_count": 3,
+      "harm": 38,
+      "harm_known": 38,
+      "matched_expected_safe": 31.0,
+      "matched_safe_rate_delta": -0.704225352112676,
+      "model_gate_harm": 0,
+      "model_gate_safe": 0,
+      "power_met": false,
+      "rho_harm": 0,
+      "rho_safe": 131,
+      "safe": 142,
+      "safe_known": 142,
+      "target": 180,
+      "unknown_guard": 0,
+      "unknown_harm": 0
+    },
+    "DPC/P4": {
+      "all_target_price_plus_guard_coverage": 0.7055555555555556,
+      "all_target_price_plus_guard_coverage_bounds": [
+        0.7055555555555556,
+        0.7055555555555556
+      ],
+      "availability_met": false,
+      "available_fraction": 0.7055555555555556,
+      "bootstrap_requested": 2000,
+      "bootstrap_valid": 2000,
+      "coverage_met": true,
+      "delta_ci95": [
+        -0.23685325602140944,
+        -0.16101694915254236
+      ],
+      "finite_coverage": 1.0,
+      "finite_coverage_n": 127,
+      "finite_intervals": 127,
+      "guard_failure_count": 0,
+      "harm": 65,
+      "harm_known": 65,
+      "matched_expected_safe": 72.0,
+      "matched_safe_rate_delta": -0.2,
+      "model_gate_harm": 0,
+      "model_gate_safe": 18,
+      "power_met": false,
+      "rho_harm": 0,
+      "rho_safe": 95,
+      "safe": 115,
+      "safe_known": 115,
+      "target": 180,
+      "unknown_guard": 0,
+      "unknown_harm": 0
+    },
+    "LR/ALL": {
+      "all_target_price_plus_guard_coverage": 0.6856745479833102,
+      "all_target_price_plus_guard_coverage_bounds": [
+        0.6856745479833102,
+        0.6856745479833102
+      ],
+      "availability_met": true,
+      "available_fraction": 0.847009735744089,
+      "bootstrap_requested": 2000,
+      "bootstrap_valid": 2000,
+      "coverage_met": false,
+      "delta_ci95": [
+        -0.4827667228415867,
+        -0.33027480618842886
+      ],
+      "finite_coverage": 0.8390804597701149,
+      "finite_coverage_n": 609,
+      "finite_intervals": 609,
+      "guard_failure_count": 42,
+      "harm": 179,
+      "harm_known": 179,
+      "matched_expected_safe": 202.0,
+      "matched_safe_rate_delta": -0.42407407407407405,
+      "model_gate_harm": 0,
+      "model_gate_safe": 158,
+      "power_met": false,
+      "rho_harm": 1,
+      "rho_safe": 431,
+      "safe": 540,
+      "safe_known": 540,
+      "target": 719,
+      "unknown_guard": 0,
+      "unknown_harm": 0
+    },
+    "LR/P1": {
+      "all_target_price_plus_guard_coverage": 0.7833333333333333,
+      "all_target_price_plus_guard_coverage_bounds": [
+        0.7833333333333333,
+        0.7833333333333333
+      ],
+      "availability_met": true,
+      "available_fraction": 1.0,
+      "bootstrap_requested": 2000,
+      "bootstrap_valid": 2000,
+      "coverage_met": false,
+      "delta_ci95": [
+        0.0,
+        0.022388059701492536
+      ],
+      "finite_coverage": 0.8833333333333333,
+      "finite_coverage_n": 180,
+      "finite_intervals": 180,
+      "guard_failure_count": 38,
+      "harm": 46,
+      "harm_known": 46,
+      "matched_expected_safe": 134.0,
+      "matched_safe_rate_delta": 0.007462686567164179,
+      "model_gate_harm": 0,
+      "model_gate_safe": 134,
+      "power_met": true,
+      "rho_harm": 0,
+      "rho_safe": 133,
+      "safe": 134,
+      "safe_known": 134,
+      "target": 180,
+      "unknown_guard": 0,
+      "unknown_harm": 0
+    },
+    "LR/P2": {
+      "all_target_price_plus_guard_coverage": 0.5388888888888889,
+      "all_target_price_plus_guard_coverage_bounds": [
+        0.5388888888888889,
+        0.5388888888888889
+      ],
+      "availability_met": true,
+      "available_fraction": 0.9666666666666667,
+      "bootstrap_requested": 2000,
+      "bootstrap_valid": 2000,
+      "coverage_met": false,
+      "delta_ci95": [
+        -0.728,
+        -0.12173913043478261
+      ],
+      "finite_coverage": 0.5574712643678161,
+      "finite_coverage_n": 174,
+      "finite_intervals": 174,
+      "guard_failure_count": 0,
+      "harm": 60,
+      "harm_known": 60,
+      "matched_expected_safe": 22.0,
+      "matched_safe_rate_delta": -0.6333333333333333,
+      "model_gate_harm": 0,
+      "model_gate_safe": 0,
+      "power_met": false,
+      "rho_harm": 0,
+      "rho_safe": 98,
+      "safe": 120,
+      "safe_known": 120,
+      "target": 180,
+      "unknown_guard": 0,
+      "unknown_harm": 0
+    },
+    "LR/P3": {
+      "all_target_price_plus_guard_coverage": 0.7111111111111111,
+      "all_target_price_plus_guard_coverage_bounds": [
+        0.7111111111111111,
+        0.7111111111111111
+      ],
+      "availability_met": false,
+      "available_fraction": 0.7111111111111111,
+      "bootstrap_requested": 2000,
+      "bootstrap_valid": 2000,
+      "coverage_met": true,
+      "delta_ci95": [
+        -0.19607843137254902,
+        0.0
+      ],
+      "finite_coverage": 1.0,
+      "finite_coverage_n": 128,
+      "finite_intervals": 128,
+      "guard_failure_count": 4,
+      "harm": 28,
+      "harm_known": 28,
+      "matched_expected_safe": 85.0,
+      "matched_safe_rate_delta": -0.17763157894736842,
+      "model_gate_harm": 0,
+      "model_gate_safe": 0,
+      "power_met": false,
+      "rho_harm": 1,
+      "rho_safe": 112,
+      "safe": 152,
+      "safe_known": 152,
+      "target": 180,
+      "unknown_guard": 0,
+      "unknown_harm": 0
+    },
+    "LR/P4": {
+      "all_target_price_plus_guard_coverage": 0.7094972067039106,
+      "all_target_price_plus_guard_coverage_bounds": [
+        0.7094972067039106,
+        0.7094972067039106
+      ],
+      "availability_met": false,
+      "available_fraction": 0.7094972067039106,
+      "bootstrap_requested": 2000,
+      "bootstrap_valid": 2000,
+      "coverage_met": true,
+      "delta_ci95": [
+        -0.16793893129770993,
+        -0.007517394231848285
+      ],
+      "finite_coverage": 1.0,
+      "finite_coverage_n": 127,
+      "finite_intervals": 127,
+      "guard_failure_count": 0,
+      "harm": 45,
+      "harm_known": 45,
+      "matched_expected_safe": 70.0,
+      "matched_safe_rate_delta": -0.13432835820895522,
+      "model_gate_harm": 0,
+      "model_gate_safe": 24,
+      "power_met": false,
+      "rho_harm": 0,
+      "rho_safe": 88,
+      "safe": 134,
+      "safe_known": 134,
+      "target": 179,
+      "unknown_guard": 0,
+      "unknown_harm": 0
+    }
+  }
+}

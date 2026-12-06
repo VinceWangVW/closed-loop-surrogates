@@ -1,0 +1,104 @@
+platform: P3
+frozen_sources:
+  admission_P3:
+    source: runs/e10/stage0/platforms/p3/admission/attempt02.json
+    historical_sha256: 1dc2162b09748dd297ccf19255c635ed7a139f325ce956055696a62082f0bdd3
+    frozen: configs/frozen/documents/runs/e10/stage0/platforms/p3/admission/attempt02.json
+    sha256: 1dc2162b09748dd297ccf19255c635ed7a139f325ce956055696a62082f0bdd3
+    fields:
+    - specification
+    - gain_old_sha256
+    - design_initial_sha256
+    - evaluation_initial_sha256
+    - mpc_evaluation_initial_sha256
+    - horizon
+    - divergence_steps
+    - initial_count
+    - mpc_initial_count
+  sigma_P3:
+    source: runs/e10/stage0/calibration/P3/decisions/sigma_bands.json
+    historical_sha256: 4bf9dcdbfbe6bb26b9c45160e0c7456e131ae89dc01abded5e6bd782fac7388d
+    frozen: configs/frozen/documents/runs/e10/stage0/calibration/P3/decisions/sigma_bands.json
+    sha256: 4bf9dcdbfbe6bb26b9c45160e0c7456e131ae89dc01abded5e6bd782fac7388d
+    fields:
+    - sigma2
+    - sigma3
+    - sigma4
+parameters:
+  admission_P3:
+    specification:
+      platform: P3
+      equation: burgers
+      length: 6.283185307179586
+      points: 64
+      dt: 0.1
+      substeps: 2
+      viscosity: 0.1
+      actuator_count: 4
+      actuator_width: 0.4
+      action_weight: 0.025
+      initial_rms: 0.6
+      initial_bandwidth: 3.0
+      old_gain_fraction: 0.42
+      coordinates: periodic_grid_values
+      gaussian_kernel: exp(-0.5 * (shortest_periodic_distance / width)**2)
+      integrator: held-input Fourier ETDRK4, strict two-thirds nonlinear cutoff
+      old_controller: scaled full-state origin-linearized DARE gain
+      old_attempt: 2
+      selected_old_gain_fraction: 0.24
+      old_correction_reason: insufficient_improvement_space
+    gain_old_sha256: d4ad5772b8222dbfabdb3a4927eb2b5e44d688ba46c10084611bf95dcfbd5752
+    design_initial_sha256: 3bdd6fa5bb503473d009482c5022e92c4d2251523459b22d29dedacb8a7fbbf2
+    evaluation_initial_sha256: 383ba987bd734c49ac6353bc1948bb0d193cb5fa178cb7c37cf3258f62e0a128
+    mpc_evaluation_initial_sha256: 1088a698f1816369071ab6254319cfc6d77e8c156da0c7cf4922153950a217a2
+    horizon: 50
+    divergence_steps: 400
+    initial_count: 256
+    mpc_initial_count: 64
+  sigma_P3:
+    sigma2: 0.002
+    sigma3: 0.006
+    sigma4: 0.018
+tiers:
+  LOG0: 0.0
+  LOG2: 0.002
+  LOG3: 0.006
+  LOG4: 0.018
+  EP3: 0.006
+  EP4: 0.018
+physical:
+  coordinate_dimension: 64
+  dt: 0.1
+  actuator_centers:
+  - 0.0
+  - 1.5707963267948966
+  - 3.141592653589793
+  - 4.71238898038469
+  actuator_width: 0.4
+  coordinate_system: periodic physical grid
+  diagonal_Q: 0.015625
+  diagonal_R: 0.025
+  old_gain_sha256: d4ad5772b8222dbfabdb3a4927eb2b5e44d688ba46c10084611bf95dcfbd5752
+  old_gain_shape:
+  - 4
+  - 64
+  design_bank_sha256: 3bdd6fa5bb503473d009482c5022e92c4d2251523459b22d29dedacb8a7fbbf2
+  evaluation_bank_sha256: 383ba987bd734c49ac6353bc1948bb0d193cb5fa178cb7c37cf3258f62e0a128
+  truth_references:
+    DPC:
+      path: runs/e10/stage0/platforms/p3/reference/old02/fixed5Q/dpc/summary_03.json
+      bytes: 7891
+      sha256: a038f9f072f074df470e00a300f003df168189b1e3e444b6706673213648abae
+  source_objects:
+  - path: runs/e10/stage0/platforms/p3/gates12/old02-fixed5Q.json
+    original_sha256: 6eb5faca7beead933bcd9b147f60adbe7b2e021dbd995511bd1aed8fe1828cf0
+    release_sha256: 6eb5faca7beead933bcd9b147f60adbe7b2e021dbd995511bd1aed8fe1828cf0
+  - path: runs/e10/stage0/platforms/p3/admission/attempt02.json
+    original_sha256: 1dc2162b09748dd297ccf19255c635ed7a139f325ce956055696a62082f0bdd3
+    release_sha256: 1dc2162b09748dd297ccf19255c635ed7a139f325ce956055696a62082f0bdd3
+  source_code:
+    path: pde_control/e10/platforms/periodic.py
+    sha256: dc868078595f98a8097c431c834facfd5bd81b31ca742668a6bbfaf3680eb965
+  old_feedback_fraction: 0.24
+  initial_rms: 0.6
+  initial_bandwidth: 3.0

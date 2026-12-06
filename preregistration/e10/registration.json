@@ -1,0 +1,14 @@
+{
+  "schema": "e10-stage2-preregistration-v1",
+  "scope": "E10 stage 2",
+  "compute_choice": "A100-only",
+  "cut_level": 0,
+  "mpc_device_route": "a100",
+  "manifest_sha256": "8a6cf0e214e7d46666062eb7f1f072cd836bfd24700766467c7291481e348816",
+  "preregistration_sha256": {
+    "docs/e10/preregistration/analysis_config.json": "670ce17fca2608ebead454bf753b9ff584eb6b1977515a43d4040d07fa5f0fbe",
+    "docs/e10/preregistration/dependency_inventory_stage2.json": "23432af2b0af949df81612a63c2afc9c165091fb2a392e850aa9240aaad5556b",
+    "docs/e10/preregistration/protocol.md": "a041ddb0750a60e0ef55452177d0f90b086ef06e45eca036b9d97c521aa7f959",
+    "docs/e10/preregistration/stage2_queue.json": "886f3263053e5cb1bdc26a218086dbfc178e3ebf3ca52010a16e55fcb5f52363"
+  }
+}

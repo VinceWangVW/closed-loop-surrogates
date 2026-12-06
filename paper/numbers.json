@@ -1,0 +1,2994 @@
+{
+  "dose.P1.FNO_repeat.p": {
+    "source": "paper_sources/e10_claim_status.csv",
+    "value": 4.000295645724417e-05
+  },
+  "dose.P1.p": {
+    "source": "paper_sources/e10_claim_status.csv",
+    "value": 9.084689037553822e-12
+  },
+  "dose.P2.FNO_repeat.p": {
+    "source": "paper_sources/e10_claim_status.csv",
+    "value": 0.005066423922336569
+  },
+  "dose.P2.p": {
+    "source": "paper_sources/e10_claim_status.csv",
+    "value": 2.6951655983979372e-05
+  },
+  "dose.P3.FNO_repeat.p": {
+    "source": "paper_sources/e10_claim_status.csv",
+    "value": 0.00015483199051105655
+  },
+  "dose.P3.p": {
+    "source": "paper_sources/e10_claim_status.csv",
+    "value": 8.989299802659506e-08
+  },
+  "dose.P4.FNO_repeat.p": {
+    "source": "paper_sources/e10_claim_status.csv",
+    "value": 9.084689037553822e-12
+  },
+  "dose.P4.p": {
+    "source": "paper_sources/e10_claim_status.csv",
+    "value": 9.084689037553822e-12
+  },
+  "dose.double.budget_multiplier": {
+    "source": "pde_control/e10/production_data.py; pde_control/e10/experiment_c.py",
+    "value": 2
+  },
+  "dose.double.episode_fraction": {
+    "source": "pde_control/e10/analysis/claims.py; pooled_budget",
+    "value": 0.1
+  },
+  "dose.double.p": {
+    "source": "paper_sources/e10_claim_status.csv",
+    "value": 0.13514659507200122
+  },
+  "dose.grid.0": {
+    "source": "paper_sources/e10_c_units.csv + pde_control/e10/analysis/claims.py",
+    "value": 0.0
+  },
+  "dose.grid.1": {
+    "source": "paper_sources/e10_c_units.csv + pde_control/e10/analysis/claims.py",
+    "value": 0.1
+  },
+  "dose.grid.2": {
+    "source": "paper_sources/e10_c_units.csv + pde_control/e10/analysis/claims.py",
+    "value": 0.3
+  },
+  "dose.grid.3": {
+    "source": "paper_sources/e10_c_units.csv + pde_control/e10/analysis/claims.py",
+    "value": 1.0
+  },
+  "fig4.allowed_harmful_clusters": {
+    "source": "pde_control/e11/analysis/rules.py; figures/E11/units.csv",
+    "value": 6
+  },
+  "fig5.P4_eligible_top_excitation_clusters": {
+    "source": "figures/E11/units.csv + paper_sources/e11_decisions.csv",
+    "value": 0
+  },
+  "fig5.bank_natural_dpc_relative_cost": {
+    "source": "figures/pde/P2.npz",
+    "value": 0.02207969743917415
+  },
+  "fig5.distinct_logging_clusters": {
+    "source": "paper_sources/p2_export_identity.json",
+    "value": 2
+  },
+  "fig5.log0.sigma": {
+    "source": "paper_sources/p2_export_identity.json",
+    "value": 0.0
+  },
+  "fig5.log4.sigma": {
+    "source": "paper_sources/p2_export_identity.json",
+    "value": 0.081
+  },
+  "fig5.same_initial_corrected_lr_relative_cost": {
+    "source": "figures/pde/P2.npz",
+    "value": -0.16273871843563714
+  },
+  "fig5.same_initial_natural_dpc_relative_cost": {
+    "source": "figures/pde/P2.npz",
+    "value": -0.04758976474464849
+  },
+  "fig5.shared_closed_loop_panel_scale": {
+    "source": "figures/pde/P2.npz",
+    "value": 1.0521702689025572
+  },
+  "fig5.shared_log_panel_scale": {
+    "source": "figures/pde/P2.npz",
+    "value": 1.4806001349728566
+  },
+  "fig5.shared_logging_seed_index": {
+    "source": "paper_sources/p2_export_identity.json",
+    "value": true
+  },
+  "fresh.clusters": {
+    "source": "figures/E11/units.csv",
+    "value": 288
+  },
+  "fresh.excited_clusters": {
+    "source": "figures/E11/units.csv",
+    "value": 240
+  },
+  "fresh.routine_clusters": {
+    "source": "figures/E11/units.csv",
+    "value": 48
+  },
+  "fresh.surrogates": {
+    "source": "figures/E11/units.csv",
+    "value": 864
+  },
+  "gate.DPC.additional.excess_range": {
+    "source": "paper_sources/e11_equal_deployments.csv",
+    "value": [
+      0.13488372093023257,
+      0.2744186046511628
+    ]
+  },
+  "gate.DPC.additional.passes": {
+    "source": "paper_sources/e11_equal_deployments.csv",
+    "value": 2
+  },
+  "gate.DPC.additional_pass": {
+    "source": "paper_sources/e11_claim_status.csv",
+    "value": true
+  },
+  "gate.DPC.by_tier.excess_range": {
+    "source": "paper_sources/e11_equal_deployments.csv",
+    "value": [
+      0.013953488372093023,
+      0.09767441860465116
+    ]
+  },
+  "gate.DPC.by_tier.passes": {
+    "source": "paper_sources/e11_equal_deployments.csv",
+    "value": 5
+  },
+  "gate.DPC.exclude_abstentions.excess_range": {
+    "source": "paper_sources/e11_equal_deployments.csv",
+    "value": [
+      0.15508021390374332,
+      0.6096256684491979
+    ]
+  },
+  "gate.DPC.exclude_abstentions.passes": {
+    "source": "paper_sources/e11_equal_deployments.csv",
+    "value": 10
+  },
+  "gate.DPC.harm_admitted": {
+    "source": "paper_sources/e11_equal_deployments.csv",
+    "value": 2
+  },
+  "gate.DPC.harm_rejected": {
+    "source": "paper_sources/e11_equal_deployments.csv",
+    "value": 213
+  },
+  "gate.DPC.harm_total": {
+    "source": "paper_sources/e11_equal_deployments.csv",
+    "value": 215
+  },
+  "gate.DPC.main_p_max": {
+    "source": "paper_sources/e11_equal_deployments.csv",
+    "value": 4.023313522338867e-07
+  },
+  "gate.DPC.main_passes": {
+    "source": "paper_sources/e11_equal_deployments.csv",
+    "value": 10
+  },
+  "gate.DPC.natural_ope_harm_admitted": {
+    "source": "figures/E11/units.csv + figures/E11_1D_analysis/measures.csv",
+    "value": 215
+  },
+  "gate.DPC.natural_ope_safe_admitted": {
+    "source": "figures/E11/units.csv + figures/E11_1D_analysis/measures.csv",
+    "value": 501
+  },
+  "gate.DPC.nominal_sigma_harm": {
+    "source": "paper_sources/e11_equal_deployments.csv",
+    "value": 19.5
+  },
+  "gate.DPC.pooled_verdict": {
+    "source": "paper_sources/{e11_claim_status,e11_equal_deployments}.csv",
+    "value": "pass"
+  },
+  "gate.DPC.practice_harm_max": {
+    "source": "paper_sources/e11_equal_deployments.csv",
+    "value": 134.0
+  },
+  "gate.DPC.practice_harm_min": {
+    "source": "paper_sources/e11_equal_deployments.csv",
+    "value": 31.0
+  },
+  "gate.DPC.safe_admitted": {
+    "source": "paper_sources/e11_equal_deployments.csv",
+    "value": 446
+  },
+  "gate.DPC.safe_fraction": {
+    "source": "paper_sources/e11_equal_deployments.csv",
+    "value": 0.8831683168316832
+  },
+  "gate.DPC.safe_total": {
+    "source": "paper_sources/e11_equal_deployments.csv",
+    "value": 505
+  },
+  "gate.DPC.sigma.excess_range": {
+    "source": "paper_sources/e11_equal_deployments.csv",
+    "value": [
+      0.08139534883720931,
+      0.08139534883720931
+    ]
+  },
+  "gate.DPC.sigma.passes": {
+    "source": "paper_sources/e11_equal_deployments.csv",
+    "value": 1
+  },
+  "gate.LR.additional.excess_range": {
+    "source": "paper_sources/e11_equal_deployments.csv",
+    "value": [
+      0.13966480446927373,
+      0.21787709497206703
+    ]
+  },
+  "gate.LR.additional.passes": {
+    "source": "paper_sources/e11_equal_deployments.csv",
+    "value": 2
+  },
+  "gate.LR.additional_pass": {
+    "source": "paper_sources/e11_claim_status.csv",
+    "value": true
+  },
+  "gate.LR.by_tier.excess_range": {
+    "source": "paper_sources/e11_equal_deployments.csv",
+    "value": [
+      0.0335195530726257,
+      0.17293233082706766
+    ]
+  },
+  "gate.LR.by_tier.passes": {
+    "source": "paper_sources/e11_equal_deployments.csv",
+    "value": 7
+  },
+  "gate.LR.exclude_abstentions.excess_range": {
+    "source": "paper_sources/e11_equal_deployments.csv",
+    "value": [
+      0.1962025316455696,
+      0.7053571428571429
+    ]
+  },
+  "gate.LR.exclude_abstentions.passes": {
+    "source": "paper_sources/e11_equal_deployments.csv",
+    "value": 10
+  },
+  "gate.LR.harm_admitted": {
+    "source": "paper_sources/e11_equal_deployments.csv",
+    "value": 1
+  },
+  "gate.LR.harm_rejected": {
+    "source": "paper_sources/e11_equal_deployments.csv",
+    "value": 178
+  },
+  "gate.LR.harm_total": {
+    "source": "paper_sources/e11_equal_deployments.csv",
+    "value": 179
+  },
+  "gate.LR.main_p_max": {
+    "source": "paper_sources/e11_equal_deployments.csv",
+    "value": 2.9802322387695312e-08
+  },
+  "gate.LR.main_passes": {
+    "source": "paper_sources/e11_equal_deployments.csv",
+    "value": 10
+  },
+  "gate.LR.natural_ope_harm_admitted": {
+    "source": "figures/E11/units.csv + figures/E11_1D_analysis/measures.csv",
+    "value": 104
+  },
+  "gate.LR.natural_ope_safe_admitted": {
+    "source": "figures/E11/units.csv + figures/E11_1D_analysis/measures.csv",
+    "value": 400
+  },
+  "gate.LR.nominal_sigma_harm": {
+    "source": "paper_sources/e11_equal_deployments.csv",
+    "value": 27.916666666666668
+  },
+  "gate.LR.pooled_verdict": {
+    "source": "paper_sources/{e11_claim_status,e11_equal_deployments}.csv",
+    "value": "pass"
+  },
+  "gate.LR.practice_harm_max": {
+    "source": "paper_sources/e11_equal_deployments.csv",
+    "value": 107.0
+  },
+  "gate.LR.practice_harm_min": {
+    "source": "paper_sources/e11_equal_deployments.csv",
+    "value": 32.0
+  },
+  "gate.LR.safe_admitted": {
+    "source": "paper_sources/e11_equal_deployments.csv",
+    "value": 431
+  },
+  "gate.LR.safe_fraction": {
+    "source": "paper_sources/e11_equal_deployments.csv",
+    "value": 0.7981481481481482
+  },
+  "gate.LR.safe_total": {
+    "source": "paper_sources/e11_equal_deployments.csv",
+    "value": 540
+  },
+  "gate.LR.sigma.excess_range": {
+    "source": "paper_sources/e11_equal_deployments.csv",
+    "value": [
+      0.15037243947858472,
+      0.15037243947858472
+    ]
+  },
+  "gate.LR.sigma.passes": {
+    "source": "paper_sources/e11_equal_deployments.csv",
+    "value": 1
+  },
+  "gate.by_tier.excess_fraction.max": {
+    "source": "paper_sources/e11_equal_deployments.csv",
+    "value": 0.17293233082706766
+  },
+  "gate.by_tier.excess_fraction.min": {
+    "source": "paper_sources/e11_equal_deployments.csv",
+    "value": 0.013953488372093023
+  },
+  "gate.corrected_c.P2.max": {
+    "source": "paper_sources/e11_response_estimates.csv",
+    "value": 1.5902336771205672
+  },
+  "gate.corrected_c.P2.min": {
+    "source": "paper_sources/e11_response_estimates.csv",
+    "value": 1.327522800029263
+  },
+  "gate.corrected_c.others.max": {
+    "source": "paper_sources/e11_response_estimates.csv",
+    "value": 0.9967830049066577
+  },
+  "gate.corrected_c.others.min": {
+    "source": "paper_sources/e11_response_estimates.csv",
+    "value": 0.9609316991692132
+  },
+  "gate.kappa.passing_platforms": {
+    "source": "paper_sources/e11_claim_status.csv",
+    "value": 3
+  },
+  "gate.kappa.platforms": {
+    "source": "paper_sources/e11_claim_status.csv",
+    "value": 4
+  },
+  "gate.main.passing_comparisons": {
+    "source": "paper_sources/e11_equal_deployments.csv",
+    "value": 20
+  },
+  "gate.main.required_comparisons": {
+    "source": "pde_control/e11/analysis/prediction.py",
+    "value": 20
+  },
+  "intervention.DPC.natural.P1.near": {
+    "source": "figures/E10/B/units.csv",
+    "value": 0
+  },
+  "intervention.DPC.natural.P1.near_by_backbone": {
+    "source": "figures/E10/B/units.csv",
+    "value": {
+      "DeepONet": [
+        0,
+        8
+      ],
+      "FNO": [
+        0,
+        8
+      ]
+    }
+  },
+  "intervention.DPC.natural.P2.near": {
+    "source": "figures/E10/B/units.csv",
+    "value": 0
+  },
+  "intervention.DPC.natural.P2.near_by_backbone": {
+    "source": "figures/E10/B/units.csv",
+    "value": {
+      "DeepONet": [
+        0,
+        8
+      ],
+      "FNO": [
+        0,
+        8
+      ]
+    }
+  },
+  "intervention.DPC.natural.P3.near": {
+    "source": "figures/E10/B/units.csv",
+    "value": 0
+  },
+  "intervention.DPC.natural.P3.near_by_backbone": {
+    "source": "figures/E10/B/units.csv",
+    "value": {
+      "DeepONet": [
+        0,
+        8
+      ],
+      "FNO": [
+        0,
+        8
+      ]
+    }
+  },
+  "intervention.DPC.natural.P4.near": {
+    "source": "figures/E10/B/units.csv",
+    "value": 0
+  },
+  "intervention.DPC.natural.P4.near_by_backbone": {
+    "source": "figures/E10/B/units.csv",
+    "value": {
+      "DeepONet": [
+        0,
+        8
+      ],
+      "FNO": [
+        0,
+        8
+      ]
+    }
+  },
+  "intervention.DPC.natural.harmful": {
+    "source": "figures/E10/B/units.csv",
+    "value": 32
+  },
+  "intervention.DPC.natural.median_open_loop_error": {
+    "source": "figures/E10/B/measures.csv",
+    "value": 0.030143671634802246
+  },
+  "intervention.DPC.natural.near_alternate": {
+    "source": "figures/E10/B/units.csv",
+    "value": 3
+  },
+  "intervention.DPC.natural.near_alternate_unique_clusters": {
+    "source": "figures/E10/B/units.csv",
+    "value": 3
+  },
+  "intervention.DPC.natural.near_registered": {
+    "source": "figures/E10/B/units.csv",
+    "value": 0
+  },
+  "intervention.DPC.natural.near_registered_unique_clusters": {
+    "source": "figures/E10/B/units.csv",
+    "value": 0
+  },
+  "intervention.DPC.natural.old_policy_tie": {
+    "source": "figures/E10/B/units.csv",
+    "value": 2
+  },
+  "intervention.DPC.natural.safe_suboptimal": {
+    "source": "figures/E10/B/units.csv",
+    "value": 30
+  },
+  "intervention.DPC.natural.size": {
+    "source": "figures/E10/B/units.csv",
+    "value": 64
+  },
+  "intervention.DPC.natural.unique_clusters": {
+    "source": "figures/E10/B/units.csv",
+    "value": 41
+  },
+  "intervention.DPC.repair_response.P1.near": {
+    "source": "figures/E10/B/units.csv",
+    "value": 16
+  },
+  "intervention.DPC.repair_response.P1.near_by_backbone": {
+    "source": "figures/E10/B/units.csv",
+    "value": {
+      "DeepONet": [
+        8,
+        8
+      ],
+      "FNO": [
+        8,
+        8
+      ]
+    }
+  },
+  "intervention.DPC.repair_response.P2.near": {
+    "source": "figures/E10/B/units.csv",
+    "value": 8
+  },
+  "intervention.DPC.repair_response.P2.near_by_backbone": {
+    "source": "figures/E10/B/units.csv",
+    "value": {
+      "DeepONet": [
+        0,
+        8
+      ],
+      "FNO": [
+        8,
+        8
+      ]
+    }
+  },
+  "intervention.DPC.repair_response.P3.DeepONet.near": {
+    "source": "figures/E10/B/units.csv",
+    "value": 8
+  },
+  "intervention.DPC.repair_response.P3.DeepONet.size": {
+    "source": "figures/E10/B/units.csv",
+    "value": 8
+  },
+  "intervention.DPC.repair_response.P3.near": {
+    "source": "figures/E10/B/units.csv",
+    "value": 16
+  },
+  "intervention.DPC.repair_response.P3.near_by_backbone": {
+    "source": "figures/E10/B/units.csv",
+    "value": {
+      "DeepONet": [
+        8,
+        8
+      ],
+      "FNO": [
+        8,
+        8
+      ]
+    }
+  },
+  "intervention.DPC.repair_response.P3.size": {
+    "source": "figures/E10/B/units.csv",
+    "value": 16
+  },
+  "intervention.DPC.repair_response.P4.DeepONet.near": {
+    "source": "figures/E10/B/units.csv",
+    "value": 6
+  },
+  "intervention.DPC.repair_response.P4.DeepONet.size": {
+    "source": "figures/E10/B/units.csv",
+    "value": 8
+  },
+  "intervention.DPC.repair_response.P4.near": {
+    "source": "figures/E10/B/units.csv",
+    "value": 14
+  },
+  "intervention.DPC.repair_response.P4.near_by_backbone": {
+    "source": "figures/E10/B/units.csv",
+    "value": {
+      "DeepONet": [
+        6,
+        8
+      ],
+      "FNO": [
+        8,
+        8
+      ]
+    }
+  },
+  "intervention.DPC.repair_response.P4.size": {
+    "source": "figures/E10/B/units.csv",
+    "value": 16
+  },
+  "intervention.DPC.repair_response.harmful": {
+    "source": "figures/E10/B/units.csv",
+    "value": 0
+  },
+  "intervention.DPC.repair_response.median_open_loop_error": {
+    "source": "figures/E10/B/measures.csv",
+    "value": 0.0299101472627989
+  },
+  "intervention.DPC.repair_response.near_alternate": {
+    "source": "figures/E10/B/units.csv",
+    "value": 54
+  },
+  "intervention.DPC.repair_response.near_alternate_unique_clusters": {
+    "source": "figures/E10/B/units.csv",
+    "value": 36
+  },
+  "intervention.DPC.repair_response.near_registered": {
+    "source": "figures/E10/B/units.csv",
+    "value": 54
+  },
+  "intervention.DPC.repair_response.near_registered_unique_clusters": {
+    "source": "figures/E10/B/units.csv",
+    "value": 36
+  },
+  "intervention.DPC.repair_response.old_policy_tie": {
+    "source": "figures/E10/B/units.csv",
+    "value": 8
+  },
+  "intervention.DPC.repair_response.safe_suboptimal": {
+    "source": "figures/E10/B/units.csv",
+    "value": 2
+  },
+  "intervention.DPC.repair_response.size": {
+    "source": "figures/E10/B/units.csv",
+    "value": 64
+  },
+  "intervention.DPC.repair_response.unique_clusters": {
+    "source": "figures/E10/B/units.csv",
+    "value": 41
+  },
+  "intervention.DPC.repair_state.P1.near": {
+    "source": "figures/E10/B/units.csv",
+    "value": 0
+  },
+  "intervention.DPC.repair_state.P1.near_by_backbone": {
+    "source": "figures/E10/B/units.csv",
+    "value": {
+      "DeepONet": [
+        0,
+        8
+      ],
+      "FNO": [
+        0,
+        8
+      ]
+    }
+  },
+  "intervention.DPC.repair_state.P2.near": {
+    "source": "figures/E10/B/units.csv",
+    "value": 1
+  },
+  "intervention.DPC.repair_state.P2.near_by_backbone": {
+    "source": "figures/E10/B/units.csv",
+    "value": {
+      "DeepONet": [
+        1,
+        8
+      ],
+      "FNO": [
+        0,
+        8
+      ]
+    }
+  },
+  "intervention.DPC.repair_state.P3.near": {
+    "source": "figures/E10/B/units.csv",
+    "value": 0
+  },
+  "intervention.DPC.repair_state.P3.near_by_backbone": {
+    "source": "figures/E10/B/units.csv",
+    "value": {
+      "DeepONet": [
+        0,
+        8
+      ],
+      "FNO": [
+        0,
+        8
+      ]
+    }
+  },
+  "intervention.DPC.repair_state.P4.near": {
+    "source": "figures/E10/B/units.csv",
+    "value": 0
+  },
+  "intervention.DPC.repair_state.P4.near_by_backbone": {
+    "source": "figures/E10/B/units.csv",
+    "value": {
+      "DeepONet": [
+        0,
+        8
+      ],
+      "FNO": [
+        0,
+        8
+      ]
+    }
+  },
+  "intervention.DPC.repair_state.harmful": {
+    "source": "figures/E10/B/units.csv",
+    "value": 31
+  },
+  "intervention.DPC.repair_state.median_open_loop_error": {
+    "source": "figures/E10/B/measures.csv",
+    "value": 0.003727725413052097
+  },
+  "intervention.DPC.repair_state.near_alternate": {
+    "source": "figures/E10/B/units.csv",
+    "value": 4
+  },
+  "intervention.DPC.repair_state.near_alternate_unique_clusters": {
+    "source": "figures/E10/B/units.csv",
+    "value": 4
+  },
+  "intervention.DPC.repair_state.near_registered": {
+    "source": "figures/E10/B/units.csv",
+    "value": 1
+  },
+  "intervention.DPC.repair_state.near_registered_unique_clusters": {
+    "source": "figures/E10/B/units.csv",
+    "value": 1
+  },
+  "intervention.DPC.repair_state.old_policy_tie": {
+    "source": "figures/E10/B/units.csv",
+    "value": 1
+  },
+  "intervention.DPC.repair_state.safe_suboptimal": {
+    "source": "figures/E10/B/units.csv",
+    "value": 31
+  },
+  "intervention.DPC.repair_state.size": {
+    "source": "figures/E10/B/units.csv",
+    "value": 64
+  },
+  "intervention.DPC.repair_state.unique_clusters": {
+    "source": "figures/E10/B/units.csv",
+    "value": 41
+  },
+  "intervention.LR.natural.P1.near": {
+    "source": "figures/E10/B/units.csv",
+    "value": 0
+  },
+  "intervention.LR.natural.P1.near_by_backbone": {
+    "source": "figures/E10/B/units.csv",
+    "value": {
+      "DeepONet": [
+        0,
+        8
+      ],
+      "FNO": [
+        0,
+        8
+      ]
+    }
+  },
+  "intervention.LR.natural.P2.near": {
+    "source": "figures/E10/B/units.csv",
+    "value": 0
+  },
+  "intervention.LR.natural.P2.near_by_backbone": {
+    "source": "figures/E10/B/units.csv",
+    "value": {
+      "DeepONet": [
+        0,
+        8
+      ],
+      "FNO": [
+        0,
+        8
+      ]
+    }
+  },
+  "intervention.LR.natural.P3.near": {
+    "source": "figures/E10/B/units.csv",
+    "value": 0
+  },
+  "intervention.LR.natural.P3.near_by_backbone": {
+    "source": "figures/E10/B/units.csv",
+    "value": {
+      "DeepONet": [
+        0,
+        8
+      ],
+      "FNO": [
+        0,
+        8
+      ]
+    }
+  },
+  "intervention.LR.natural.P4.near": {
+    "source": "figures/E10/B/units.csv",
+    "value": 0
+  },
+  "intervention.LR.natural.P4.near_by_backbone": {
+    "source": "figures/E10/B/units.csv",
+    "value": {
+      "DeepONet": [
+        0,
+        8
+      ],
+      "FNO": [
+        0,
+        8
+      ]
+    }
+  },
+  "intervention.LR.natural.harmful": {
+    "source": "figures/E10/B/units.csv",
+    "value": 29
+  },
+  "intervention.LR.natural.median_open_loop_error": {
+    "source": "figures/E10/B/measures.csv",
+    "value": 0.030143671634802246
+  },
+  "intervention.LR.natural.near_alternate": {
+    "source": "figures/E10/B/units.csv",
+    "value": 17
+  },
+  "intervention.LR.natural.near_alternate_unique_clusters": {
+    "source": "figures/E10/B/units.csv",
+    "value": 13
+  },
+  "intervention.LR.natural.near_registered": {
+    "source": "figures/E10/B/units.csv",
+    "value": 0
+  },
+  "intervention.LR.natural.near_registered_unique_clusters": {
+    "source": "figures/E10/B/units.csv",
+    "value": 0
+  },
+  "intervention.LR.natural.old_policy_tie": {
+    "source": "figures/E10/B/units.csv",
+    "value": 1
+  },
+  "intervention.LR.natural.safe_suboptimal": {
+    "source": "figures/E10/B/units.csv",
+    "value": 34
+  },
+  "intervention.LR.natural.size": {
+    "source": "figures/E10/B/units.csv",
+    "value": 64
+  },
+  "intervention.LR.natural.unique_clusters": {
+    "source": "figures/E10/B/units.csv",
+    "value": 41
+  },
+  "intervention.LR.repair_response.P1.near": {
+    "source": "figures/E10/B/units.csv",
+    "value": 0
+  },
+  "intervention.LR.repair_response.P1.near_by_backbone": {
+    "source": "figures/E10/B/units.csv",
+    "value": {
+      "DeepONet": [
+        0,
+        8
+      ],
+      "FNO": [
+        0,
+        8
+      ]
+    }
+  },
+  "intervention.LR.repair_response.P2.near": {
+    "source": "figures/E10/B/units.csv",
+    "value": 0
+  },
+  "intervention.LR.repair_response.P2.near_by_backbone": {
+    "source": "figures/E10/B/units.csv",
+    "value": {
+      "DeepONet": [
+        0,
+        8
+      ],
+      "FNO": [
+        0,
+        8
+      ]
+    }
+  },
+  "intervention.LR.repair_response.P3.near": {
+    "source": "figures/E10/B/units.csv",
+    "value": 0
+  },
+  "intervention.LR.repair_response.P3.near_by_backbone": {
+    "source": "figures/E10/B/units.csv",
+    "value": {
+      "DeepONet": [
+        0,
+        8
+      ],
+      "FNO": [
+        0,
+        8
+      ]
+    }
+  },
+  "intervention.LR.repair_response.P4.near": {
+    "source": "figures/E10/B/units.csv",
+    "value": 0
+  },
+  "intervention.LR.repair_response.P4.near_by_backbone": {
+    "source": "figures/E10/B/units.csv",
+    "value": {
+      "DeepONet": [
+        0,
+        8
+      ],
+      "FNO": [
+        0,
+        8
+      ]
+    }
+  },
+  "intervention.LR.repair_response.harmful": {
+    "source": "figures/E10/B/units.csv",
+    "value": 0
+  },
+  "intervention.LR.repair_response.median_open_loop_error": {
+    "source": "figures/E10/B/measures.csv",
+    "value": 0.0299101472627989
+  },
+  "intervention.LR.repair_response.near_alternate": {
+    "source": "figures/E10/B/units.csv",
+    "value": 43
+  },
+  "intervention.LR.repair_response.near_alternate_unique_clusters": {
+    "source": "figures/E10/B/units.csv",
+    "value": 28
+  },
+  "intervention.LR.repair_response.near_registered": {
+    "source": "figures/E10/B/units.csv",
+    "value": 0
+  },
+  "intervention.LR.repair_response.near_registered_unique_clusters": {
+    "source": "figures/E10/B/units.csv",
+    "value": 0
+  },
+  "intervention.LR.repair_response.old_policy_tie": {
+    "source": "figures/E10/B/units.csv",
+    "value": 0
+  },
+  "intervention.LR.repair_response.safe_suboptimal": {
+    "source": "figures/E10/B/units.csv",
+    "value": 64
+  },
+  "intervention.LR.repair_response.size": {
+    "source": "figures/E10/B/units.csv",
+    "value": 64
+  },
+  "intervention.LR.repair_response.unique_clusters": {
+    "source": "figures/E10/B/units.csv",
+    "value": 41
+  },
+  "intervention.LR.repair_state.P1.near": {
+    "source": "figures/E10/B/units.csv",
+    "value": 0
+  },
+  "intervention.LR.repair_state.P1.near_by_backbone": {
+    "source": "figures/E10/B/units.csv",
+    "value": {
+      "DeepONet": [
+        0,
+        8
+      ],
+      "FNO": [
+        0,
+        8
+      ]
+    }
+  },
+  "intervention.LR.repair_state.P2.near": {
+    "source": "figures/E10/B/units.csv",
+    "value": 0
+  },
+  "intervention.LR.repair_state.P2.near_by_backbone": {
+    "source": "figures/E10/B/units.csv",
+    "value": {
+      "DeepONet": [
+        0,
+        8
+      ],
+      "FNO": [
+        0,
+        8
+      ]
+    }
+  },
+  "intervention.LR.repair_state.P3.near": {
+    "source": "figures/E10/B/units.csv",
+    "value": 0
+  },
+  "intervention.LR.repair_state.P3.near_by_backbone": {
+    "source": "figures/E10/B/units.csv",
+    "value": {
+      "DeepONet": [
+        0,
+        8
+      ],
+      "FNO": [
+        0,
+        8
+      ]
+    }
+  },
+  "intervention.LR.repair_state.P4.near": {
+    "source": "figures/E10/B/units.csv",
+    "value": 0
+  },
+  "intervention.LR.repair_state.P4.near_by_backbone": {
+    "source": "figures/E10/B/units.csv",
+    "value": {
+      "DeepONet": [
+        0,
+        8
+      ],
+      "FNO": [
+        0,
+        8
+      ]
+    }
+  },
+  "intervention.LR.repair_state.harmful": {
+    "source": "figures/E10/B/units.csv",
+    "value": 27
+  },
+  "intervention.LR.repair_state.median_open_loop_error": {
+    "source": "figures/E10/B/measures.csv",
+    "value": 0.003727725413052097
+  },
+  "intervention.LR.repair_state.near_alternate": {
+    "source": "figures/E10/B/units.csv",
+    "value": 24
+  },
+  "intervention.LR.repair_state.near_alternate_unique_clusters": {
+    "source": "figures/E10/B/units.csv",
+    "value": 17
+  },
+  "intervention.LR.repair_state.near_registered": {
+    "source": "figures/E10/B/units.csv",
+    "value": 0
+  },
+  "intervention.LR.repair_state.near_registered_unique_clusters": {
+    "source": "figures/E10/B/units.csv",
+    "value": 0
+  },
+  "intervention.LR.repair_state.old_policy_tie": {
+    "source": "figures/E10/B/units.csv",
+    "value": 1
+  },
+  "intervention.LR.repair_state.safe_suboptimal": {
+    "source": "figures/E10/B/units.csv",
+    "value": 36
+  },
+  "intervention.LR.repair_state.size": {
+    "source": "figures/E10/B/units.csv",
+    "value": 64
+  },
+  "intervention.LR.repair_state.unique_clusters": {
+    "source": "figures/E10/B/units.csv",
+    "value": 41
+  },
+  "intervention.selection.max_clusters_per_platform_backbone": {
+    "source": "figures/E10/B/units.csv",
+    "value": 8
+  },
+  "intervention.selection.min_clusters_per_platform_backbone": {
+    "source": "figures/E10/B/units.csv",
+    "value": 8
+  },
+  "legacy.D0_auc": {
+    "source": "paper_sources/e10_claim_status.csv",
+    "value": 0.44871794871794873
+  },
+  "legacy.D0_pair_weighted_auc": {
+    "source": "paper_sources/e10_{units,measures}.csv; matched valid natural LR, per-PDE and family, pair-weighted",
+    "value": 0.8792675356921167
+  },
+  "legacy.D0_within_stratum_auc": {
+    "source": "paper_sources/e10_{units,measures}.csv; matched valid natural LR, per-PDE and family, macro-average",
+    "value": 0.8873597595924961
+  },
+  "legacy.D0_within_stratum_auc_layers": {
+    "source": "paper_sources/e10_{units,measures}.csv; matched valid natural LR, per-PDE and family",
+    "value": 11
+  },
+  "legacy.nominal_sigma_pair_weighted_auc": {
+    "source": "paper_sources/e10_{units,measures}.csv; matched valid natural LR, per-PDE and family, pair-weighted",
+    "value": 0.9034761018001242
+  },
+  "legacy.nominal_sigma_within_stratum_auc": {
+    "source": "paper_sources/e10_{units,measures}.csv; matched valid natural LR, per-PDE and family, macro-average",
+    "value": 0.9063072211249961
+  },
+  "legacy.nominal_sigma_within_stratum_auc_layers": {
+    "source": "paper_sources/e10_{units,measures}.csv; matched valid natural LR, per-PDE and family",
+    "value": 11
+  },
+  "legacy.ope_auc": {
+    "source": "paper_sources/e10_claim_status.csv",
+    "value": 0.8205128205128205
+  },
+  "legacy.transfer.clusters": {
+    "source": "paper_sources/e10_claim_status.csv",
+    "value": 96
+  },
+  "legacy.transfer.harmful": {
+    "source": "paper_sources/e10_claim_status.csv",
+    "value": 32
+  },
+  "mechanism.P1.c__truth.high": {
+    "source": "figures/E11_1D_analysis/measures.csv",
+    "value": 0.38199321924081786
+  },
+  "mechanism.P1.c__truth.routine": {
+    "source": "figures/E11_1D_analysis/measures.csv",
+    "value": 0.0629212900936708
+  },
+  "mechanism.P1.e1__free.high": {
+    "source": "figures/E11_1D_analysis/measures.csv",
+    "value": 0.023571706097725735
+  },
+  "mechanism.P1.e1__free.routine": {
+    "source": "figures/E11_1D_analysis/measures.csv",
+    "value": 0.02532046140603685
+  },
+  "mechanism.P1.state_error__truth.high": {
+    "source": "figures/E11_1D_analysis/measures.csv",
+    "value": 0.20961908380918998
+  },
+  "mechanism.P1.state_error__truth.routine": {
+    "source": "figures/E11_1D_analysis/measures.csv",
+    "value": 0.219747780484281
+  },
+  "mechanism.P2.c__truth.high": {
+    "source": "figures/E11_1D_analysis/measures.csv",
+    "value": 0.5584220459926545
+  },
+  "mechanism.P2.c__truth.routine": {
+    "source": "figures/E11_1D_analysis/measures.csv",
+    "value": 0.4095329809118054
+  },
+  "mechanism.P2.e1__free.high": {
+    "source": "figures/E11_1D_analysis/measures.csv",
+    "value": 0.059717855629380104
+  },
+  "mechanism.P2.e1__free.routine": {
+    "source": "figures/E11_1D_analysis/measures.csv",
+    "value": 0.057164449490398145
+  },
+  "mechanism.P2.state_error__truth.high": {
+    "source": "figures/E11_1D_analysis/measures.csv",
+    "value": 0.07385426413049725
+  },
+  "mechanism.P2.state_error__truth.routine": {
+    "source": "figures/E11_1D_analysis/measures.csv",
+    "value": 0.073458241664663
+  },
+  "mechanism.P3.c__truth.high": {
+    "source": "figures/E11_1D_analysis/measures.csv",
+    "value": 0.25112840110078305
+  },
+  "mechanism.P3.c__truth.routine": {
+    "source": "figures/E11_1D_analysis/measures.csv",
+    "value": 0.029094048543309395
+  },
+  "mechanism.P3.e1__free.high": {
+    "source": "figures/E11_1D_analysis/measures.csv",
+    "value": 0.01125850624626526
+  },
+  "mechanism.P3.e1__free.routine": {
+    "source": "figures/E11_1D_analysis/measures.csv",
+    "value": 0.012314833961174942
+  },
+  "mechanism.P3.state_error__truth.high": {
+    "source": "figures/E11_1D_analysis/measures.csv",
+    "value": 0.13257742152231355
+  },
+  "mechanism.P3.state_error__truth.routine": {
+    "source": "figures/E11_1D_analysis/measures.csv",
+    "value": 0.14058497080863314
+  },
+  "mechanism.P4.c__truth.high": {
+    "source": "figures/E11_1D_analysis/measures.csv",
+    "value": 0.08179555045532133
+  },
+  "mechanism.P4.c__truth.routine": {
+    "source": "figures/E11_1D_analysis/measures.csv",
+    "value": 0.022369441929929214
+  },
+  "mechanism.P4.e1__free.high": {
+    "source": "figures/E11_1D_analysis/measures.csv",
+    "value": 0.024322933794120438
+  },
+  "mechanism.P4.e1__free.routine": {
+    "source": "figures/E11_1D_analysis/measures.csv",
+    "value": 0.02496226039779864
+  },
+  "mechanism.P4.state_error__truth.high": {
+    "source": "figures/E11_1D_analysis/measures.csv",
+    "value": 0.176480343635124
+  },
+  "mechanism.P4.state_error__truth.routine": {
+    "source": "figures/E11_1D_analysis/measures.csv",
+    "value": 0.17109093016150956
+  },
+  "mechanism.fig2.e1__free.max_fractional_deviation": {
+    "source": "figures/E11_1D_analysis/measures.csv; normalize by platform × backbone LOG0 median",
+    "value": 0.09857181686712746
+  },
+  "mechanism.fig2.state_error__truth.max_fractional_deviation": {
+    "source": "figures/E11_1D_analysis/measures.csv; normalize by platform LOG0 median",
+    "value": 0.09231799976853239
+  },
+  "pairs.DPC.P2.DeepONet.improved": {
+    "source": "paper_sources/e11_paired_redesign.csv",
+    "value": 24
+  },
+  "pairs.DPC.P2.DeepONet.new_harm": {
+    "source": "paper_sources/e11_paired_redesign.csv",
+    "value": 7
+  },
+  "pairs.DPC.P2.DeepONet.pairs": {
+    "source": "paper_sources/e11_paired_redesign.csv",
+    "value": 60
+  },
+  "pairs.DPC.P2.DeepONet.worsened": {
+    "source": "paper_sources/e11_paired_redesign.csv",
+    "value": 33
+  },
+  "pairs.DPC.cells": {
+    "source": "paper_sources/e11_paired_redesign.csv",
+    "value": 12
+  },
+  "pairs.DPC.improved": {
+    "source": "paper_sources/e11_paired_redesign.csv",
+    "value": 626
+  },
+  "pairs.DPC.minimum_observed_non_ties": {
+    "source": "paper_sources/e11_paired_redesign.csv",
+    "value": 36
+  },
+  "pairs.DPC.new_harm": {
+    "source": "paper_sources/e11_paired_redesign.csv",
+    "value": 7
+  },
+  "pairs.DPC.pairs": {
+    "source": "paper_sources/e11_paired_redesign.csv",
+    "value": 672
+  },
+  "pairs.DPC.passing_cells": {
+    "source": "paper_sources/e11_paired_redesign.csv",
+    "value": 11
+  },
+  "pairs.DPC.worsened": {
+    "source": "paper_sources/e11_paired_redesign.csv",
+    "value": 43
+  },
+  "pairs.LR.cells": {
+    "source": "paper_sources/e11_paired_redesign.csv",
+    "value": 12
+  },
+  "pairs.LR.improved": {
+    "source": "paper_sources/e11_paired_redesign.csv",
+    "value": 611
+  },
+  "pairs.LR.minimum_observed_non_ties": {
+    "source": "paper_sources/e11_paired_redesign.csv",
+    "value": 36
+  },
+  "pairs.LR.new_harm": {
+    "source": "paper_sources/e11_paired_redesign.csv",
+    "value": 3
+  },
+  "pairs.LR.pairs": {
+    "source": "paper_sources/e11_paired_redesign.csv",
+    "value": 672
+  },
+  "pairs.LR.passing_cells": {
+    "source": "paper_sources/e11_paired_redesign.csv",
+    "value": 0
+  },
+  "pairs.LR.worsened": {
+    "source": "paper_sources/e11_paired_redesign.csv",
+    "value": 58
+  },
+  "pessimism.DPC.harmful": {
+    "source": "paper_sources/e10_units.csv",
+    "value": 237
+  },
+  "pessimism.PESS.harmful": {
+    "source": "paper_sources/e10_units.csv",
+    "value": 237
+  },
+  "policy.D0_LR.all.deployed": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.9041666666666667
+  },
+  "policy.D0_LR.all.harm_upper95": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.43367876247221315
+  },
+  "policy.D0_LR.all.harmful": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 91
+  },
+  "policy.D0_LR.all.improvement": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.3610549913342588
+  },
+  "policy.D0_LR.all.routine_harmful": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0
+  },
+  "policy.D0_LR.positive.deployed": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.9041666666666667
+  },
+  "policy.D0_LR.positive.harm_upper95": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.43367876247221315
+  },
+  "policy.D0_LR.positive.harmful": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 91
+  },
+  "policy.D0_LR.positive.improvement": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.4332659896011105
+  },
+  "policy.D0_LR.positive.routine_harmful": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0
+  },
+  "policy.always_DPC.all.deployed": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 1.0
+  },
+  "policy.always_DPC.all.harm_upper95": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.7565478966779736
+  },
+  "policy.always_DPC.all.harmful": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 170
+  },
+  "policy.always_DPC.all.improvement": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.058121774961225836
+  },
+  "policy.always_DPC.all.routine_harmful": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 48
+  },
+  "policy.always_DPC.positive.deployed": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 1.0
+  },
+  "policy.always_DPC.positive.harm_upper95": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.5631962672736364
+  },
+  "policy.always_DPC.positive.harmful": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 122
+  },
+  "policy.always_DPC.positive.improvement": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.2625366295907757
+  },
+  "policy.always_DPC.positive.routine_harmful": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0
+  },
+  "policy.always_LR.all.deployed": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.9986111111111111
+  },
+  "policy.always_LR.all.harm_upper95": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.6610220517098004
+  },
+  "policy.always_LR.all.harmful": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 146
+  },
+  "policy.always_LR.all.improvement": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.1812361414606486
+  },
+  "policy.always_LR.all.routine_harmful": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 48
+  },
+  "policy.always_LR.positive.cluster_any_deployed": {
+    "source": "paper_sources/e11_decisions.csv",
+    "value": 240
+  },
+  "policy.always_LR.positive.cluster_any_deployed_fraction": {
+    "source": "paper_sources/e11_decisions.csv",
+    "value": 1.0
+  },
+  "policy.always_LR.positive.deployed": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.9986111111111111
+  },
+  "policy.always_LR.positive.harm_upper95": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.46324155077473367
+  },
+  "policy.always_LR.positive.harmful": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 98
+  },
+  "policy.always_LR.positive.improvement": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.411239874986127
+  },
+  "policy.always_LR.positive.routine_harmful": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0
+  },
+  "policy.always_old.all.deployed": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.0
+  },
+  "policy.always_old.all.harm_upper95": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.012404638050409015
+  },
+  "policy.always_old.all.harmful": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0
+  },
+  "policy.always_old.all.improvement": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.0
+  },
+  "policy.always_old.all.routine_harmful": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0
+  },
+  "policy.always_old.positive.deployed": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.0
+  },
+  "policy.always_old.positive.harm_upper95": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.012404638050409015
+  },
+  "policy.always_old.positive.harmful": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0
+  },
+  "policy.always_old.positive.improvement": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.0
+  },
+  "policy.always_old.positive.routine_harmful": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0
+  },
+  "policy.debiased_DPC.all.deployed": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.925
+  },
+  "policy.debiased_DPC.all.harm_upper95": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.0847405858062141
+  },
+  "policy.debiased_DPC.all.harmful": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 13
+  },
+  "policy.debiased_DPC.all.improvement": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.7051917426427843
+  },
+  "policy.debiased_DPC.all.routine_harmful": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0
+  },
+  "policy.debiased_DPC.positive.cluster_any_deployed": {
+    "source": "paper_sources/e11_decisions.csv",
+    "value": 240
+  },
+  "policy.debiased_DPC.positive.cluster_any_deployed_fraction": {
+    "source": "paper_sources/e11_decisions.csv",
+    "value": 1.0
+  },
+  "policy.debiased_DPC.positive.deployed": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.925
+  },
+  "policy.debiased_DPC.positive.harm_upper95": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.0847405858062141
+  },
+  "policy.debiased_DPC.positive.harmful": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 13
+  },
+  "policy.debiased_DPC.positive.harmful_P2": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 13
+  },
+  "policy.debiased_DPC.positive.harmful_other_platforms": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0
+  },
+  "policy.debiased_DPC.positive.improvement": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.8462300911713412
+  },
+  "policy.debiased_DPC.positive.routine_harmful": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0
+  },
+  "policy.debiased_LR.all.deployed": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.8930555555555556
+  },
+  "policy.debiased_LR.all.harm_upper95": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.01961259962870235
+  },
+  "policy.debiased_LR.all.harmful": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 1
+  },
+  "policy.debiased_LR.all.improvement": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.6992263559991521
+  },
+  "policy.debiased_LR.all.reported_verdict": {
+    "source": "pde_control/e11/analysis/rules.py:safety_claim; paper_sources/{e11_policy_endpoints,e11_policy_loss_intervals}.csv",
+    "value": "pass"
+  },
+  "policy.debiased_LR.all.routine_harmful": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0
+  },
+  "policy.debiased_LR.all.unknown_harm_outcomes": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0
+  },
+  "policy.debiased_LR.positive.cluster_any_deployed": {
+    "source": "paper_sources/e11_decisions.csv",
+    "value": 236
+  },
+  "policy.debiased_LR.positive.cluster_any_deployed_fraction": {
+    "source": "paper_sources/e11_decisions.csv",
+    "value": 0.9833333333333333
+  },
+  "policy.debiased_LR.positive.deployed": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.8930555555555556
+  },
+  "policy.debiased_LR.positive.deployment_count": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 643
+  },
+  "policy.debiased_LR.positive.harm_upper95": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.01961259962870235
+  },
+  "policy.debiased_LR.positive.harmful": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 1
+  },
+  "policy.debiased_LR.positive.improvement": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.8390716271989825
+  },
+  "policy.debiased_LR.positive.positive_sigma_models": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 720
+  },
+  "policy.debiased_LR.positive.routine_harmful": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0
+  },
+  "policy.debiased_best.all.deployed": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.9319444444444445
+  },
+  "policy.debiased_best.all.harm_upper95": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.05933924198596146
+  },
+  "policy.debiased_best.all.harmful": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 8
+  },
+  "policy.debiased_best.all.improvement": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.7280689923628954
+  },
+  "policy.debiased_best.all.routine_harmful": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0
+  },
+  "policy.debiased_best.positive.cluster_any_deployed": {
+    "source": "paper_sources/e11_decisions.csv",
+    "value": 240
+  },
+  "policy.debiased_best.positive.cluster_any_deployed_fraction": {
+    "source": "paper_sources/e11_decisions.csv",
+    "value": 1.0
+  },
+  "policy.debiased_best.positive.deployed": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.9319444444444445
+  },
+  "policy.debiased_best.positive.harm_upper95": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.05933924198596146
+  },
+  "policy.debiased_best.positive.harmful": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 8
+  },
+  "policy.debiased_best.positive.improvement": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.8736827908354744
+  },
+  "policy.debiased_best.positive.routine_harmful": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0
+  },
+  "policy.loss_difference.all.always_DPC.high95": {
+    "source": "paper_sources/e11_policy_loss_intervals.csv",
+    "value": -0.6225257436900999
+  },
+  "policy.loss_difference.all.always_DPC.low95": {
+    "source": "paper_sources/e11_policy_loss_intervals.csv",
+    "value": -0.6594021369906634
+  },
+  "policy.loss_difference.all.always_DPC.mean": {
+    "source": "paper_sources/e11_policy_loss_intervals.csv",
+    "value": -0.6411045810379262
+  },
+  "policy.loss_difference.all.always_LR.high95": {
+    "source": "paper_sources/e11_policy_loss_intervals.csv",
+    "value": -0.49666992959938416
+  },
+  "policy.loss_difference.all.always_LR.low95": {
+    "source": "paper_sources/e11_policy_loss_intervals.csv",
+    "value": -0.5376727204093561
+  },
+  "policy.loss_difference.all.always_LR.mean": {
+    "source": "paper_sources/e11_policy_loss_intervals.csv",
+    "value": -0.5179902145385036
+  },
+  "policy.loss_difference.all.always_old.high95": {
+    "source": "paper_sources/e11_policy_loss_intervals.csv",
+    "value": -0.6854316746223577
+  },
+  "policy.loss_difference.all.always_old.low95": {
+    "source": "paper_sources/e11_policy_loss_intervals.csv",
+    "value": -0.7117822079851645
+  },
+  "policy.loss_difference.all.always_old.mean": {
+    "source": "paper_sources/e11_policy_loss_intervals.csv",
+    "value": -0.6992263559991521
+  },
+  "policy.loss_difference.interval_count": {
+    "source": "paper_sources/e11_policy_loss_intervals.csv",
+    "value": 6
+  },
+  "policy.loss_difference.max_upper95": {
+    "source": "paper_sources/e11_policy_loss_intervals.csv",
+    "value": -0.40391310449486073
+  },
+  "policy.loss_difference.positive.always_DPC.high95": {
+    "source": "paper_sources/e11_policy_loss_intervals.csv",
+    "value": -0.5555988754807297
+  },
+  "policy.loss_difference.positive.always_DPC.low95": {
+    "source": "paper_sources/e11_policy_loss_intervals.csv",
+    "value": -0.5983990437337153
+  },
+  "policy.loss_difference.positive.always_DPC.mean": {
+    "source": "paper_sources/e11_policy_loss_intervals.csv",
+    "value": -0.5765349976082067
+  },
+  "policy.loss_difference.positive.always_LR.high95": {
+    "source": "paper_sources/e11_policy_loss_intervals.csv",
+    "value": -0.40391310449486073
+  },
+  "policy.loss_difference.positive.always_LR.low95": {
+    "source": "paper_sources/e11_policy_loss_intervals.csv",
+    "value": -0.4509448237416153
+  },
+  "policy.loss_difference.positive.always_LR.mean": {
+    "source": "paper_sources/e11_policy_loss_intervals.csv",
+    "value": -0.42783175221285547
+  },
+  "policy.loss_difference.positive.always_old.high95": {
+    "source": "paper_sources/e11_policy_loss_intervals.csv",
+    "value": -0.8230270617649976
+  },
+  "policy.loss_difference.positive.always_old.low95": {
+    "source": "paper_sources/e11_policy_loss_intervals.csv",
+    "value": -0.8544509885725952
+  },
+  "policy.loss_difference.positive.always_old.mean": {
+    "source": "paper_sources/e11_policy_loss_intervals.csv",
+    "value": -0.8390716271989825
+  },
+  "policy.practical_protection.all.deployed": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.8930555555555556
+  },
+  "policy.practical_protection.all.harm_upper95": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.644869074575215
+  },
+  "policy.practical_protection.all.harmful": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 142
+  },
+  "policy.practical_protection.all.improvement": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.18894625662649223
+  },
+  "policy.practical_protection.all.routine_harmful": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 48
+  },
+  "policy.practical_protection.positive.deployed": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.8930555555555556
+  },
+  "policy.practical_protection.positive.harm_upper95": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.4463719994069359
+  },
+  "policy.practical_protection.positive.harmful": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 94
+  },
+  "policy.practical_protection.positive.improvement": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.38021423540736177
+  },
+  "policy.practical_protection.positive.routine_harmful": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0
+  },
+  "policy.practical_protection.selected_reading": {
+    "source": "pde_control/e11/analysis/rules.py:choose_practice_rule; E11 unit and measure exports",
+    "value": "ens_rollout"
+  },
+  "policy.rho_DPC.all.deployed": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.6222222222222222
+  },
+  "policy.rho_DPC.all.harm_upper95": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.02599868808703561
+  },
+  "policy.rho_DPC.all.harmful": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 2
+  },
+  "policy.rho_DPC.all.improvement": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.41014560512724607
+  },
+  "policy.rho_DPC.all.routine_harmful": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0
+  },
+  "policy.rho_DPC.positive.deployed": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.6222222222222222
+  },
+  "policy.rho_DPC.positive.harm_upper95": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.02599868808703561
+  },
+  "policy.rho_DPC.positive.harmful": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 2
+  },
+  "policy.rho_DPC.positive.improvement": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.4921747261526953
+  },
+  "policy.rho_DPC.positive.routine_harmful": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0
+  },
+  "policy.rho_LR.all.deployed": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.6
+  },
+  "policy.rho_LR.all.harm_upper95": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.01961259962870235
+  },
+  "policy.rho_LR.all.harmful": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 1
+  },
+  "policy.rho_LR.all.improvement": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.4414191170565258
+  },
+  "policy.rho_LR.all.naturally_harmful_clusters": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 98
+  },
+  "policy.rho_LR.all.routine_harmful": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0
+  },
+  "policy.rho_LR.all.safe_valid_LR": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 540
+  },
+  "policy.rho_LR.all.safe_valid_LR_release_fraction": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.7981481481481482
+  },
+  "policy.rho_LR.all.safe_valid_LR_released": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 431
+  },
+  "policy.rho_LR.all.unknown_harm_outcomes": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0
+  },
+  "policy.rho_LR.positive.cluster_any_deployed": {
+    "source": "paper_sources/e11_decisions.csv",
+    "value": 199
+  },
+  "policy.rho_LR.positive.cluster_any_deployed_fraction": {
+    "source": "paper_sources/e11_decisions.csv",
+    "value": 0.8291666666666667
+  },
+  "policy.rho_LR.positive.deployed": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.6
+  },
+  "policy.rho_LR.positive.harm_upper95": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.01961259962870235
+  },
+  "policy.rho_LR.positive.harmful": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 1
+  },
+  "policy.rho_LR.positive.improvement": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.529702940467831
+  },
+  "policy.rho_LR.positive.routine_harmful": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0
+  },
+  "policy.rho_best.all.deployed": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.7125
+  },
+  "policy.rho_best.all.harm_upper95": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.02599868808703561
+  },
+  "policy.rho_best.all.harmful": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 2
+  },
+  "policy.rho_best.all.improvement": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.5075408289229146
+  },
+  "policy.rho_best.all.routine_harmful": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0
+  },
+  "policy.rho_best.positive.deployed": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.7125
+  },
+  "policy.rho_best.positive.harm_upper95": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.02599868808703561
+  },
+  "policy.rho_best.positive.harmful": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 2
+  },
+  "policy.rho_best.positive.improvement": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.6090489947074975
+  },
+  "policy.rho_best.positive.routine_harmful": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0
+  },
+  "policy.unchecked_corrected_LR.all.deployed": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 1.0
+  },
+  "policy.unchecked_corrected_LR.all.harm_upper95": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.05933924198596146
+  },
+  "policy.unchecked_corrected_LR.all.harmful": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 8
+  },
+  "policy.unchecked_corrected_LR.all.improvement": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.7421577059668556
+  },
+  "policy.unchecked_corrected_LR.all.routine_harmful": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0
+  },
+  "policy.unchecked_corrected_LR.positive.deployed": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 1.0
+  },
+  "policy.unchecked_corrected_LR.positive.harm_upper95": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.05933924198596146
+  },
+  "policy.unchecked_corrected_LR.positive.harmful": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 8
+  },
+  "policy.unchecked_corrected_LR.positive.improvement": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.8905892471602267
+  },
+  "policy.unchecked_corrected_LR.positive.improvement_gain_over_checked": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0.051517619961244154
+  },
+  "policy.unchecked_corrected_LR.positive.routine_harmful": {
+    "source": "paper_sources/e11_policy_endpoints.csv",
+    "value": 0
+  },
+  "primary.ba.P1.DPC.high95": {
+    "source": "paper_sources/e10_claim_status.csv",
+    "value": 0.8805253851982824
+  },
+  "primary.ba.P1.DPC.low95": {
+    "source": "paper_sources/e10_claim_status.csv",
+    "value": 0.7836134453781513
+  },
+  "primary.ba.P1.DPC.point": {
+    "source": "paper_sources/e10_claim_status.csv",
+    "value": 0.8326923076923077
+  },
+  "primary.ba.P2.DPC.high95": {
+    "source": "paper_sources/e10_claim_status.csv",
+    "value": 0.8059944495727392
+  },
+  "primary.ba.P2.DPC.low95": {
+    "source": "paper_sources/e10_claim_status.csv",
+    "value": 0.6868181818181818
+  },
+  "primary.ba.P2.DPC.point": {
+    "source": "paper_sources/e10_claim_status.csv",
+    "value": 0.7464507542147294
+  },
+  "primary.ba.P2.MPC.point": {
+    "source": "paper_sources/e10_mpc_claim_status.csv",
+    "value": 0.8256302521008403
+  },
+  "primary.ba.P2.state.point": {
+    "source": "paper_sources/e10_claim_status.csv",
+    "value": 0.6632653061224489
+  },
+  "primary.ba.P3.DPC.high95": {
+    "source": "paper_sources/e10_claim_status.csv",
+    "value": 0.927170868347339
+  },
+  "primary.ba.P3.DPC.low95": {
+    "source": "paper_sources/e10_claim_status.csv",
+    "value": 0.8525212986414921
+  },
+  "primary.ba.P3.DPC.point": {
+    "source": "paper_sources/e10_claim_status.csv",
+    "value": 0.8914565826330532
+  },
+  "primary.ba.P3.MPC.point": {
+    "source": "paper_sources/e10_mpc_claim_status.csv",
+    "value": 0.9353146853146853
+  },
+  "primary.ba.P3.state.point": {
+    "source": "paper_sources/e10_claim_status.csv",
+    "value": 0.634453781512605
+  },
+  "primary.ba.P4.DPC.high95": {
+    "source": "paper_sources/e10_claim_status.csv",
+    "value": 0.990909090909091
+  },
+  "primary.ba.P4.DPC.low95": {
+    "source": "paper_sources/e10_claim_status.csv",
+    "value": 0.9339947089947089
+  },
+  "primary.ba.P4.DPC.point": {
+    "source": "paper_sources/e10_claim_status.csv",
+    "value": 0.9664998609952739
+  },
+  "primary.ba.P4.MPC.point": {
+    "source": "paper_sources/e10_mpc_claim_status.csv",
+    "value": 0.9444444444444444
+  },
+  "primary.ba.P4.state.point": {
+    "source": "paper_sources/e10_claim_status.csv",
+    "value": 0.5530998053933833
+  },
+  "primary.clusters": {
+    "source": "paper_sources/e10_units.csv",
+    "value": 192
+  },
+  "primary.surrogates": {
+    "source": "paper_sources/e10_units.csv",
+    "value": 576
+  },
+  "resources.explore_cpu_h": {
+    "source": "runs/e10x/review/resource_accounting.json",
+    "value": 32.41670725972222
+  },
+  "resources.explore_gpu_h": {
+    "source": "runs/e10x/review/resource_accounting.json",
+    "value": 20.96617422743364
+  },
+  "resources.fresh_cpu_h": {
+    "source": "deliverables/e11_1d/resource_report.txt",
+    "value": 304.101
+  },
+  "resources.fresh_gpu_h": {
+    "source": "deliverables/e11_1d/resource_report.txt",
+    "value": 270.364
+  },
+  "resources.gating_cpu_h": {
+    "source": "deliverables/e10_stage2_primary_review/docs/e10/delivery_primary_resource_report.txt",
+    "value": 105.55
+  },
+  "resources.gating_gpu_h": {
+    "source": "deliverables/e10_stage2_primary_review/docs/e10/delivery_primary_resource_report.txt",
+    "value": 24.73
+  },
+  "resources.mpc_cpu_h": {
+    "source": "deliverables/e10_stage2_mpc_review/docs/e10/delivery_mpc_resource_report.txt",
+    "value": 64.39
+  },
+  "resources.mpc_gpu_h": {
+    "source": "deliverables/e10_stage2_mpc_review/docs/e10/delivery_mpc_resource_report.txt",
+    "value": 51.2
+  },
+  "resources.primary_cpu_h": {
+    "source": "deliverables/e10_stage2_mpc_review/docs/e10/delivery_mpc_resource_report.txt",
+    "value": 697.63
+  },
+  "resources.primary_gpu_h": {
+    "source": "deliverables/e10_stage2_mpc_review/docs/e10/delivery_mpc_resource_report.txt",
+    "value": 440.68
+  },
+  "resources.qualification_cpu_h": {
+    "source": "deliverables/e10_stage2_primary_review/docs/e10/delivery_primary_resource_report.txt",
+    "value": 3.02
+  },
+  "resources.qualification_gpu_h": {
+    "source": "deliverables/e10_stage2_primary_review/docs/e10/delivery_primary_resource_report.txt",
+    "value": 2.23
+  },
+  "resources.repricing_window_h": {
+    "source": "theory/v4/e11_1d_20261127/reprice/{scheduler.json,full/price_receipt.json}; elapsed recorded start-to-receipt window",
+    "value": 10.90255446138889
+  },
+  "resources.total_cpu_h": {
+    "source": "paper_sources/resource_numbers.json; the MPC subset is already counted in E10 primary",
+    "value": 1142.7177072597221
+  },
+  "resources.total_gpu_h": {
+    "source": "paper_sources/resource_numbers.json; the MPC subset is already counted in E10 primary",
+    "value": 758.9701742274336
+  },
+  "setup.P1.action_weight": {
+    "source": "pde_control/platform.py",
+    "value": 2e-05
+  },
+  "setup.P1.actuator_center_first": {
+    "source": "pde_control/platform.py",
+    "value": 0.23
+  },
+  "setup.P1.actuator_center_second": {
+    "source": "pde_control/platform.py",
+    "value": 0.51
+  },
+  "setup.P1.actuator_center_third": {
+    "source": "pde_control/platform.py",
+    "value": 0.78
+  },
+  "setup.P1.actuator_count": {
+    "source": "pde_control/platform.py",
+    "value": 3
+  },
+  "setup.P1.actuator_width": {
+    "source": "pde_control/platform.py",
+    "value": 0.05
+  },
+  "setup.P1.dt": {
+    "source": "paper_sources/platforms.json",
+    "value": 0.01
+  },
+  "setup.P1.initial_covariance_power": {
+    "source": "pde_control/platform.py",
+    "value": -2
+  },
+  "setup.P1.initial_covariance_shift": {
+    "source": "pde_control/platform.py",
+    "value": 9
+  },
+  "setup.P1.log_action_sigma_scale": {
+    "source": "pde_control/e10/platforms/sampling.py",
+    "value": 22.118
+  },
+  "setup.P1.log_process_noise_std": {
+    "source": "pde_control/e10/platforms/sampling.py",
+    "value": 2.805e-05
+  },
+  "setup.P1.modes": {
+    "source": "paper_sources/platforms.json",
+    "value": 64
+  },
+  "setup.P1.old_pole_first": {
+    "source": "pde_control/platform.py",
+    "value": 0.9
+  },
+  "setup.P1.old_pole_second": {
+    "source": "pde_control/platform.py",
+    "value": 0.95
+  },
+  "setup.P1.old_pole_third": {
+    "source": "pde_control/platform.py",
+    "value": 0.5
+  },
+  "setup.P1.reaction": {
+    "source": "pde_control/platform.py",
+    "value": 48
+  },
+  "setup.P1.sigma_high": {
+    "source": "paper_sources/platforms.json",
+    "value": 0.04
+  },
+  "setup.P1.sigma_low": {
+    "source": "paper_sources/platforms.json",
+    "value": 0.0025
+  },
+  "setup.P1.sigma_mid": {
+    "source": "paper_sources/platforms.json",
+    "value": 0.0158
+  },
+  "setup.P1.state_weight": {
+    "source": "pde_control/platform.py",
+    "value": 1
+  },
+  "setup.P2.beta": {
+    "source": "paper_sources/platforms.json",
+    "value": 30.0
+  },
+  "setup.P2.dt": {
+    "source": "paper_sources/platforms.json",
+    "value": 0.01
+  },
+  "setup.P2.log_action_sigma_scale": {
+    "source": "pde_control/e10/platforms/sampling.py",
+    "value": 22.118
+  },
+  "setup.P2.log_process_noise_std": {
+    "source": "pde_control/e10/platforms/sampling.py",
+    "value": 2.805e-05
+  },
+  "setup.P2.modes": {
+    "source": "paper_sources/platforms.json",
+    "value": 64
+  },
+  "setup.P2.nonlinear_projection": {
+    "source": "pde_control/e3/l4/platform.py:40",
+    "value": "129-point sine projection"
+  },
+  "setup.P2.points": {
+    "source": "paper_sources/platforms.json",
+    "value": 129
+  },
+  "setup.P2.sigma_high": {
+    "source": "paper_sources/platforms.json",
+    "value": 0.081
+  },
+  "setup.P2.sigma_low": {
+    "source": "paper_sources/platforms.json",
+    "value": 0.009
+  },
+  "setup.P2.sigma_mid": {
+    "source": "paper_sources/platforms.json",
+    "value": 0.027
+  },
+  "setup.P2.substeps": {
+    "source": "paper_sources/platforms.json",
+    "value": 16
+  },
+  "setup.P3.action_weight": {
+    "source": "paper_sources/platforms.json",
+    "value": 0.025
+  },
+  "setup.P3.actuator_count": {
+    "source": "paper_sources/platforms.json",
+    "value": 4
+  },
+  "setup.P3.actuator_width": {
+    "source": "paper_sources/platforms.json",
+    "value": 0.4
+  },
+  "setup.P3.dt": {
+    "source": "paper_sources/platforms.json",
+    "value": 0.1
+  },
+  "setup.P3.initial_bandwidth": {
+    "source": "paper_sources/platforms.json",
+    "value": 3.0
+  },
+  "setup.P3.initial_rms": {
+    "source": "paper_sources/platforms.json",
+    "value": 0.6
+  },
+  "setup.P3.length": {
+    "source": "paper_sources/platforms.json",
+    "value": 6.283185307179586
+  },
+  "setup.P3.length_over_pi": {
+    "source": "paper_sources/platforms.json",
+    "value": 2.0
+  },
+  "setup.P3.log_action_sigma_scale": {
+    "source": "pde_control/e10/platforms/sampling.py",
+    "value": 0.6063533469716207
+  },
+  "setup.P3.log_process_noise_std": {
+    "source": "pde_control/e10/platforms/sampling.py",
+    "value": 0.0006
+  },
+  "setup.P3.old_attempt": {
+    "source": "paper_sources/platforms.json",
+    "value": 2
+  },
+  "setup.P3.old_gain_fraction": {
+    "source": "paper_sources/platforms.json",
+    "value": 0.42
+  },
+  "setup.P3.points": {
+    "source": "paper_sources/platforms.json",
+    "value": 64
+  },
+  "setup.P3.selected_old_gain_fraction": {
+    "source": "paper_sources/platforms.json",
+    "value": 0.24
+  },
+  "setup.P3.sigma_high": {
+    "source": "paper_sources/platforms.json",
+    "value": 0.018
+  },
+  "setup.P3.sigma_low": {
+    "source": "paper_sources/platforms.json",
+    "value": 0.002
+  },
+  "setup.P3.sigma_mid": {
+    "source": "paper_sources/platforms.json",
+    "value": 0.006
+  },
+  "setup.P3.substeps": {
+    "source": "paper_sources/platforms.json",
+    "value": 2
+  },
+  "setup.P3.viscosity": {
+    "source": "paper_sources/platforms.json",
+    "value": 0.1
+  },
+  "setup.P4.action_weight": {
+    "source": "paper_sources/platforms.json",
+    "value": 0.04
+  },
+  "setup.P4.actuator_count": {
+    "source": "paper_sources/platforms.json",
+    "value": 8
+  },
+  "setup.P4.actuator_width": {
+    "source": "paper_sources/platforms.json",
+    "value": 0.8
+  },
+  "setup.P4.dt": {
+    "source": "paper_sources/platforms.json",
+    "value": 0.25
+  },
+  "setup.P4.initial_bandwidth": {
+    "source": "paper_sources/platforms.json",
+    "value": 3.0
+  },
+  "setup.P4.initial_rms": {
+    "source": "paper_sources/platforms.json",
+    "value": 0.85
+  },
+  "setup.P4.length": {
+    "source": "paper_sources/platforms.json",
+    "value": 22.0
+  },
+  "setup.P4.log_action_sigma_scale": {
+    "source": "pde_control/e10/platforms/sampling.py",
+    "value": 0.8713616713476572
+  },
+  "setup.P4.log_process_noise_std": {
+    "source": "pde_control/e10/platforms/sampling.py",
+    "value": 0.00085
+  },
+  "setup.P4.old_attempt": {
+    "source": "paper_sources/platforms.json",
+    "value": 2
+  },
+  "setup.P4.old_gain_fraction": {
+    "source": "paper_sources/platforms.json",
+    "value": 0.62
+  },
+  "setup.P4.points": {
+    "source": "paper_sources/platforms.json",
+    "value": 64
+  },
+  "setup.P4.selected_old_gain_fraction": {
+    "source": "paper_sources/platforms.json",
+    "value": 0.4
+  },
+  "setup.P4.sigma_high": {
+    "source": "paper_sources/platforms.json",
+    "value": 0.018
+  },
+  "setup.P4.sigma_low": {
+    "source": "paper_sources/platforms.json",
+    "value": 0.002
+  },
+  "setup.P4.sigma_mid": {
+    "source": "paper_sources/platforms.json",
+    "value": 0.006
+  },
+  "setup.P4.substeps": {
+    "source": "paper_sources/platforms.json",
+    "value": 4
+  },
+  "setup.P4.viscosity": {
+    "source": "paper_sources/platforms.json",
+    "value": 1.0
+  },
+  "setup.adam_beta1": {
+    "source": "pde_control/e10/models/training.py",
+    "value": 0.9
+  },
+  "setup.adam_beta2": {
+    "source": "pde_control/e10/models/training.py",
+    "value": 0.999
+  },
+  "setup.deeponet_layers": {
+    "source": "pde_control/e10/models/networks.py",
+    "value": 2
+  },
+  "setup.deeponet_output": {
+    "source": "pde_control/e10/models/networks.py",
+    "value": 64
+  },
+  "setup.deeponet_width": {
+    "source": "pde_control/e10/platforms/positive.py",
+    "value": 128
+  },
+  "setup.default_epochs": {
+    "source": "pde_control/e10/production_science.py",
+    "value": 500
+  },
+  "setup.deployment_minimum_scope": {
+    "source": "pde_control/e11/analysis/rules.py:96",
+    "value": "Excited candidate model designs"
+  },
+  "setup.dpc_final_rate": {
+    "source": "pde_control/e10/controllers/dpc.py",
+    "value": 0.001
+  },
+  "setup.dpc_first_schedule": {
+    "source": "pde_control/e10/controllers/dpc.py",
+    "value": 500
+  },
+  "setup.dpc_horizon": {
+    "source": "pde_control/e10/controllers/dpc.py",
+    "value": 50
+  },
+  "setup.dpc_initial_rate": {
+    "source": "pde_control/e10/controllers/dpc.py",
+    "value": 0.01
+  },
+  "setup.dpc_iterations": {
+    "source": "pde_control/e10/controllers/dpc.py",
+    "value": 1000
+  },
+  "setup.dpc_mid_rate": {
+    "source": "pde_control/e10/controllers/dpc.py",
+    "value": 0.003
+  },
+  "setup.dpc_second_schedule": {
+    "source": "pde_control/e10/controllers/dpc.py",
+    "value": 750
+  },
+  "setup.e10_ensemble_penalty_weight": {
+    "source": "configs/frozen/documents/docs/e10/preregistration/analysis_config.json",
+    "value": 0.01
+  },
+  "setup.fig3_marker_upper_clip": {
+    "source": "paper/figures/make_prediction.py:clip",
+    "value": 5.82
+  },
+  "setup.fig5_closed_loop_normalization_steps": {
+    "source": "paper/figures/make_pde.py",
+    "value": 40
+  },
+  "setup.fno_fourier_layers": {
+    "source": "pde_control/models.py",
+    "value": 4
+  },
+  "setup.fno_modes": {
+    "source": "pde_control/models.py",
+    "value": 16
+  },
+  "setup.fno_padding": {
+    "source": "pde_control/models.py",
+    "value": 8
+  },
+  "setup.fno_projection_width": {
+    "source": "pde_control/e10/models/networks.py",
+    "value": 128
+  },
+  "setup.fno_width": {
+    "source": "pde_control/e10/platforms/positive.py",
+    "value": 64
+  },
+  "setup.guard_steps": {
+    "source": "pde_control/e10/platforms/__init__.py",
+    "value": 400
+  },
+  "setup.harmful_relative_increase": {
+    "source": "pde_control/e10/analysis/claims.py",
+    "value": 0.01
+  },
+  "setup.historical_normalized_loss_cutoff": {
+    "source": "pde_control/e9/l1/rows.py:74",
+    "value": 0.05
+  },
+  "setup.initials": {
+    "source": "pde_control/e10/platforms/__init__.py",
+    "value": 256
+  },
+  "setup.kappa_lower": {
+    "source": "docs/e11/analysis/oned_config.json",
+    "value": 0.31
+  },
+  "setup.learning_rate": {
+    "source": "pde_control/e10/models/training.py",
+    "value": 0.001
+  },
+  "setup.learning_rate_drop_1": {
+    "source": "pde_control/e10/models/training.py",
+    "value": 0.5
+  },
+  "setup.learning_rate_drop_2": {
+    "source": "pde_control/e10/models/training.py",
+    "value": 0.75
+  },
+  "setup.learning_rate_drop_3": {
+    "source": "pde_control/e10/models/training.py",
+    "value": 0.9
+  },
+  "setup.log_excitation_law": {
+    "source": "pde_control/platform.py:generate_data and pde_control/e10/platforms/sampling.py:_paths",
+    "value": "Gaussian, untruncated"
+  },
+  "setup.log_noise_historical_state_scale": {
+    "source": "pde_control/platform.py",
+    "value": 0.02805
+  },
+  "setup.log_noise_role": {
+    "source": "pde_control/e10/platforms/sampling.py:30",
+    "value": "Process disturbance carried into the next step"
+  },
+  "setup.log_periodic_process_noise_fraction": {
+    "source": "pde_control/e10/platforms/sampling.py",
+    "value": 0.001
+  },
+  "setup.log_steps": {
+    "source": "pde_control/e10/platforms/sampling.py",
+    "value": 100
+  },
+  "setup.lr_dirichlet_mode_count": {
+    "source": "pde_control/e10/controllers/lr.py:27",
+    "value": 8
+  },
+  "setup.lr_initial_radius": {
+    "source": "pde_control/e10/controllers/lr.py",
+    "value": 0.5
+  },
+  "setup.lr_max_iters": {
+    "source": "pde_control/e10/controllers/lr.py",
+    "value": 20
+  },
+  "setup.lr_periodic_harmonic_pairs": {
+    "source": "pde_control/e10/controllers/lr.py:25",
+    "value": 8
+  },
+  "setup.lr_radius_damping": {
+    "source": "pde_control/e10/controllers/lr.py",
+    "value": 0.5
+  },
+  "setup.lr_stopping_rel_change": {
+    "source": "pde_control/e10/controllers/lr.py",
+    "value": 0.01
+  },
+  "setup.lr_training_states": {
+    "source": "pde_control/e10/controllers/lr.py",
+    "value": 3000
+  },
+  "setup.matching.minimum_extra_harm_fraction": {
+    "source": "configs/frozen/documents/docs/e11/analysis/oned_config.json",
+    "value": 0.05
+  },
+  "setup.matching.minimum_harmful_models": {
+    "source": "configs/frozen/documents/docs/e11/analysis/oned_config.json",
+    "value": 10
+  },
+  "setup.matching.minimum_non_tied_clusters": {
+    "source": "configs/frozen/documents/docs/e11/analysis/oned_config.json",
+    "value": 5
+  },
+  "setup.matching.minimum_safe_release_fraction": {
+    "source": "configs/frozen/documents/docs/e11/analysis/oned_config.json",
+    "value": 0.5
+  },
+  "setup.max_harm_cluster_upper95": {
+    "source": "docs/e11/analysis/oned_config.json",
+    "value": 0.05
+  },
+  "setup.max_kappa_denominator_relative_se": {
+    "source": "docs/e11/analysis/oned_config.json",
+    "value": 0.3
+  },
+  "setup.members": {
+    "source": "pde_control/e10/production_science.py",
+    "value": 5
+  },
+  "setup.min_debiased_deployment_fraction": {
+    "source": "docs/e11/analysis/oned_config.json",
+    "value": 0.5
+  },
+  "setup.min_harmful_clusters_for_transfer_validity": {
+    "source": "docs/e11/analysis/oned_config.json",
+    "value": 10
+  },
+  "setup.min_prediction_class_count": {
+    "source": "docs/e11/analysis/oned_config.json",
+    "value": 10
+  },
+  "setup.min_predictive_balanced_accuracy": {
+    "source": "docs/e11/analysis/oned_config.json",
+    "value": 0.8
+  },
+  "setup.min_proportion_of_available_gain": {
+    "source": "docs/e11/analysis/oned_config.json",
+    "value": 0.5
+  },
+  "setup.minibatch": {
+    "source": "pde_control/e10/production_science.py",
+    "value": 256
+  },
+  "setup.model_training_dtype": {
+    "source": "pde_control/e10/models/training.py",
+    "value": "float64"
+  },
+  "setup.mpc_divergence_guard_steps": {
+    "source": "pde_control/e10/production_science.py",
+    "value": 50
+  },
+  "setup.mpc_horizon": {
+    "source": "pde_control/e10/controllers/mpc.py",
+    "value": 15
+  },
+  "setup.mpc_initials": {
+    "source": "pde_control/e10/platforms/__init__.py",
+    "value": 64
+  },
+  "setup.mpc_iterations": {
+    "source": "pde_control/e10/controllers/mpc.py",
+    "value": 64
+  },
+  "setup.mpc_prediction_features": {
+    "source": "pde_control/e10/analysis/claims.py:c11",
+    "value": "Response agreement and on-graph state-part error on P2–P4"
+  },
+  "setup.mpc_step_size": {
+    "source": "pde_control/e10/controllers/mpc.py",
+    "value": 0.03
+  },
+  "setup.near_excess_threshold": {
+    "source": "pde_control/e10/analysis/claims.py",
+    "value": 0.064
+  },
+  "setup.one_sided_alpha": {
+    "source": "docs/e11/analysis/oned_config.json",
+    "value": 0.05
+  },
+  "setup.p2_deeponet_epochs": {
+    "source": "pde_control/e10/production_science.py",
+    "value": 2000
+  },
+  "setup.periodic_log_action_scale_reference": {
+    "source": "pde_control/e10/platforms/sampling.py:action_scale",
+    "value": "Action RMS of the initial feedback gain"
+  },
+  "setup.periodic_nonlinear_dealiasing": {
+    "source": "pde_control/e10/platforms/periodic.py",
+    "value": "2/3 rule"
+  },
+  "setup.policy_loss_cap": {
+    "source": "pde_control/e10/protocol.py",
+    "value": 2
+  },
+  "setup.production_gpu_memory_gb": {
+    "source": ".coordination/e10/ops/stage2_opening_hardware_probe.json",
+    "value": 80
+  },
+  "setup.production_gpu_model": {
+    "source": ".coordination/e10/ops/stage2_opening_hardware_probe.json",
+    "value": "NVIDIA A100 SXM4"
+  },
+  "setup.production_gpus_per_node": {
+    "source": ".coordination/e10/ops/stage2_opening_hardware_probe.json",
+    "value": 4
+  },
+  "setup.production_nodes": {
+    "source": ".coordination/e10/ops/stage2_opening_hardware_probe.json",
+    "value": 2
+  },
+  "setup.query_top_norm_fraction": {
+    "source": "pde_control/e10/readings.py:truth_readings",
+    "value": 0.25
+  },
+  "setup.redesign_min_non_tied_pairs": {
+    "source": "pde_control/e11/analysis/prediction.py:paired_redesign_table",
+    "value": 5
+  },
+  "setup.reference_minimum_finite_seeds": {
+    "source": "pde_control/e10/protocol.py:103",
+    "value": 3
+  },
+  "setup.reference_relative_dispersion_max": {
+    "source": "pde_control/e10/protocol.py:103",
+    "value": 0.02
+  },
+  "setup.response_bootstrap": {
+    "source": "pde_control/e10x/measure.py",
+    "value": 200
+  },
+  "setup.rho_exclusive_upper": {
+    "source": "docs/e11/analysis/oned_config.json",
+    "value": 1.0
+  },
+  "setup.ridge_fraction": {
+    "source": "pde_control/e10x/measure.py",
+    "value": 1e-12
+  },
+  "setup.segment_steps": {
+    "source": "pde_control/e10/production_data.py",
+    "value": 10
+  },
+  "setup.terminal_dpc_mpc_Q_multiplier": {
+    "source": "pde_control/e10/platforms/references.py:6",
+    "value": 5
+  },
+  "setup.transfer_min_safe_release": {
+    "source": "pde_control/e11/analysis/rules.py:safety_claim",
+    "value": 0.5
+  },
+  "setup.transitions_training": {
+    "source": "pde_control/e10/production_data.py",
+    "value": 10000
+  },
+  "setup.transitions_validation": {
+    "source": "pde_control/e10/production_data.py",
+    "value": 2000
+  },
+  "setup.true_evaluation_horizon": {
+    "source": "pde_control/e10/platforms/__init__.py",
+    "value": 50
+  },
+  "setup.unet_base_width": {
+    "source": "pde_control/e10/platforms/positive.py",
+    "value": 32
+  },
+  "setup.unet_encoder_width_2": {
+    "source": "pde_control/e10/models/networks.py",
+    "value": 64
+  },
+  "setup.unet_encoder_width_3": {
+    "source": "pde_control/e10/models/networks.py",
+    "value": 128
+  },
+  "setup.unet_kernel": {
+    "source": "pde_control/e10/models/networks.py",
+    "value": 3
+  },
+  "table3.P1.alternate_ba": {
+    "source": "figures/E11/units.csv + figures/E11_1D_analysis/measures.csv",
+    "value": 0.7826086956521738
+  },
+  "table3.P1.alternate_count": {
+    "source": "figures/E11/units.csv",
+    "value": 69
+  },
+  "table3.P1.equivalent": {
+    "source": "figures/E11/units.csv",
+    "value": 0.05005302178406832
+  },
+  "table3.P1.gap": {
+    "source": "figures/E11/units.csv",
+    "value": 1.2786440801935948
+  },
+  "table3.P1.high95": {
+    "source": "paper_sources/e11_kappa.csv",
+    "value": 0.8360016393442624
+  },
+  "table3.P1.low95": {
+    "source": "paper_sources/e11_kappa.csv",
+    "value": 0.7788014154195425
+  },
+  "table3.P1.registered_ba": {
+    "source": "paper_sources/e11_kappa.csv",
+    "value": 0.8082010582010581
+  },
+  "table3.P1.registered_count": {
+    "source": "paper_sources/e11_kappa.csv",
+    "value": 54
+  },
+  "table3.P2.alternate_ba": {
+    "source": "figures/E11/units.csv + figures/E11_1D_analysis/measures.csv",
+    "value": 0.6722972972972973
+  },
+  "table3.P2.alternate_count": {
+    "source": "figures/E11/units.csv",
+    "value": 32
+  },
+  "table3.P2.equivalent": {
+    "source": "figures/E11/units.csv",
+    "value": 0.35582169721200985
+  },
+  "table3.P2.gap": {
+    "source": "figures/E11/units.csv",
+    "value": 0.17986536656269944
+  },
+  "table3.P2.high95": {
+    "source": "paper_sources/e11_kappa.csv",
+    "value": 0.7478260869565218
+  },
+  "table3.P2.low95": {
+    "source": "paper_sources/e11_kappa.csv",
+    "value": 0.6932773109243697
+  },
+  "table3.P2.registered_ba": {
+    "source": "paper_sources/e11_kappa.csv",
+    "value": 0.7198275862068966
+  },
+  "table3.P2.registered_count": {
+    "source": "paper_sources/e11_kappa.csv",
+    "value": 64
+  },
+  "table3.P3.alternate_ba": {
+    "source": "figures/E11/units.csv + figures/E11_1D_analysis/measures.csv",
+    "value": 0.8556618819776715
+  },
+  "table3.P3.alternate_count": {
+    "source": "figures/E11/units.csv",
+    "value": 66
+  },
+  "table3.P3.equivalent": {
+    "source": "figures/E11/units.csv",
+    "value": 0.09688668517994334
+  },
+  "table3.P3.gap": {
+    "source": "figures/E11/units.csv",
+    "value": 0.6605654830809378
+  },
+  "table3.P3.high95": {
+    "source": "paper_sources/e11_kappa.csv",
+    "value": 0.8940677966101696
+  },
+  "table3.P3.low95": {
+    "source": "paper_sources/e11_kappa.csv",
+    "value": 0.84375
+  },
+  "table3.P3.registered_ba": {
+    "source": "paper_sources/e11_kappa.csv",
+    "value": 0.8687423687423688
+  },
+  "table3.P3.registered_count": {
+    "source": "paper_sources/e11_kappa.csv",
+    "value": 63
+  },
+  "table3.P4.alternate_ba": {
+    "source": "figures/E11/units.csv + figures/E11_1D_analysis/measures.csv",
+    "value": 0.9444444444444444
+  },
+  "table3.P4.alternate_count": {
+    "source": "figures/E11/units.csv",
+    "value": 45
+  },
+  "table3.P4.equivalent": {
+    "source": "figures/E11/units.csv",
+    "value": 0.10271078844162135
+  },
+  "table3.P4.gap": {
+    "source": "figures/E11/units.csv",
+    "value": 0.6231088376502557
+  },
+  "table3.P4.high95": {
+    "source": "paper_sources/e11_kappa.csv",
+    "value": 0.9545454545454546
+  },
+  "table3.P4.low95": {
+    "source": "paper_sources/e11_kappa.csv",
+    "value": 0.9347826086956521
+  },
+  "table3.P4.registered_ba": {
+    "source": "paper_sources/e11_kappa.csv",
+    "value": 0.9444444444444444
+  },
+  "table3.P4.registered_count": {
+    "source": "paper_sources/e11_kappa.csv",
+    "value": 45
+  },
+  "table3.alternate_loss_limit": {
+    "source": "pde_control/e10/protocol.py; paper specification for fixed normalized loss",
+    "value": 0.1
+  },
+  "theory.P1.DPC.admitted_harmful": {
+    "source": "paper_sources/e11_theory_p1_log_certificate.json",
+    "value": 0
+  },
+  "theory.P1.DPC.admitted_safe": {
+    "source": "paper_sources/e11_theory_p1_log_certificate.json",
+    "value": 91
+  },
+  "theory.P1.DPC.harm_known": {
+    "source": "paper_sources/e11_theory_p1_log_certificate.json",
+    "value": 51
+  },
+  "theory.P1.DPC.safe_known": {
+    "source": "paper_sources/e11_theory_p1_log_certificate.json",
+    "value": 93
+  },
+  "theory.P1.LR.admitted_harmful": {
+    "source": "paper_sources/e11_theory_p1_log_certificate.json",
+    "value": 0
+  },
+  "theory.P1.LR.admitted_safe": {
+    "source": "paper_sources/e11_theory_p1_log_certificate.json",
+    "value": 98
+  },
+  "theory.P1.LR.harm_known": {
+    "source": "paper_sources/e11_theory_p1_log_certificate.json",
+    "value": 46
+  },
+  "theory.P1.LR.safe_known": {
+    "source": "paper_sources/e11_theory_p1_log_certificate.json",
+    "value": 98
+  },
+  "theory.W6.DPC.nonlinear_globally_matched_delta": {
+    "source": "theory/data/{A,step1,intervals}.csv; W6.2 globally matched P2–P4 at the observed harm budget",
+    "value": -0.5425531914893617
+  },
+  "theory.W6.DPC.nonlinear_weighted_delta": {
+    "source": "paper_sources/e11_theory_learning_and_certificate.json; descriptive sum of stratum-specific equal-harm deltas",
+    "value": -0.35106382978723405
+  },
+  "theory.W6.DPC.pooled_platform_count": {
+    "source": "paper_sources/e11_theory_learning_and_certificate.json",
+    "value": 4
+  },
+  "theory.W6.DPC.safe_fraction_delta": {
+    "source": "paper_sources/e11_theory_learning_and_certificate.json",
+    "value": -0.403960396039604
+  },
+  "theory.W6.LR.nonlinear_globally_matched_delta": {
+    "source": "theory/data/{A,step1,intervals}.csv; W6.2 globally matched P2–P4 at the observed harm budget",
+    "value": -0.5665024630541872
+  },
+  "theory.W6.LR.nonlinear_weighted_delta": {
+    "source": "paper_sources/e11_theory_learning_and_certificate.json; descriptive sum of stratum-specific equal-harm deltas",
+    "value": -0.29802955665024633
+  },
+  "theory.W6.LR.pooled_platform_count": {
+    "source": "paper_sources/e11_theory_learning_and_certificate.json",
+    "value": 4
+  },
+  "theory.W6.LR.safe_fraction_delta": {
+    "source": "paper_sources/e11_theory_learning_and_certificate.json",
+    "value": -0.42407407407407405
+  },
+  "theory.counterexample.incumbent.cost": {
+    "source": "theory/counterexample.py; Appendix E.4 incumbent gain -1",
+    "value": "25/4"
+  },
+  "theory.counterexample.minus.cost": {
+    "source": "paper_sources/e4_exact_witness.json",
+    "value": "1973/324"
+  },
+  "theory.counterexample.minus.gain": {
+    "source": "theory/counterexample.py",
+    "value": "4/9"
+  },
+  "theory.counterexample.minus.relative_change": {
+    "source": "paper_sources/e4_exact_witness.json",
+    "value": -0.02567901234567901
+  },
+  "theory.counterexample.minus.response_agreement": {
+    "source": "theory/counterexample.py",
+    "value": "1/2"
+  },
+  "theory.counterexample.plus.cost": {
+    "source": "paper_sources/e4_exact_witness.json",
+    "value": "269/36"
+  },
+  "theory.counterexample.plus.gain": {
+    "source": "theory/counterexample.py",
+    "value": "-4/3"
+  },
+  "theory.counterexample.plus.relative_change": {
+    "source": "paper_sources/e4_exact_witness.json",
+    "value": 0.19555555555555557
+  },
+  "theory.counterexample.plus.response_agreement": {
+    "source": "theory/counterexample.py",
+    "value": "1/2"
+  },
+  "theory.kappa.hits": {
+    "source": "paper_sources/e11_theory_kappa_prediction.json",
+    "value": 3
+  },
+  "theory.kappa.total": {
+    "source": "paper_sources/e11_theory_kappa_prediction.json",
+    "value": 4
+  },
+  "theory.learning.hits": {
+    "source": "paper_sources/e11_theory_learning_and_certificate.json",
+    "value": 52
+  },
+  "theory.learning.required": {
+    "source": "paper_sources/e11_theory_learning_and_certificate.json",
+    "value": 54
+  },
+  "theory.learning.total": {
+    "source": "paper_sources/e11_theory_learning_and_certificate.json",
+    "value": 72
+  },
+  "theory.primary.harmful": {
+    "source": "paper_sources/e10_theory_price_diagnostics.json",
+    "value": 237
+  },
+  "theory.primary.priced_harmful": {
+    "source": "paper_sources/e10_theory_price_diagnostics.json",
+    "value": 236
+  },
+  "theory.primary.response_hits": {
+    "source": "paper_sources/e10_theory_price_diagnostics.json",
+    "value": 227
+  },
+  "theory.redesigned_anchor.hits": {
+    "source": "paper_sources/e11_theory_price_diagnostics.json",
+    "value": 12
+  },
+  "theory.redesigned_anchor.total": {
+    "source": "paper_sources/e11_theory_price_diagnostics.json",
+    "value": 13
+  },
+  "theory.response.hits": {
+    "source": "paper_sources/e11_theory_price_diagnostics.json",
+    "value": 351
+  },
+  "theory.response.total": {
+    "source": "paper_sources/e11_theory_price_diagnostics.json",
+    "value": 356
+  },
+  "theory.true_response_reject.hits": {
+    "source": "paper_sources/e11_theory_price_diagnostics.json",
+    "value": 202
+  },
+  "theory.true_response_reject.total": {
+    "source": "paper_sources/e11_theory_price_diagnostics.json",
+    "value": 206
+  },
+  "theory.wrong_ope.hits": {
+    "source": "paper_sources/e11_theory_price_diagnostics.json",
+    "value": 210
+  },
+  "theory.wrong_ope.total": {
+    "source": "paper_sources/e11_theory_price_diagnostics.json",
+    "value": 215
+  }
+}

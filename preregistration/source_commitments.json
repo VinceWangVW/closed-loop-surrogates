@@ -1,0 +1,12 @@
+{
+  "e10": {
+    "protocol_sha256": "a041ddb0750a60e0ef55452177d0f90b086ef06e45eca036b9d97c521aa7f959",
+    "frozen_manifest_sha256": "8a6cf0e214e7d46666062eb7f1f072cd836bfd24700766467c7291481e348816",
+    "registration_sha256": "fa2b0e49ef85764e29b96ab42190ac25c25de9e5d57ec5f92a14cf2c6eb74b5d"
+  },
+  "e11": {
+    "protocol_sha256": "37ade5a9d847a9f9f49d131f026c73becb4bdc4e0abf46a35d1e6ffb4afb24a3",
+    "frozen_manifest_sha256": "be799d6c612b74205c831b2afb9e28a87f1cb8cca4f7ee952be4b1dbc67fe71c",
+    "registration_sha256": "33ef418c8cae2e3c601a2f9f58863672dd5651d3a9acddbff459dba4a2815de2"
+  }
+}

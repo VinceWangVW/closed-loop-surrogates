@@ -1,0 +1,58 @@
+{
+  "schema": "e10-stage0-platform-gates-1-and-2-v1",
+  "platform": "P1",
+  "admission": "runs/e10/stage0/platforms/p1/admission/attempt01.json",
+  "admission_sha256": "7c218e5f9297f20ab1553f8f74960d4b42b492f91ebffcc5dfe6beec2b0b8ed4",
+  "old_attempt": 1,
+  "old_correction": null,
+  "gate1": {
+    "status": "insufficient_improvement_space",
+    "passed": false,
+    "improvement_space_threshold": 0.3,
+    "historical_p2_exemption": false,
+    "improvement_space_truth": {
+      "DPC": 1.2786440801935948,
+      "MPC": 0.23019766844803602
+    }
+  },
+  "gate2_status": "passed",
+  "matched_references": {
+    "DPC": "runs/e10/stage0/platforms/p1/reference/old01/fixed5Q/dpc/summary_03.json",
+    "LR": "runs/e10/stage0/platforms/p1/reference/old01/fixed5Q/lr/summary_03.json"
+  },
+  "matched_reference_sha256": {
+    "DPC": "b64ae3d0a5ed0f98072b7fd6216e5f86422fd2a39efb2d9d2f7ef75f7e659ae9",
+    "LR": "b51e76e3c405c4d62add58504557696cf043a23228fc778ce3a40f696ec2f0ef"
+  },
+  "terminal": "fixed5Q",
+  "public_reference": {
+    "common256": {
+      "method": "LR",
+      "best_cost": 4.252785151354199,
+      "initial_count": 256,
+      "costs_by_method": {
+        "DPC": 4.2527852232550805,
+        "LR": 4.252785151354199
+      }
+    },
+    "mpc64": {
+      "method": "LR",
+      "best_cost": 4.8210232951761895,
+      "initial_count": 64,
+      "costs_by_method": {
+        "DPC": 4.821023348219094,
+        "LR": 4.8210232951761895
+      }
+    }
+  },
+  "passed": true,
+  "withdrawn_methods": [
+    "MPC"
+  ],
+  "withdrawn_references": {
+    "MPC": {
+      "path": "runs/e10/stage0/platforms/p1/reference/old01/fixed5Q/mpc-p1-revision/summary_03.json",
+      "sha256": "41447eacfa82b090ed0822206eed351d3a4458da7174f746284ea5e02a1f7eea"
+    }
+  }
+}

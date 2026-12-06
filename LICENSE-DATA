@@ -1,0 +1,15 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+This notice applies to the project’s original generated datasets, pretrained
+model weights, numerical results, notebook example data, and figure artwork
+distributed with the project, including the paper’s exported figures.
+Implementation code is covered by the repository’s MIT LICENSE.
+Third-party components retain their own licenses.
+
+Attribute the project materials to Wenshuo Wang, On the Reliability of
+Neural Surrogates for Control: From Closed-Loop Data. Include the artifact
+release version or the repository revision, indicate modifications, and
+include the license link. Retain applicable attribution and notices.
+
+License: https://creativecommons.org/licenses/by/4.0/
+Legal code: https://creativecommons.org/licenses/by/4.0/legalcode.en

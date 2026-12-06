@@ -1,0 +1,25 @@
+{
+  "candidate_sha256": "357d3b5b61c06f30c53527d6176b9b2854743c259761c38088d1828bcc1b1208",
+  "cohort": "new_authorized",
+  "future_data_require_subsequent_user_authorization": true,
+  "issued_utc": "2000-01-01T00:00:02+00:00",
+  "manager_authority_sha256": "2a572ebe66d269a7df0fe40c4a9648a016c81e19ca52ed0254573148e56155b5",
+  "new_data_observed": 0,
+  "preissue_sha256": "debb01e1675abbc6aabbdfe9a03f0f2c526b25279d78365ae7d5063bd73246bf",
+  "program": {
+    "bank.py": "8f3e5121527a41109433563b422caed50d97a774f2275c8d95f98f9e17c96176",
+    "grade.py": "a1d49e7f737b1779445f948aed54ad48f113974fb5ad720add318de945f1d2e4",
+    "intake.py": "5d25e63110c99e9e795cf4b76939f4d80dd718c773f2256aa0bdc0988edc4e7a",
+    "kernels/blind.py": "d0b3ebf70bff6b08e82ff507f70275c93617eeacad4c25c880de49bc51f0736f",
+    "kernels/estimate.py": "366ee74fb6e7571a7a72c5ed140d008f02e4cd3fc583e7c9e1fcd588cabc057e",
+    "kernels/geometry.py": "f2361562cccc2490361a56fa87603002540bf09d48267715ffd8cb3e816b55ed",
+    "kernels/independent_reprice.py": "688edf0a71824bc6d7644cfea1bb6598649102e63e8e3e804c3a073ca57bce96",
+    "kernels/physical_directions.py": "c66065e2f26de9efc2b7821c6410099fd0f32a57a3a088c1c1717027cf35695a",
+    "kernels/power.py": "168df18bb2d07512d63d8b709baa53a416bd09a312b2f3eaf74b3ab11ef190d3",
+    "kernels/reverse.py": "3e6cc16402dd845e975cd95a386a667640f39cc705f664a28ede6086aa8f9262",
+    "kernels/score.py": "8edfe8bdb319e410620c27bc16032d7e6d4be765ef566a211f8e4d84da3a8976",
+    "partial_score.py": "350338a835f7baf1ce50914d667fd6ea24b06f1e2392f3a3146ff9c21287b1b7",
+    "predict.py": "516d24e1d9b2574bf30188032b36f36261d53410e3abe07d36f55f2e44a586f1"
+  },
+  "protocol": "P1_logs_bank_safety_and_blind_direction_v1"
+}

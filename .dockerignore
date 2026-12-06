@@ -1,0 +1,13 @@
+**
+!LICENSE
+!LICENSE-DATA
+!env/
+!env/Dockerfile
+!env/gpu-linux-x86_64.lock
+!pde_control/
+!pde_control/**
+!configs/
+!configs/**
+!reproduce/
+!reproduce/**
+**/__pycache__/

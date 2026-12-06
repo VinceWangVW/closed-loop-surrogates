@@ -1,0 +1,12 @@
+code_sources:
+  readouts:
+    path: pde_control/e10x/measure.py
+    sha256: 89ad1439813a717cdb954d3aa5dd6a7c8763009314817e82baa1bab91292f795
+parameters:
+  readouts:
+    bootstrap_seed: 440401
+    bootstrap_replicates: 200
+    ridge_fraction: 1.0e-12
+    kappa_denominator_relative_se_max: 0.3
+    kappa_dpc_near_threshold: 0.31
+    rho_release_threshold: 1.0

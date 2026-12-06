@@ -1,0 +1,158 @@
+{
+  "schema_version": "e5-canonical-design-arrays-v1",
+  "array_file": "arrays.npz",
+  "array_file_sha256": "b68358a1f1d4bb03a1607c7ede2bec225bdc83c3979d752c690e68af55b953e9",
+  "source_sha256": {
+    "runs/e5/W1a/L3/data/std-000/terminal.json": "7fe0ee0d4bc6ee2a9280babb382b64b7e3ef4e3ab3b5994ceb7bd8c265c1df8b",
+    "runs/e5/W1b/std/000/terminal.json": "0c04a7a1afabc57cca07298a6b626ea1b51946aa311feb37049b8a2714ffba06",
+    "runs/e5/W1a/L3/models/std-000/R0/dpc_design.json": "ab20c832df4332c82d2e75c3bad9f144edea36f462bb453a10b6062a63805729",
+    "runs/e5/W1b/std/000/R0/DPC_design.json": "da5bb478ef3a5c32e6de680d8f4887839176dff07283b574c80bd39403b8da77",
+    "runs/e2/shared/stage02a_initial_provenance.json": "f63afc080f689d59b26d6e646c12c76c715793a5557455a0168d8a048a1a85bc",
+    "runs/e2/shared/stage02a_dpc_initial_seed2024.npy": "c6ed7c318b34316fa58a20d92cbb09516f94e84cc327df1825f4066c594a969c",
+    "runs/e5/W1a/L3/models/std-000/R0/dpc.json": "7f3cc3c30d05b89a6843f1a73c7987e220374544b45b0b042bcfbf5d21696743",
+    "runs/e4/W3/calibration/r01/truth/references.json": "3166328c7b0b17817395ac959c6adbc4b5eab1b40284cae1dc63898ef99b3996",
+    "runs/e4/W3/calibration/r01/truth/truth_arrays.npz": "cd2b7959a93801aef20206357d727e0d38bd92ee9f1a52738f49d985430bc747",
+    "runs/e5/W1a/L3/models/std-000/R3/model.pt": "936daf678d19279985120b0378a637decff5218c206d490e0f9b17bbb1c54dee",
+    "runs/e5/W1a/L3/models/std-000/R3/training.json": "71e71847ae6fb499a6c97d89ca0a002071c0f53ff97a8460503103b53b807940",
+    "runs/stage01_rework/specification/eta.json": "dccc26cae21f8e0e25e355b4e84b4349f9d6f7d6c8ac614aedf0799c9f2805d9"
+  },
+  "arrays": {
+    "phi": {
+      "sha256": "9bc4b1fcc6f48c6e8ab67a59818bcfd22a4bb2fe3741300125f1f89d012e18fb",
+      "dtype": "<f8",
+      "shape": [
+        64,
+        64
+      ]
+    },
+    "gamma": {
+      "sha256": "c2d8cb873853e43ca75320be114be849d878af8f866951ec67899027a6a4272b",
+      "dtype": "<f8",
+      "shape": [
+        64,
+        3
+      ]
+    },
+    "k_old": {
+      "sha256": "c1199b80b5129883ccc120d918207bf82c5eb0f774a0ff363b939ce8447f8e42",
+      "dtype": "<f8",
+      "shape": [
+        3,
+        64
+      ]
+    },
+    "sigma0": {
+      "sha256": "d61a4895ee84138a8a94221085746e5a6e6d2c1d27a998d6493f2914886a9b2e",
+      "dtype": "<f8",
+      "shape": [
+        64,
+        64
+      ]
+    },
+    "Q": {
+      "sha256": "4578535680e140e93d87b5c134b877d081fd13db156bd1a22d8bb724b33f1e63",
+      "dtype": "<f8",
+      "shape": [
+        64,
+        64
+      ]
+    },
+    "R": {
+      "sha256": "629de27e693026a56a7f2a889a0dba3e35066e81762cf4ad388ec5cf7e3d04a6",
+      "dtype": "<f8",
+      "shape": [
+        3,
+        3
+      ]
+    },
+    "S": {
+      "sha256": "7858e4c5ed878075db10da295c2586e8328b4c530b526022f56a607334974c15",
+      "dtype": "<f8",
+      "shape": [
+        64,
+        64
+      ]
+    },
+    "x": {
+      "sha256": "386ba44e91c426eda472dc4dd56893482a7c3ebcdb2cc4d0712cba3e07c52392",
+      "dtype": "<f8",
+      "shape": [
+        64
+      ]
+    },
+    "k_star": {
+      "sha256": "a1992c3435afbe1eacbf7b29aab4e966d6f5e7ed571cb1e6edca47c31cd9e878",
+      "dtype": "<f8",
+      "shape": [
+        3,
+        64
+      ]
+    },
+    "k_lr": {
+      "sha256": "b80b3865ac4d7b7f52c1a228d9727e6cd13667c197082ec6bfdc3c02a74de98f",
+      "dtype": "<f8",
+      "shape": [
+        3,
+        64
+      ]
+    },
+    "J_star": {
+      "sha256": "8ac90553b4e09fbd5c070e083dfe5040665fecb75928bb573660a30ea24a130d",
+      "dtype": "<f8",
+      "shape": []
+    },
+    "J_old": {
+      "sha256": "dc29783b4690b5df5cc0f83df644e4e8bc9b5961a0d2f86b3ee34b9ee484e51b",
+      "dtype": "<f8",
+      "shape": []
+    },
+    "base_design_initial": {
+      "sha256": "1a1615563a4019d7f2a14aa9703d6018860781a364c7b1f5f9198f4f7fc23e56",
+      "dtype": "<f8",
+      "shape": [
+        256,
+        64
+      ]
+    },
+    "strong_design_initial": {
+      "sha256": "af8b308b45efd4a03b1151c87185f0babf0248fc14f068ee4c256180e5eec88d",
+      "dtype": "<f8",
+      "shape": [
+        256,
+        64
+      ]
+    },
+    "evaluation_initial": {
+      "sha256": "2d1fc25b5e1c6eabc1d17f94ee12614d23e7cbd2a2b42f28985f919f3d589950",
+      "dtype": "<f8",
+      "shape": [
+        256,
+        64
+      ]
+    }
+  },
+  "exact_local_anchor_checks": {
+    "base": {
+      "initial_sha256": "1a1615563a4019d7f2a14aa9703d6018860781a364c7b1f5f9198f4f7fc23e56",
+      "start_gain_sha256": "c1199b80b5129883ccc120d918207bf82c5eb0f774a0ff363b939ce8447f8e42",
+      "terminal_receipt": "runs/e5/W1a/L3/data/std-000/terminal.json",
+      "design_receipt": "runs/e5/W1a/L3/models/std-000/R0/dpc_design.json"
+    },
+    "strong": {
+      "initial_sha256": "af8b308b45efd4a03b1151c87185f0babf0248fc14f068ee4c256180e5eec88d",
+      "start_gain_sha256": "c1199b80b5129883ccc120d918207bf82c5eb0f774a0ff363b939ce8447f8e42",
+      "terminal_receipt": "runs/e5/W1b/std/000/terminal.json",
+      "design_receipt": "runs/e5/W1b/std/000/R0/DPC_design.json"
+    },
+    "basis": {
+      "checkpoint": "runs/e5/W1a/L3/models/std-000/R3/model.pt",
+      "array_sha256": "7858e4c5ed878075db10da295c2586e8328b4c530b526022f56a607334974c15"
+    },
+    "strong_public": {
+      "receipt": "runs/e4/W3/calibration/r01/truth/references.json",
+      "arrays": "runs/e4/W3/calibration/r01/truth/truth_arrays.npz",
+      "evaluation_initial_sha256": "2d1fc25b5e1c6eabc1d17f94ee12614d23e7cbd2a2b42f28985f919f3d589950"
+    }
+  },
+  "scope": "Archived local design inputs and base constants; proxy-only remote design. Strong true solver and all formal truth outcomes remain separate."
+}

@@ -1,0 +1,28 @@
+{
+  "custodian": "Independent archived P1 enrollment receipt",
+  "issued_utc": "2000-01-01T00:00:04+00:00",
+  "original_roster": {
+    "format": "json",
+    "path": "source/roster.json",
+    "provenance": "independent P1 projection of native_roster.csv; original queue verified, receiver roster_audit.json d65e0b2d0650b44d01c57424a063e975d8de9032ae509916229ab9a0913ad65a",
+    "role": "roster",
+    "sha256": "3bda56098df7376d102c4d5cc9b31054b7edb38bbf721a3d8efa3df407669fab"
+  },
+  "plan_sha256": "9127759c996636fe269697fa640388b3169a9c3794acacfdb2049868d2a87d9d",
+  "role": "original_complete_P1_enrollment",
+  "source_plan_membership_verified": true,
+  "target_base_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ]
+}

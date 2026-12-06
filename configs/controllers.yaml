@@ -1,0 +1,28 @@
+code_sources:
+  lr:
+    path: pde_control/e10/controllers/lr.py
+    sha256: bf823ee06ddcf1beef4e30cd53ab1c20a2e2052a7287d074d0401c0894ec8809
+  dpc:
+    path: pde_control/e10/controllers/dpc.py
+    sha256: 1951d7e405117556b501aceb688eab9cf5617bd940a26b8996d4080de79c24a8
+  mpc:
+    path: pde_control/e10/controllers/mpc.py
+    sha256: 55159f52f1587a94c4aba7e5da55ffe879b14d15d8eee829cf51e9374a350c42
+parameters:
+  lr:
+    reference_count: 3000
+    max_iterations: 20
+    chunk: 256
+    vectorize: true
+  dpc:
+    horizon: 50
+    iterations: 1000
+    eta: 0.01
+    dtype: float64
+    seed_gain_jitter: 0.0001
+  mpc:
+    horizon: 15
+    iterations: 64
+    eta: 0.03
+    dtype: float64
+    seed_action_jitter: 0.0001

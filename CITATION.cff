@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying paper when using this software."
+title: "On the Reliability of Neural Surrogates for Control: From Closed-Loop Data"
+authors:
+  - given-names: Wenshuo
+    family-names: Wang
+    affiliation: "School of Future Technology, South China University of Technology"
+version: "1.0.0"
+date-released: 2026-12-06
+license: MIT
+type: software
+preferred-citation:
+  type: article
+  title: "On the Reliability of Neural Surrogates for Control: From Closed-Loop Data"
+  authors:
+    - given-names: Wenshuo
+      family-names: Wang
+      affiliation: "School of Future Technology, South China University of Technology"
+  year: 2026

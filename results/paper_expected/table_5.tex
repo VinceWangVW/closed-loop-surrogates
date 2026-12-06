@@ -1,0 +1,17 @@
+\begingroup
+\setlength{\tabcolsep}{3pt}
+\par\noindent
+\begin{tabular}{@{}p{\dimexpr0.30\linewidth-2\tabcolsep\relax}p{\dimexpr0.40\linewidth-2\tabcolsep\relax}p{\dimexpr0.30\linewidth-2\tabcolsep\relax}@{}}
+\hline
+Check & Quantity & Practice \\
+\hline
+One-step and ten-step error & Prediction error on held-out logs & Model validation \\
+Ensemble disagreement on logs and rollouts & Spread across five independently trained surrogates & Model uncertainty \\
+Off-policy evaluation on the design surrogate and across the ensemble & Predicted cost relative to the incumbent & Off-policy evaluation \\
+Quadratic and neural fitted Q evaluation & Model-free value of the policy (neural on P2--P4) & Off-policy evaluation \\
+Action deviation & Distance from logged actions & Behavior regularization \\
+Excitation index & Persistent excitation & System identification \\
+\hline
+\end{tabular}
+\par
+\endgroup

@@ -1,0 +1,197 @@
+{
+  "schema": "closed-loop-surrogates-artifacts-v1",
+  "version": 1,
+  "base_url": "https://zenodo.org/records/24892326/files",
+  "groups": {
+    "inputs": [
+      {
+        "filename": "inputs-v1-01.zip",
+        "bytes": 1401844,
+        "sha256": "809a6dde8ca8945a4bc43baedd5669f6158452a0dbb583593c4f248a83a42e49",
+        "files": 51,
+        "uncompressed_bytes": 1767051,
+        "manifest_sha256": "679c4bcc8cf00d517ed69dfc3da91b886cf00fa727557c2bc7f2f3f5494c6565"
+      }
+    ],
+    "models": [
+      {
+        "filename": "models-v1-01.zip",
+        "bytes": 1763538329,
+        "sha256": "592b07d3bac71fcdd5cf28485846200d07af11a2dd9b44f638071e5fb4a6bf9d",
+        "files": 2898,
+        "uncompressed_bytes": 1798801067,
+        "manifest_sha256": "a61064e468f4032ea5e957ebcbf2dae4f1e7e1b3e6b632e6f2a5ec5f2eb2529d"
+      },
+      {
+        "filename": "models-v1-02.zip",
+        "bytes": 1651440149,
+        "sha256": "7a818c61707c1aa506a25b20516fad3f8b229f4af51985f6ffe75e73b39ecdf6",
+        "files": 4608,
+        "uncompressed_bytes": 1799852971,
+        "manifest_sha256": "cca9734e4f3335f9f3c630cc117a72edad4f96b0565b14690f2a3b00364cc138"
+      },
+      {
+        "filename": "models-v1-03.zip",
+        "bytes": 944955228,
+        "sha256": "3f11c7c7e8acc7c13f62f877e1aeeb5e5df952479f99651adc6b739242d14db6",
+        "files": 2503,
+        "uncompressed_bytes": 1092883406,
+        "manifest_sha256": "59dc8268d5f50622fe772914832be106fe5eb2af200f2e80efcf1493ca2feed3"
+      }
+    ],
+    "full": [
+      {
+        "filename": "full-v1-01.zip",
+        "bytes": 1794290971,
+        "sha256": "c57403817897ced103d32070c4f73d08be9a5c1fd7d7ccdfc5e245d378fe7242",
+        "files": 248,
+        "uncompressed_bytes": 1794240410,
+        "manifest_sha256": "ecd223c000678c4afc0bd5dd9d687bbbc2d6fdfaca7eca6d7bc1d8e749107164"
+      },
+      {
+        "filename": "full-v1-02.zip",
+        "bytes": 1785422546,
+        "sha256": "8a988c361a5a05aa637ecd56bd68a788bb5b940cc73c16bc5541c65f509973cf",
+        "files": 244,
+        "uncompressed_bytes": 1785372530,
+        "manifest_sha256": "2daf31a57a774d2405311fd8f83713993cee6a334f41478ce83b82d38c967aeb"
+      },
+      {
+        "filename": "full-v1-03.zip",
+        "bytes": 1785470344,
+        "sha256": "d6bb3e8e079dc3759e040c60fa27f2ea55bb266c0c0b85da08591121e4e21168",
+        "files": 229,
+        "uncompressed_bytes": 1785421980,
+        "manifest_sha256": "f216e99901d4ea67f62d55b0a3931c34f777c4a9c57423a9f35fc4790246f9c7"
+      },
+      {
+        "filename": "full-v1-04.zip",
+        "bytes": 1773965860,
+        "sha256": "751b77faa1d578127e7480a662d74c694fa749441ea3d9d3328b640222fee820",
+        "files": 214,
+        "uncompressed_bytes": 1773919430,
+        "manifest_sha256": "83fbeb4bf7ed6779c39fa978e2abe63724cc338e2c0c8ee1776844ba7110b3fc"
+      },
+      {
+        "filename": "full-v1-05.zip",
+        "bytes": 1797177387,
+        "sha256": "9ec5048e6e4736a9b2cdd78d1bcb32442387903c7854adaf315d308da6927c5c",
+        "files": 452,
+        "uncompressed_bytes": 1797069038,
+        "manifest_sha256": "8476e393294a01cdb493aa7965f4e242eac6da0ab5ab0a9ff5d3964464be9d72"
+      },
+      {
+        "filename": "full-v1-06.zip",
+        "bytes": 1799811034,
+        "sha256": "56c9d1aadfc43e8dff8c5de93607857874c40c7c5388ebdc4571fe6236a3ee08",
+        "files": 846,
+        "uncompressed_bytes": 1799603557,
+        "manifest_sha256": "9766472663830b7791804b03abf421e7032bff4f063976c7413acb3990098f6e"
+      },
+      {
+        "filename": "full-v1-07.zip",
+        "bytes": 1797062254,
+        "sha256": "09aeca60386fd7be4890c24597676b99c5c531f6ce0c0f75930dce7d291f0c03",
+        "files": 855,
+        "uncompressed_bytes": 1796851503,
+        "manifest_sha256": "64acf3505f005d05fb48749d39f79aedfbc03d42ef45676d50a7926d233d728a"
+      },
+      {
+        "filename": "full-v1-08.zip",
+        "bytes": 1798250397,
+        "sha256": "3f51cde258a97b02733635fc2a57853e23f05a0cd3202e498b7b18e6c005d645",
+        "files": 787,
+        "uncompressed_bytes": 1798066204,
+        "manifest_sha256": "d31c8006e1252940a3bd7cf7d1f434b1fa7ce5c016fbe66d4a4cf4ea4414a24f"
+      },
+      {
+        "filename": "full-v1-09.zip",
+        "bytes": 1797195561,
+        "sha256": "54cabc57595de9c38c92b3977d9dca059f358a514b346431289124d9968d1447",
+        "files": 850,
+        "uncompressed_bytes": 1797002296,
+        "manifest_sha256": "3a7c0536f2f89504b5951cc12653408e1037daa66a9c04327ed403a18f27d044"
+      },
+      {
+        "filename": "full-v1-10.zip",
+        "bytes": 1797495110,
+        "sha256": "130433712d7782db50beaa0922e83fd4d537a4100e4e8508fcad116bed26cc05",
+        "files": 850,
+        "uncompressed_bytes": 1797301816,
+        "manifest_sha256": "cf6d5f9fc43e50941e9dc7d70e1a3fce040e77521d9c3744f3b964390fa9c80a"
+      },
+      {
+        "filename": "full-v1-11.zip",
+        "bytes": 1799083317,
+        "sha256": "0ef1f443db0635194d30e9f1a5fff52e3ed459c97968cd75935e56bf393f7990",
+        "files": 850,
+        "uncompressed_bytes": 1798890040,
+        "manifest_sha256": "35035f9148a38d6e38ec10e840a4af6fa7ad724cae732a04f7ecb4a9e7588f58"
+      },
+      {
+        "filename": "full-v1-12.zip",
+        "bytes": 1797545511,
+        "sha256": "b67df516b955fad8148e20194500fda179ff923104d905622082812fb2379db8",
+        "files": 520,
+        "uncompressed_bytes": 1797429070,
+        "manifest_sha256": "ebd128f4939f0efbfd1f9108b7026185c0183e20f88cca94de8c844817058b49"
+      },
+      {
+        "filename": "full-v1-13.zip",
+        "bytes": 1794293892,
+        "sha256": "225b572190dcab4f375d8b5354ca5b1241894c4bb2167e1ed4ce6e6a4d8ff23a",
+        "files": 248,
+        "uncompressed_bytes": 1794240410,
+        "manifest_sha256": "5d6ed24ba2d7c3dd927c4befde6561ca36c7d01ccea24ad2691c38aa058e23ad"
+      },
+      {
+        "filename": "full-v1-14.zip",
+        "bytes": 1797796435,
+        "sha256": "ae6a1828b75a69f2a84fc690dd626b61c6d49bc4907a9cba4e1cd68036bfdb1c",
+        "files": 247,
+        "uncompressed_bytes": 1797743440,
+        "manifest_sha256": "158d710526bcb906e8c42b0cb89ac49986d59daa2f9459adbd3473dad6f42f82"
+      },
+      {
+        "filename": "full-v1-15.zip",
+        "bytes": 1786524986,
+        "sha256": "b5f1c8ccc11df165ab7857496d0e7463fc33c606128fcceb1526542164be55f6",
+        "files": 241,
+        "uncompressed_bytes": 1786473620,
+        "manifest_sha256": "27519b44b484cef4979acf3d19d562a6cd3cd2b0e22d98e7aa379d0957dd66ac"
+      },
+      {
+        "filename": "full-v1-16.zip",
+        "bytes": 108817482,
+        "sha256": "6dfe8b47180fb5d8297c0f433d45be99457d5fa367578b191d3f77d564f20119",
+        "files": 15,
+        "uncompressed_bytes": 108814400,
+        "manifest_sha256": "a71307e8bf1ba26612eeb0d6c248cb9971f175759b92c58c0ee1ff434fbdf52f"
+      }
+    ],
+    "records": [
+      {
+        "filename": "records-v1-01.zip",
+        "bytes": 334547790,
+        "sha256": "ee3b31a844f006d95224d90ccb0c0ca8bbd21a89870e1feaad9470be364bda07",
+        "files": 16767,
+        "uncompressed_bytes": 1799711460,
+        "manifest_sha256": "2fc6ed598b4d64e807cd3694b5cd96604aa9a952b524b4d68fd52875011dcbfe"
+      },
+      {
+        "filename": "records-v1-02.zip",
+        "bytes": 194286909,
+        "sha256": "c915edff9f51a5585a1fefbd862b15758dd921adcdc81fc88d87bda9b8ffd86a",
+        "files": 7503,
+        "uncompressed_bytes": 937322629,
+        "manifest_sha256": "33aa0d276e5a810487f5d7480225528ad1200bf46d0a1ed53c28335ac8a2af78"
+      }
+    ]
+  },
+  "license": {
+    "spdx": "CC-BY-4.0",
+    "project_attribution": "Wenshuo Wang, On the Reliability of Neural Surrogates for Control: From Closed-Loop Data",
+    "notice_path": "artifact_licenses/LICENSE-DATA",
+    "canonical_url": "https://creativecommons.org/licenses/by/4.0/"
+  }
+}

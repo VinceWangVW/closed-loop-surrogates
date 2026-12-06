@@ -1,0 +1,11 @@
+Rule,Excited harmful clusters,Routine harmful clusters,Deployed,Improvement
+Keep the incumbent,0,0,0%,0%
+Always natural LR,98,48,100%,41%
+Always natural DPC,122,48,100%,26%
+Ensemble-disagreement gate,94,48,89%,38%
+Original-readout gate,91,0,90%,43%
+Rho gate,1,0,60%,53%
+"Corrected LR, no checks",8,0,100%,89%
+Corrected DPC,13,0,93%,85%
+Smaller rho of the two,8,0,93%,87%
+Our rule: corrected LR,1,0,89%,84%

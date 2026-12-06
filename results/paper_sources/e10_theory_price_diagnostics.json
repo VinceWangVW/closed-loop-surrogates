@@ -1,0 +1,879 @@
+{
+  "H1": true,
+  "third_all": {
+    "H1": {
+      "all_target_majority": true,
+      "coverage_support": true,
+      "finite": 236,
+      "known": 237,
+      "metrics": {
+        "anchor": {
+          "bounds": [
+            0.029535864978902954,
+            0.03375527426160337
+          ],
+          "hit": 7,
+          "n": 236
+        },
+        "anchor_first": {
+          "bounds": [
+            0.9620253164556962,
+            0.9662447257383966
+          ],
+          "hit": 228,
+          "n": 236
+        },
+        "guard": {
+          "bounds": [
+            0.2869198312236287,
+            0.2911392405063291
+          ],
+          "hit": 68,
+          "n": 236
+        },
+        "optimistic": {
+          "bounds": [
+            0.9957805907172996,
+            1.0
+          ],
+          "hit": 236,
+          "n": 236
+        },
+        "positive_D": {
+          "bounds": [
+            0.0,
+            0.004219409282700422
+          ],
+          "hit": 0,
+          "n": 236
+        },
+        "response": {
+          "bounds": [
+            0.9578059071729957,
+            0.9620253164556962
+          ],
+          "hit": 227,
+          "n": 236
+        },
+        "response_first": {
+          "bounds": [
+            0.9578059071729957,
+            0.9620253164556962
+          ],
+          "hit": 227,
+          "n": 236
+        },
+        "zero_D": {
+          "bounds": [
+            0.0,
+            0.004219409282700422
+          ],
+          "hit": 0,
+          "n": 236
+        }
+      },
+      "missing": {
+        "direct_endpoint_nonfinite": 1
+      },
+      "observed_majority": true,
+      "target_interval": [
+        237,
+        237
+      ],
+      "unknown_eligibility": 0,
+      "v2_primary": true
+    },
+    "H1_R1": {
+      "finite": 56,
+      "known": 56,
+      "metrics": {
+        "anchor": {
+          "bounds": [
+            0.0,
+            0.0
+          ],
+          "hit": 0,
+          "n": 56
+        },
+        "anchor_first": {
+          "bounds": [
+            1.0,
+            1.0
+          ],
+          "hit": 56,
+          "n": 56
+        },
+        "guard": {
+          "bounds": [
+            0.8571428571428571,
+            0.8571428571428571
+          ],
+          "hit": 48,
+          "n": 56
+        },
+        "optimistic": {
+          "bounds": [
+            1.0,
+            1.0
+          ],
+          "hit": 56,
+          "n": 56
+        },
+        "positive_D": {
+          "bounds": [
+            0.0,
+            0.0
+          ],
+          "hit": 0,
+          "n": 56
+        },
+        "response": {
+          "bounds": [
+            1.0,
+            1.0
+          ],
+          "hit": 56,
+          "n": 56
+        },
+        "response_first": {
+          "bounds": [
+            1.0,
+            1.0
+          ],
+          "hit": 56,
+          "n": 56
+        },
+        "zero_D": {
+          "bounds": [
+            0.0,
+            0.0
+          ],
+          "hit": 0,
+          "n": 56
+        }
+      },
+      "missing": {},
+      "target_interval": [
+        56,
+        56
+      ],
+      "unknown_eligibility": 0
+    },
+    "H2_B": {
+      "DPC": {
+        "distinct_clusters": 41,
+        "finite": 64,
+        "lower_upper": [
+          0.96875,
+          0.96875
+        ],
+        "natural": {
+          "available": 64,
+          "guard": 8,
+          "harm": 32,
+          "near": 0
+        },
+        "openloop_n": 64,
+        "repair_response": {
+          "available": 64,
+          "guard": 0,
+          "harm": 0,
+          "near": 54
+        },
+        "repair_state": {
+          "available": 64,
+          "guard": 8,
+          "harm": 31,
+          "near": 1
+        },
+        "response_better": 62,
+        "state_better_openloop": 64,
+        "target": 64,
+        "ties": 0
+      },
+      "LR": {
+        "distinct_clusters": 41,
+        "finite": 64,
+        "lower_upper": [
+          0.84375,
+          0.84375
+        ],
+        "natural": {
+          "available": 64,
+          "guard": 5,
+          "harm": 29,
+          "near": 0
+        },
+        "openloop_n": 64,
+        "repair_response": {
+          "available": 64,
+          "guard": 0,
+          "harm": 0,
+          "near": 0
+        },
+        "repair_state": {
+          "available": 64,
+          "guard": 4,
+          "harm": 27,
+          "near": 0
+        },
+        "response_better": 54,
+        "state_better_openloop": 64,
+        "target": 64,
+        "ties": 0
+      }
+    },
+    "H3": {
+      "finite": 459,
+      "full_scope_met": null,
+      "gap": 0.01872966140669352,
+      "missing": {
+        "direct_endpoint_nonfinite": 21
+      },
+      "moments": {
+        "between": {
+          "residual": 6.804970713978742e+16,
+          "score": 0.9949446757967711,
+          "total": 1.3460997634201983e+19
+        },
+        "within": {
+          "residual": 5.6331555254560115e+17,
+          "score": 0.9762150143900776,
+          "total": 2.3683661692467147e+19
+        }
+      },
+      "observed_met": false,
+      "strata": {
+        "P1/deeponet": {
+          "counts": {
+            "EP3": 8,
+            "EP4": 8,
+            "LOG2": 8,
+            "LOG3": 8,
+            "LOG4": 8
+          },
+          "moments": {
+            "between": [
+              6.550609001225736e+16,
+              6.30115913579798e+16
+            ],
+            "within": [
+              5.563856045571062e+17,
+              5.348773883247108e+17
+            ]
+          }
+        },
+        "P1/fno": {
+          "counts": {
+            "EP3": 8,
+            "EP4": 8,
+            "LOG2": 8,
+            "LOG3": 8,
+            "LOG4": 8
+          },
+          "moments": {
+            "between": [
+              2543615337710649.5,
+              1.3397986039182422e+19
+            ],
+            "within": [
+              6929931855991658.0,
+              2.314878427175812e+19
+            ]
+          }
+        },
+        "P1/unet": {
+          "counts": {
+            "EP3": 8,
+            "EP4": 8,
+            "LOG2": 8,
+            "LOG3": 8,
+            "LOG4": 8
+          },
+          "moments": {
+            "between": [
+              1789819388.264127,
+              3661581878.821292
+            ],
+            "within": [
+              16132503248.329731,
+              32384318044.895416
+            ]
+          }
+        },
+        "P2/deeponet": {
+          "counts": {
+            "EP3": 8,
+            "EP4": 8,
+            "LOG2": 7,
+            "LOG3": 7,
+            "LOG4": 7
+          },
+          "moments": {
+            "between": [
+              2.297342425848546,
+              2.3647516857676028
+            ],
+            "within": [
+              17.533757963220644,
+              17.7263695858857
+            ]
+          }
+        },
+        "P2/fno": {
+          "counts": {
+            "EP3": 8,
+            "EP4": 8,
+            "LOG2": 8,
+            "LOG3": 8,
+            "LOG4": 8
+          },
+          "moments": {
+            "between": [
+              0.0231282026853015,
+              0.25137258930606193
+            ],
+            "within": [
+              0.17234210950795384,
+              1.5934038612571637
+            ]
+          }
+        },
+        "P2/unet": {
+          "counts": {
+            "EP3": 8,
+            "EP4": 8,
+            "LOG2": 8,
+            "LOG3": 8,
+            "LOG4": 8
+          },
+          "moments": {
+            "between": [
+              4.60143253641932,
+              91.86216847127544
+            ],
+            "within": [
+              28.952590242673995,
+              393.6750348258516
+            ]
+          }
+        },
+        "P3/deeponet": {
+          "counts": {
+            "EP3": 8,
+            "EP4": 8,
+            "LOG2": 3,
+            "LOG3": 8,
+            "LOG4": 8
+          },
+          "moments": {
+            "between": [
+              3.821540674039222,
+              4.350147940810663
+            ],
+            "within": [
+              0.9133436627900193,
+              0.949027371829439
+            ]
+          }
+        },
+        "P3/fno": {
+          "counts": {
+            "EP3": 8,
+            "EP4": 8,
+            "LOG2": 8,
+            "LOG3": 8,
+            "LOG4": 8
+          },
+          "moments": {
+            "between": [
+              0.023956895112704372,
+              2.1840367230295996
+            ],
+            "within": [
+              0.022599259845212265,
+              0.4784413159655988
+            ]
+          }
+        },
+        "P3/unet": {
+          "counts": {
+            "EP3": 8,
+            "EP4": 8,
+            "LOG2": 5,
+            "LOG3": 8,
+            "LOG4": 8
+          },
+          "moments": {
+            "between": [
+              0.08594586824062667,
+              5.776586199767696
+            ],
+            "within": [
+              0.23806041176327902,
+              4.276796623772803
+            ]
+          }
+        },
+        "P4/deeponet": {
+          "counts": {
+            "EP3": 6,
+            "EP4": 8,
+            "LOG3": 7,
+            "LOG4": 8
+          },
+          "moments": {
+            "between": [
+              3.811865901962168,
+              4.628627597364402
+            ],
+            "within": [
+              19.640177551511186,
+              20.78163265252618
+            ]
+          }
+        },
+        "P4/fno": {
+          "counts": {
+            "EP3": 8,
+            "EP4": 8,
+            "LOG2": 8,
+            "LOG3": 8,
+            "LOG4": 8
+          },
+          "moments": {
+            "between": [
+              1.2040758649867038,
+              11.095528640825517
+            ],
+            "within": [
+              3.8396323389592064,
+              7.989218436928743
+            ]
+          }
+        },
+        "P4/unet": {
+          "counts": {
+            "EP3": 8,
+            "EP4": 8,
+            "LOG2": 8,
+            "LOG3": 8,
+            "LOG4": 8
+          },
+          "moments": {
+            "between": [
+              12.120888561852986,
+              64.37701692121684
+            ],
+            "within": [
+              1.138475463569073,
+              2.6066812180426586
+            ]
+          }
+        }
+      },
+      "target": 480,
+      "unknown_sigma": 0
+    },
+    "H4_dom_DPC": {
+      "all_target_majority": true,
+      "coverage_support": true,
+      "finite": 144,
+      "known": 144,
+      "metrics": {
+        "anchor": {
+          "bounds": [
+            0.04861111111111111,
+            0.04861111111111111
+          ],
+          "hit": 7,
+          "n": 144
+        },
+        "anchor_first": {
+          "bounds": [
+            0.9444444444444444,
+            0.9444444444444444
+          ],
+          "hit": 136,
+          "n": 144
+        },
+        "guard": {
+          "bounds": [
+            0.2152777777777778,
+            0.2152777777777778
+          ],
+          "hit": 31,
+          "n": 144
+        },
+        "optimistic": {
+          "bounds": [
+            1.0,
+            1.0
+          ],
+          "hit": 144,
+          "n": 144
+        },
+        "positive_D": {
+          "bounds": [
+            0.0,
+            0.0
+          ],
+          "hit": 0,
+          "n": 144
+        },
+        "response": {
+          "bounds": [
+            0.9375,
+            0.9375
+          ],
+          "hit": 135,
+          "n": 144
+        },
+        "response_first": {
+          "bounds": [
+            0.9375,
+            0.9375
+          ],
+          "hit": 135,
+          "n": 144
+        },
+        "zero_D": {
+          "bounds": [
+            0.0,
+            0.0
+          ],
+          "hit": 0,
+          "n": 144
+        }
+      },
+      "missing": {},
+      "observed_majority": true,
+      "target_interval": [
+        144,
+        144
+      ],
+      "unknown_eligibility": 0,
+      "v2_primary": true
+    },
+    "H4_dom_LR": {
+      "all_target_majority": true,
+      "coverage_support": true,
+      "finite": 62,
+      "known": 62,
+      "metrics": {
+        "anchor": {
+          "bounds": [
+            0.0,
+            0.0
+          ],
+          "hit": 0,
+          "n": 62
+        },
+        "anchor_first": {
+          "bounds": [
+            1.0,
+            1.0
+          ],
+          "hit": 62,
+          "n": 62
+        },
+        "guard": {
+          "bounds": [
+            0.27419354838709675,
+            0.27419354838709675
+          ],
+          "hit": 17,
+          "n": 62
+        },
+        "optimistic": {
+          "bounds": [
+            1.0,
+            1.0
+          ],
+          "hit": 62,
+          "n": 62
+        },
+        "positive_D": {
+          "bounds": [
+            0.0,
+            0.0
+          ],
+          "hit": 0,
+          "n": 62
+        },
+        "response": {
+          "bounds": [
+            1.0,
+            1.0
+          ],
+          "hit": 62,
+          "n": 62
+        },
+        "response_first": {
+          "bounds": [
+            1.0,
+            1.0
+          ],
+          "hit": 62,
+          "n": 62
+        },
+        "zero_D": {
+          "bounds": [
+            0.0,
+            0.0
+          ],
+          "hit": 0,
+          "n": 62
+        }
+      },
+      "missing": {},
+      "observed_majority": true,
+      "target_interval": [
+        62,
+        62
+      ],
+      "unknown_eligibility": 0,
+      "v2_primary": true
+    },
+    "H4_flip_DPC": {
+      "all_target_majority": true,
+      "coverage_support": true,
+      "finite": 139,
+      "known": 144,
+      "metrics": {
+        "flip": {
+          "bounds": [
+            0.9236111111111112,
+            0.9583333333333334
+          ],
+          "hit": 133,
+          "n": 139
+        },
+        "nominal_disagreement": {
+          "bounds": [
+            0.013888888888888888,
+            0.04861111111111111
+          ],
+          "hit": 2,
+          "n": 139
+        },
+        "true_cost_worse": {
+          "bounds": [
+            0.9652777777777778,
+            1.0
+          ],
+          "hit": 139,
+          "n": 139
+        }
+      },
+      "missing": {
+        "exact_response_direct_endpoint_nonfinite": 1,
+        "exact_response_model_path_nonfinite": 4
+      },
+      "observed_majority": true,
+      "target_interval": [
+        144,
+        144
+      ],
+      "unknown_eligibility": 0,
+      "v2_primary": true
+    },
+    "H4_flip_LR": {
+      "all_target_majority": true,
+      "coverage_support": true,
+      "finite": 62,
+      "known": 62,
+      "metrics": {
+        "flip": {
+          "bounds": [
+            0.9516129032258065,
+            0.9516129032258065
+          ],
+          "hit": 59,
+          "n": 62
+        },
+        "nominal_disagreement": {
+          "bounds": [
+            0.03225806451612903,
+            0.03225806451612903
+          ],
+          "hit": 2,
+          "n": 62
+        },
+        "true_cost_worse": {
+          "bounds": [
+            1.0,
+            1.0
+          ],
+          "hit": 62,
+          "n": 62
+        }
+      },
+      "missing": {},
+      "observed_majority": true,
+      "target_interval": [
+        62,
+        62
+      ],
+      "unknown_eligibility": 0,
+      "v2_primary": true
+    },
+    "H5": {
+      "anchor_met": true,
+      "common_finite_tiers": 4,
+      "finite": 384,
+      "harm": {
+        "P1_P3_P4": {
+          "finite": 0,
+          "known": 0,
+          "metrics": {},
+          "signed_median_A_B": [
+            null,
+            null
+          ],
+          "target_interval": [
+            0,
+            0
+          ],
+          "unknown_eligibility": 0
+        },
+        "P2_DeepONet": {
+          "finite": 6,
+          "known": 6,
+          "metrics": {
+            "anchor": {
+              "bounds": [
+                1.0,
+                1.0
+              ],
+              "hit": 6,
+              "n": 6
+            },
+            "response": {
+              "bounds": [
+                0.0,
+                0.0
+              ],
+              "hit": 0,
+              "n": 6
+            }
+          },
+          "signed_median_A_B": [
+            0.052624843171101825,
+            -1.1651137638025095
+          ],
+          "target_interval": [
+            6,
+            6
+          ],
+          "unknown_eligibility": 0
+        },
+        "P2_other": {
+          "finite": 0,
+          "known": 0,
+          "metrics": {},
+          "signed_median_A_B": [
+            null,
+            null
+          ],
+          "target_interval": [
+            0,
+            0
+          ],
+          "unknown_eligibility": 0
+        }
+      },
+      "p2_coverage": 1.0,
+      "ratio": 66.96886237439577,
+      "ratio_all_roster_interval": {
+        "denominator_can_be_zero": false,
+        "lower": 66.96886237439577,
+        "upper": 66.96886237439577
+      },
+      "ratio_met": true,
+      "tiers": {
+        "EP3": {
+          "deep": {
+            "finite": 8,
+            "interval": [
+              0.06074743875703693,
+              0.06074743875703693
+            ],
+            "med": 0.06074743875703693,
+            "target": 8
+          },
+          "other": {
+            "finite": 16,
+            "interval": [
+              0.0008646161453196141,
+              0.0008646161453196141
+            ],
+            "med": 0.0008646161453196141,
+            "target": 16
+          }
+        },
+        "LOG2": {
+          "deep": {
+            "finite": 8,
+            "interval": [
+              0.37330621452837043,
+              0.37330621452837043
+            ],
+            "med": 0.37330621452837043,
+            "target": 8
+          },
+          "other": {
+            "finite": 16,
+            "interval": [
+              0.0015615272639704033,
+              0.0015615272639704033
+            ],
+            "med": 0.0015615272639704033,
+            "target": 16
+          }
+        },
+        "LOG3": {
+          "deep": {
+            "finite": 8,
+            "interval": [
+              0.003301900633311184,
+              0.003301900633311184
+            ],
+            "med": 0.003301900633311184,
+            "target": 8
+          },
+          "other": {
+            "finite": 16,
+            "interval": [
+              0.0035677699798101537,
+              0.0035677699798101537
+            ],
+            "med": 0.0035677699798101537,
+            "target": 16
+          }
+        },
+        "LOG4": {
+          "deep": {
+            "finite": 8,
+            "interval": [
+              0.1976196026206491,
+              0.1976196026206491
+            ],
+            "med": 0.1976196026206491,
+            "target": 8
+          },
+          "other": {
+            "finite": 16,
+            "interval": [
+              0.0022964902118717363,
+              0.0022964902118717363
+            ],
+            "med": 0.0022964902118717363,
+            "target": 16
+          }
+        }
+      },
+      "total": 384
+    }
+  }
+}

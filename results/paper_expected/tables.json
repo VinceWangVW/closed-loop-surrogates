@@ -1,0 +1,343 @@
+{
+  "1": [
+    [
+      "Component",
+      "Choice",
+      "Purpose"
+    ],
+    [
+      "PDEs",
+      "Linear/cubic reaction–diffusion (P1/P2), Burgers (P3), Kuramoto–Sivashinsky (P4)",
+      "Linear, cubic, advective and chaotic dynamics"
+    ],
+    [
+      "Incumbent",
+      "Conservative linear state feedback",
+      "Improvement over an existing policy"
+    ],
+    [
+      "Data",
+      "Six tiers of 10,000 transitions; routine, three excitation levels, and two tiers of 10-step episodes",
+      "Gaussian dithering and brief transients"
+    ],
+    [
+      "Surrogates",
+      "DeepONet, FNO and U-Net",
+      "Architectures qualified on solver-generated logs"
+    ],
+    [
+      "Controllers",
+      "LR and DPC; MPC with FNO",
+      "Regression near logs and optimization through a surrogate"
+    ],
+    [
+      "Cohorts",
+      "Primary: 576 surrogates and 192 clusters; fresh: 864 and 288",
+      "The independently seeded log is the cluster"
+    ]
+  ],
+  "2": [
+    [
+      "PDE",
+      "Equation and discretization",
+      "Actuators",
+      "Cost, initials and incumbent",
+      "Excitation levels"
+    ],
+    [
+      "P1",
+      "Linear reaction–diffusion on [0,1], zero Dirichlet, reaction 48, 64 sine modes and dt=0.01 with an exact zero-order hold",
+      "3 Gaussians at 0.23, 0.51, 0.78 with width 0.05",
+      "Q=I64, R=2e-05 I3. Unit-trace initial covariance proportional to ((pi k)^2+9)^-2. Incumbent poles 0.90, 0.95, 0.50.",
+      "0.0025, 0.0158, 0.04"
+    ],
+    [
+      "P2",
+      "P1 with a -30 u^3 term; 129 interior projection points; ETDRK4 / 16 substeps; dt=0.01",
+      "Same as P1",
+      "Same as P1",
+      "0.009, 0.027, 0.081"
+    ],
+    [
+      "P3",
+      "Viscous Burgers, L=2 pi, viscosity .10; 64 periodic points; Fourier ETDRK4; dt=0.1; 2 substeps",
+      "4 equispaced periodic Gaussians, width 0.40",
+      "Q=I64/64, R=0.025 I4; initial RMS 0.60, bandwidth 3; incumbent coefficient 0.24",
+      "0.002, 0.006, 0.018"
+    ],
+    [
+      "P4",
+      "Kuramoto–Sivashinsky, L=22; 64 periodic points; Fourier ETDRK4; dt=0.25; 4 substeps",
+      "8 equispaced periodic Gaussians, width 0.80",
+      "Q=I64/64, R=0.04 I8; initial RMS 0.85, bandwidth 3; incumbent coefficient 0.40",
+      "0.002, 0.006, 0.018"
+    ]
+  ],
+  "3": [
+    [
+      "PDE",
+      "Gap",
+      "Equivalent loss line",
+      "Registered count",
+      "Loss <= 0.1 count",
+      "Registered BA",
+      "Loss <= 0.1 BA"
+    ],
+    [
+      "P1",
+      "1.28",
+      "0.05",
+      54,
+      69,
+      "0.808",
+      "0.783"
+    ],
+    [
+      "P2",
+      "0.18",
+      "0.36",
+      64,
+      32,
+      "0.720",
+      "0.672"
+    ],
+    [
+      "P3",
+      "0.66",
+      "0.10",
+      63,
+      66,
+      "0.869",
+      "0.856"
+    ],
+    [
+      "P4",
+      "0.62",
+      "0.10",
+      45,
+      45,
+      "0.944",
+      "0.944"
+    ]
+  ],
+  "4": [
+    [
+      "Claim",
+      "Description",
+      "Observed verdict"
+    ],
+    [
+      "C1.1",
+      "Response agreement at the queries predicts near-optimal control (BA ≥ .8). DPC also uses on-graph state-part error on P2–P4. On P2–P4, FNO MPC uses response agreement and on-graph state-part error.",
+      "DPC: P1 pass; P2 fail; P3 pass; P4 pass. MPC (FNO): P2 pass; P3 pass; P4 pass."
+    ],
+    [
+      "C1.2",
+      "Directional contrast: repair only the action response versus repair only the on-graph prediction",
+      "P1 DeepONet pass; P1 FNO pass; P2 inconclusive; P3 fail; P4 fail."
+    ],
+    [
+      "C1.3",
+      "Excitation, coverage and contamination drive response and outcome",
+      "Excitation: P1 pass; P2 inconclusive; P3 pass; P4 inconclusive. Coverage: P1 pass; P2 inconclusive; P3 pass; P4 inconclusive. Contamination: fail."
+    ],
+    [
+      "C2.1",
+      "Open-loop error is insensitive to the action response",
+      "P1: pass; across tiers: fail."
+    ],
+    [
+      "C2.2",
+      "The preregistered readout identifies harm better than practice checks",
+      "fail"
+    ],
+    [
+      "C2.3",
+      "Transfer of a frozen readout threshold",
+      "fail (32 of 96 clusters had harmful deployments)"
+    ],
+    [
+      "C3.1",
+      "LR deployed under the preregistered readout is safe and beats practice",
+      "fail"
+    ],
+    [
+      "C3.2",
+      "Short excited episodes improve DPC dose-dependently; a 10% share beats doubling logs",
+      "Dose: P1 pass; P2 pass; P3 pass; P4 pass. Doubling: fail, p=0.135."
+    ],
+    [
+      "C2.2′a",
+      "The gate admits fewer harmful designs than ten matched checks per method. Each comparison requires at least 5 non-tied clusters, one-sided p < 0.05, and excess harms of at least 5% of harmful designs in the comparator scope. The pooled method requires complete outcomes, at least 10 harmful models and 50% safe release.",
+      "LR pass. DPC pass. Comparator checks 20/20."
+    ],
+    [
+      "C2.2′b",
+      "On excited DPC, kappa at least 0.31 predicts near-optimality. Point BA is at least 0.8 with complete observations and 10 or more per class. Abstentions count as negative predictions.",
+      "P1 pass; P2 fail; P3 pass; P4 pass"
+    ],
+    [
+      "C2.3′",
+      "LR under the gate has a one-sided upper harm bound at most 5%. Require no unknown harm outcomes, at least 10 naturally harmful excited clusters, and at least 50% release of safe valid LR.",
+      "pass. 1 of 240 harmful, including 0 routine harms in the numerator. Upper bound 1.96%. Safe release 431/540. Naturally harmful excited clusters 98. Unknown outcomes 0."
+    ],
+    [
+      "C3.1′",
+      "Cluster harm upper bound at most 5%. Corrected LR deploys at least 50% of excited candidate models. Require zero unknown correction outcomes. Compare with always LR, always DPC and the incumbent in both the full and excited cohorts. All 6 paired intervals must be complete and below zero.",
+      "pass. Unknown corrected harm outcomes 0."
+    ],
+    [
+      "C3.3′",
+      "Redesign improves DPC by PDE and family among eligible excited pairs. Complete finite pairs, at least 5 non-ties and one-sided sign p < 0.05.",
+      "11 of 12 cells pass. P2 DeepONet fail. The smallest observed non-tie count is 36."
+    ]
+  ],
+  "5": [
+    [
+      "Check",
+      "Quantity",
+      "Practice"
+    ],
+    [
+      "One-step and ten-step error",
+      "Prediction error on held-out logs",
+      "Model validation"
+    ],
+    [
+      "Ensemble disagreement on logs and rollouts",
+      "Spread across five independently trained surrogates",
+      "Model uncertainty"
+    ],
+    [
+      "Off-policy evaluation on the design surrogate and across the ensemble",
+      "Predicted cost relative to the incumbent",
+      "Off-policy evaluation"
+    ],
+    [
+      "Quadratic and neural fitted Q evaluation",
+      "Model-free value of the policy (neural on P2–P4)",
+      "Off-policy evaluation"
+    ],
+    [
+      "Action deviation",
+      "Distance from logged actions",
+      "Behavior regularization"
+    ],
+    [
+      "Excitation index",
+      "Persistent excitation",
+      "System identification"
+    ]
+  ],
+  "6": [
+    [
+      "Rule",
+      "Excited harmful clusters",
+      "Routine harmful clusters",
+      "Deployed",
+      "Improvement"
+    ],
+    [
+      "Keep the incumbent",
+      0,
+      0,
+      "0%",
+      "0%"
+    ],
+    [
+      "Always natural LR",
+      98,
+      48,
+      "100%",
+      "41%"
+    ],
+    [
+      "Always natural DPC",
+      122,
+      48,
+      "100%",
+      "26%"
+    ],
+    [
+      "Ensemble-disagreement gate",
+      94,
+      48,
+      "89%",
+      "38%"
+    ],
+    [
+      "Original-readout gate",
+      91,
+      0,
+      "90%",
+      "43%"
+    ],
+    [
+      "Rho gate",
+      1,
+      0,
+      "60%",
+      "53%"
+    ],
+    [
+      "Corrected LR, no checks",
+      8,
+      0,
+      "100%",
+      "89%"
+    ],
+    [
+      "Corrected DPC",
+      13,
+      0,
+      "93%",
+      "85%"
+    ],
+    [
+      "Smaller rho of the two",
+      8,
+      0,
+      "93%",
+      "87%"
+    ],
+    [
+      "Our rule: corrected LR",
+      1,
+      0,
+      "89%",
+      "84%"
+    ]
+  ],
+  "7": [
+    [
+      "Sealed prediction",
+      "Fresh-seed result",
+      "Verdict"
+    ],
+    [
+      "Harmful natural DPC designs are response-dominated",
+      "351 of 356",
+      "Hit"
+    ],
+    [
+      "Off-policy evaluation wrong admissions are response-dominated, and the true response flips them to rejections",
+      "210 of 215; 202 of 206",
+      "Hit"
+    ],
+    [
+      "Harmful corrected DPC designs on P2 with DeepONet are anchor-dominated",
+      "12 of 13",
+      "Hit"
+    ],
+    [
+      "Balanced accuracy of kappa on each PDE within a tolerance",
+      "3 of 4 PDEs; P4 higher than predicted",
+      "Partial"
+    ],
+    [
+      "Response agreement c of each cell from the learning result",
+      "52 of 72 cells; 54 required",
+      "Miss"
+    ]
+  ]
+}

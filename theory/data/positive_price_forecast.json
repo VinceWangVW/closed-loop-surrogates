@@ -1,0 +1,833 @@
+{
+  "MC_draws": 4096,
+  "basis": "Empirical joint E10 free-query blocks crossed with within-cell donors. Conditional on this E10-sized cohort design.",
+  "comparison": [
+    {
+      "complete_fraction": 1.0,
+      "extra_harm": 48.69775390625,
+      "extra_harm_bounds": [
+        48.69775390625,
+        48.69775390625
+      ],
+      "method": "DPC",
+      "n": 480,
+      "predict_win": true,
+      "scope": "coarse",
+      "score": "e1",
+      "win_probability": 1.0,
+      "win_probability_outer": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "complete_fraction": 1.0,
+      "extra_harm": 59.37939453125,
+      "extra_harm_bounds": [
+        59.37939453125,
+        59.37939453125
+      ],
+      "method": "DPC",
+      "n": 480,
+      "predict_win": true,
+      "scope": "coarse",
+      "score": "e10",
+      "win_probability": 1.0,
+      "win_probability_outer": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "complete_fraction": 1.0,
+      "extra_harm": 22.4921875,
+      "extra_harm_bounds": [
+        22.4921875,
+        22.4921875
+      ],
+      "method": "DPC",
+      "n": 480,
+      "predict_win": true,
+      "scope": "coarse",
+      "score": "PE",
+      "win_probability": 1.0,
+      "win_probability_outer": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "complete_fraction": 1.0,
+      "extra_harm": 84.7158203125,
+      "extra_harm_bounds": [
+        84.7158203125,
+        84.7158203125
+      ],
+      "method": "DPC",
+      "n": 480,
+      "predict_win": true,
+      "scope": "coarse",
+      "score": "ens_log",
+      "win_probability": 1.0,
+      "win_probability_outer": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "complete_fraction": 1.0,
+      "extra_harm": 34.85107421875,
+      "extra_harm_bounds": [
+        34.85107421875,
+        34.85107421875
+      ],
+      "method": "DPC",
+      "n": 480,
+      "predict_win": true,
+      "scope": "coarse",
+      "score": "ens_rollout",
+      "win_probability": 1.0,
+      "win_probability_outer": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "complete_fraction": 1.0,
+      "extra_harm": 29.7431640625,
+      "extra_harm_bounds": [
+        29.7431640625,
+        29.7431640625
+      ],
+      "method": "DPC",
+      "n": 480,
+      "predict_win": true,
+      "scope": "coarse",
+      "score": "ope_design",
+      "win_probability": 1.0,
+      "win_probability_outer": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "complete_fraction": 1.0,
+      "extra_harm": 19.62451171875,
+      "extra_harm_bounds": [
+        19.62451171875,
+        19.62451171875
+      ],
+      "method": "DPC",
+      "n": 480,
+      "predict_win": true,
+      "scope": "coarse",
+      "score": "ope_cross",
+      "win_probability": 1.0,
+      "win_probability_outer": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "complete_fraction": 1.0,
+      "extra_harm": 73.946533203125,
+      "extra_harm_bounds": [
+        73.946533203125,
+        73.946533203125
+      ],
+      "method": "DPC",
+      "n": 480,
+      "predict_win": true,
+      "scope": "coarse",
+      "score": "action_deviation",
+      "win_probability": 1.0,
+      "win_probability_outer": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "complete_fraction": 1.0,
+      "extra_harm": 51.46889648437501,
+      "extra_harm_bounds": [
+        51.46889648437501,
+        51.46889648437501
+      ],
+      "method": "DPC",
+      "n": 480,
+      "predict_win": true,
+      "scope": "coarse",
+      "score": "lstd",
+      "win_probability": 1.0,
+      "win_probability_outer": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "complete_fraction": 1.0,
+      "extra_harm": 83.17823486328125,
+      "extra_harm_bounds": [
+        83.17823486328125,
+        83.17823486328125
+      ],
+      "method": "DPC",
+      "n": 480,
+      "predict_win": true,
+      "scope": "coarse",
+      "score": "nn_fqe",
+      "win_probability": 1.0,
+      "win_probability_outer": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "complete_fraction": 1.0,
+      "extra_harm": 7.23193359375,
+      "extra_harm_bounds": [
+        7.23193359375,
+        7.23193359375
+      ],
+      "method": "DPC",
+      "n": 480,
+      "predict_win": false,
+      "scope": "tier",
+      "score": "e1",
+      "win_probability": 0.4912109375,
+      "win_probability_outer": [
+        0.4912109375,
+        0.4912109375
+      ]
+    },
+    {
+      "complete_fraction": 1.0,
+      "extra_harm": 6.34375,
+      "extra_harm_bounds": [
+        6.34375,
+        6.34375
+      ],
+      "method": "DPC",
+      "n": 480,
+      "predict_win": false,
+      "scope": "tier",
+      "score": "e10",
+      "win_probability": 0.239013671875,
+      "win_probability_outer": [
+        0.239013671875,
+        0.239013671875
+      ]
+    },
+    {
+      "complete_fraction": 1.0,
+      "extra_harm": 8.088134765625,
+      "extra_harm_bounds": [
+        8.088134765625,
+        8.088134765625
+      ],
+      "method": "DPC",
+      "n": 480,
+      "predict_win": true,
+      "scope": "tier",
+      "score": "PE",
+      "win_probability": 0.740966796875,
+      "win_probability_outer": [
+        0.740966796875,
+        0.740966796875
+      ]
+    },
+    {
+      "complete_fraction": 1.0,
+      "extra_harm": 4.880615234375,
+      "extra_harm_bounds": [
+        4.880615234375,
+        4.880615234375
+      ],
+      "method": "DPC",
+      "n": 480,
+      "predict_win": false,
+      "scope": "tier",
+      "score": "ens_log",
+      "win_probability": 0.02587890625,
+      "win_probability_outer": [
+        0.02587890625,
+        0.02587890625
+      ]
+    },
+    {
+      "complete_fraction": 1.0,
+      "extra_harm": 5.880126953125,
+      "extra_harm_bounds": [
+        5.880126953125,
+        5.880126953125
+      ],
+      "method": "DPC",
+      "n": 480,
+      "predict_win": false,
+      "scope": "tier",
+      "score": "ens_rollout",
+      "win_probability": 0.17041015625,
+      "win_probability_outer": [
+        0.17041015625,
+        0.17041015625
+      ]
+    },
+    {
+      "complete_fraction": 1.0,
+      "extra_harm": 9.251708984375,
+      "extra_harm_bounds": [
+        9.251708984375,
+        9.251708984375
+      ],
+      "method": "DPC",
+      "n": 480,
+      "predict_win": true,
+      "scope": "tier",
+      "score": "ope_design",
+      "win_probability": 0.899658203125,
+      "win_probability_outer": [
+        0.899658203125,
+        0.899658203125
+      ]
+    },
+    {
+      "complete_fraction": 1.0,
+      "extra_harm": 5.635498046875,
+      "extra_harm_bounds": [
+        5.635498046875,
+        5.635498046875
+      ],
+      "method": "DPC",
+      "n": 480,
+      "predict_win": false,
+      "scope": "tier",
+      "score": "ope_cross",
+      "win_probability": 0.160888671875,
+      "win_probability_outer": [
+        0.160888671875,
+        0.160888671875
+      ]
+    },
+    {
+      "complete_fraction": 1.0,
+      "extra_harm": 2.728271484375,
+      "extra_harm_bounds": [
+        2.728271484375,
+        2.728271484375
+      ],
+      "method": "DPC",
+      "n": 480,
+      "predict_win": false,
+      "scope": "tier",
+      "score": "action_deviation",
+      "win_probability": 0.0,
+      "win_probability_outer": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "complete_fraction": 1.0,
+      "extra_harm": 5.885009765625,
+      "extra_harm_bounds": [
+        5.885009765625,
+        5.885009765625
+      ],
+      "method": "DPC",
+      "n": 480,
+      "predict_win": false,
+      "scope": "tier",
+      "score": "lstd",
+      "win_probability": 0.154296875,
+      "win_probability_outer": [
+        0.154296875,
+        0.154296875
+      ]
+    },
+    {
+      "complete_fraction": 1.0,
+      "extra_harm": 9.724853515625,
+      "extra_harm_bounds": [
+        9.724853515625,
+        9.724853515625
+      ],
+      "method": "DPC",
+      "n": 480,
+      "predict_win": true,
+      "scope": "tier",
+      "score": "nn_fqe",
+      "win_probability": 0.95068359375,
+      "win_probability_outer": [
+        0.95068359375,
+        0.95068359375
+      ]
+    },
+    {
+      "complete_fraction": 1.0,
+      "extra_harm": 59.612548828125,
+      "extra_harm_bounds": [
+        59.612548828125,
+        59.612548828125
+      ],
+      "method": "LR",
+      "n": 478,
+      "predict_win": true,
+      "scope": "coarse",
+      "score": "e1",
+      "win_probability": 1.0,
+      "win_probability_outer": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "complete_fraction": 1.0,
+      "extra_harm": 70.252197265625,
+      "extra_harm_bounds": [
+        70.252197265625,
+        70.252197265625
+      ],
+      "method": "LR",
+      "n": 478,
+      "predict_win": true,
+      "scope": "coarse",
+      "score": "e10",
+      "win_probability": 1.0,
+      "win_probability_outer": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "complete_fraction": 1.0,
+      "extra_harm": 24.290771484375,
+      "extra_harm_bounds": [
+        24.290771484375,
+        24.290771484375
+      ],
+      "method": "LR",
+      "n": 478,
+      "predict_win": true,
+      "scope": "coarse",
+      "score": "PE",
+      "win_probability": 1.0,
+      "win_probability_outer": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "complete_fraction": 1.0,
+      "extra_harm": 77.489990234375,
+      "extra_harm_bounds": [
+        77.489990234375,
+        77.489990234375
+      ],
+      "method": "LR",
+      "n": 478,
+      "predict_win": true,
+      "scope": "coarse",
+      "score": "ens_log",
+      "win_probability": 1.0,
+      "win_probability_outer": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "complete_fraction": 1.0,
+      "extra_harm": 27.22265625,
+      "extra_harm_bounds": [
+        27.22265625,
+        27.22265625
+      ],
+      "method": "LR",
+      "n": 478,
+      "predict_win": true,
+      "scope": "coarse",
+      "score": "ens_rollout",
+      "win_probability": 1.0,
+      "win_probability_outer": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "complete_fraction": 1.0,
+      "extra_harm": 46.6513671875,
+      "extra_harm_bounds": [
+        46.6513671875,
+        46.6513671875
+      ],
+      "method": "LR",
+      "n": 478,
+      "predict_win": true,
+      "scope": "coarse",
+      "score": "ope_design",
+      "win_probability": 1.0,
+      "win_probability_outer": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "complete_fraction": 1.0,
+      "extra_harm": 40.655517578125,
+      "extra_harm_bounds": [
+        40.655517578125,
+        40.655517578125
+      ],
+      "method": "LR",
+      "n": 478,
+      "predict_win": true,
+      "scope": "coarse",
+      "score": "ope_cross",
+      "win_probability": 1.0,
+      "win_probability_outer": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "complete_fraction": 1.0,
+      "extra_harm": 61.93896484375,
+      "extra_harm_bounds": [
+        61.93896484375,
+        61.93896484375
+      ],
+      "method": "LR",
+      "n": 478,
+      "predict_win": true,
+      "scope": "coarse",
+      "score": "action_deviation",
+      "win_probability": 1.0,
+      "win_probability_outer": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "complete_fraction": 1.0,
+      "extra_harm": 47.625732421875,
+      "extra_harm_bounds": [
+        47.625732421875,
+        47.625732421875
+      ],
+      "method": "LR",
+      "n": 478,
+      "predict_win": true,
+      "scope": "coarse",
+      "score": "lstd",
+      "win_probability": 1.0,
+      "win_probability_outer": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "complete_fraction": 1.0,
+      "extra_harm": 76.04181518554688,
+      "extra_harm_bounds": [
+        76.04181518554688,
+        76.04181518554688
+      ],
+      "method": "LR",
+      "n": 478,
+      "predict_win": true,
+      "scope": "coarse",
+      "score": "nn_fqe",
+      "win_probability": 1.0,
+      "win_probability_outer": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "complete_fraction": 1.0,
+      "extra_harm": 13.78369140625,
+      "extra_harm_bounds": [
+        13.78369140625,
+        13.78369140625
+      ],
+      "method": "LR",
+      "n": 478,
+      "predict_win": true,
+      "scope": "tier",
+      "score": "e1",
+      "win_probability": 0.998046875,
+      "win_probability_outer": [
+        0.998046875,
+        0.998046875
+      ]
+    },
+    {
+      "complete_fraction": 1.0,
+      "extra_harm": 16.519287109375,
+      "extra_harm_bounds": [
+        16.519287109375,
+        16.519287109375
+      ],
+      "method": "LR",
+      "n": 478,
+      "predict_win": true,
+      "scope": "tier",
+      "score": "e10",
+      "win_probability": 0.9990234375,
+      "win_probability_outer": [
+        0.9990234375,
+        0.9990234375
+      ]
+    },
+    {
+      "complete_fraction": 1.0,
+      "extra_harm": 14.022705078125,
+      "extra_harm_bounds": [
+        14.022705078125,
+        14.022705078125
+      ],
+      "method": "LR",
+      "n": 478,
+      "predict_win": true,
+      "scope": "tier",
+      "score": "PE",
+      "win_probability": 0.9931640625,
+      "win_probability_outer": [
+        0.9931640625,
+        0.9931640625
+      ]
+    },
+    {
+      "complete_fraction": 1.0,
+      "extra_harm": 12.630126953125,
+      "extra_harm_bounds": [
+        12.630126953125,
+        12.630126953125
+      ],
+      "method": "LR",
+      "n": 478,
+      "predict_win": true,
+      "scope": "tier",
+      "score": "ens_log",
+      "win_probability": 0.985107421875,
+      "win_probability_outer": [
+        0.985107421875,
+        0.985107421875
+      ]
+    },
+    {
+      "complete_fraction": 1.0,
+      "extra_harm": 10.119140625,
+      "extra_harm_bounds": [
+        10.119140625,
+        10.119140625
+      ],
+      "method": "LR",
+      "n": 478,
+      "predict_win": true,
+      "scope": "tier",
+      "score": "ens_rollout",
+      "win_probability": 0.96337890625,
+      "win_probability_outer": [
+        0.96337890625,
+        0.96337890625
+      ]
+    },
+    {
+      "complete_fraction": 1.0,
+      "extra_harm": 7.913330078125,
+      "extra_harm_bounds": [
+        7.913330078125,
+        7.913330078125
+      ],
+      "method": "LR",
+      "n": 478,
+      "predict_win": true,
+      "scope": "tier",
+      "score": "ope_design",
+      "win_probability": 0.729248046875,
+      "win_probability_outer": [
+        0.729248046875,
+        0.729248046875
+      ]
+    },
+    {
+      "complete_fraction": 1.0,
+      "extra_harm": 7.41259765625,
+      "extra_harm_bounds": [
+        7.41259765625,
+        7.41259765625
+      ],
+      "method": "LR",
+      "n": 478,
+      "predict_win": true,
+      "scope": "tier",
+      "score": "ope_cross",
+      "win_probability": 0.58740234375,
+      "win_probability_outer": [
+        0.58740234375,
+        0.58740234375
+      ]
+    },
+    {
+      "complete_fraction": 1.0,
+      "extra_harm": 9.3935546875,
+      "extra_harm_bounds": [
+        9.3935546875,
+        9.3935546875
+      ],
+      "method": "LR",
+      "n": 478,
+      "predict_win": true,
+      "scope": "tier",
+      "score": "action_deviation",
+      "win_probability": 0.87353515625,
+      "win_probability_outer": [
+        0.87353515625,
+        0.87353515625
+      ]
+    },
+    {
+      "complete_fraction": 1.0,
+      "extra_harm": 12.139892578125,
+      "extra_harm_bounds": [
+        12.139892578125,
+        12.139892578125
+      ],
+      "method": "LR",
+      "n": 478,
+      "predict_win": true,
+      "scope": "tier",
+      "score": "lstd",
+      "win_probability": 0.9912109375,
+      "win_probability_outer": [
+        0.9912109375,
+        0.9912109375
+      ]
+    },
+    {
+      "complete_fraction": 1.0,
+      "extra_harm": 16.997161865234375,
+      "extra_harm_bounds": [
+        16.997161865234375,
+        16.997161865234375
+      ],
+      "method": "LR",
+      "n": 478,
+      "predict_win": true,
+      "scope": "tier",
+      "score": "nn_fqe",
+      "win_probability": 1.0,
+      "win_probability_outer": [
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "donor_sha": "8912f02f89e9e59ba5317b2a99adbc9edc9943d7df32830ac7ecfd8ff21b8148",
+  "effective_draw_cell_share": 1.0,
+  "gap_source_mismatch_share": 0.003664398193359375,
+  "guard_draw_share": 0.060304514567057294,
+  "historical_reference_ratios": {
+    "P1": 0.43885748050438816,
+    "P2": 0.8475543297904395,
+    "P3": 0.602204496112159,
+    "P4": 0.6161016296650084
+  },
+  "kappa": {
+    "P1 all_positive": {
+      "bounds_given_two_classes": [
+        0.8121215568699202,
+        0.8121215568699202
+      ],
+      "complete_fraction": 1.0,
+      "n": 120,
+      "passes_080": true,
+      "possible_two_class_fraction": 1.0,
+      "pred_BA": 0.8121215568699202
+    },
+    "P1 eligible_only": {
+      "bounds_given_two_classes": [
+        0.8121215568699202,
+        0.8121215568699202
+      ],
+      "complete_fraction": 1.0,
+      "n": 120,
+      "passes_080": true,
+      "possible_two_class_fraction": 1.0,
+      "pred_BA": 0.8121215568699202
+    },
+    "P2 all_positive": {
+      "bounds_given_two_classes": [
+        0.6602911513222779,
+        0.6602911513222779
+      ],
+      "complete_fraction": 1.0,
+      "n": 120,
+      "passes_080": false,
+      "possible_two_class_fraction": 1.0,
+      "pred_BA": 0.6602911513222779
+    },
+    "P2 eligible_only": {
+      "bounds_given_two_classes": [
+        0.6591439232524332,
+        0.6591439232524332
+      ],
+      "complete_fraction": 1.0,
+      "n": 119,
+      "passes_080": false,
+      "possible_two_class_fraction": 1.0,
+      "pred_BA": 0.6591439232524332
+    },
+    "P3 all_positive": {
+      "bounds_given_two_classes": [
+        0.810756523845584,
+        0.810756523845584
+      ],
+      "complete_fraction": 1.0,
+      "n": 120,
+      "passes_080": true,
+      "possible_two_class_fraction": 1.0,
+      "pred_BA": 0.810756523845584
+    },
+    "P3 eligible_only": {
+      "bounds_given_two_classes": [
+        0.8275243015322856,
+        0.8275243015322856
+      ],
+      "complete_fraction": 1.0,
+      "n": 104,
+      "passes_080": true,
+      "possible_two_class_fraction": 1.0,
+      "pred_BA": 0.8275243015322856
+    },
+    "P4 all_positive": {
+      "bounds_given_two_classes": [
+        0.8154115245280549,
+        0.8154115245280549
+      ],
+      "complete_fraction": 1.0,
+      "n": 120,
+      "passes_080": true,
+      "possible_two_class_fraction": 1.0,
+      "pred_BA": 0.8154115245280549
+    },
+    "P4 eligible_only": {
+      "bounds_given_two_classes": [
+        0.8619124838882916,
+        0.8619124838882916
+      ],
+      "complete_fraction": 1.0,
+      "n": 104,
+      "passes_080": true,
+      "possible_two_class_fraction": 1.0,
+      "pred_BA": 0.8619124838882916
+    }
+  },
+  "rng_seed": 24112415,
+  "scope": "positive excitation, natural fixed DPC/LR; same reference banks",
+  "target_nominal_modes": {
+    "rho": 958,
+    "unit_ratio": 2
+  },
+  "target_units_methods": 960
+}

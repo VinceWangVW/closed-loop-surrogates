@@ -1,0 +1,7 @@
+Check,Quantity,Practice
+One-step and ten-step error,Prediction error on held-out logs,Model validation
+Ensemble disagreement on logs and rollouts,Spread across five independently trained surrogates,Model uncertainty
+Off-policy evaluation on the design surrogate and across the ensemble,Predicted cost relative to the incumbent,Off-policy evaluation
+Quadratic and neural fitted Q evaluation,Model-free value of the policy (neural on P2–P4),Off-policy evaluation
+Action deviation,Distance from logged actions,Behavior regularization
+Excitation index,Persistent excitation,System identification

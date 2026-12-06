@@ -1,0 +1,110 @@
+{
+  "DPC": {
+    "C_over_N": [
+      "91/144",
+      "91/144"
+    ],
+    "C_over_safe": [
+      "91/93",
+      "91/93"
+    ],
+    "admitted_harmful": [
+      0,
+      0
+    ],
+    "admitted_safe": [
+      91,
+      91
+    ],
+    "direction": "pass",
+    "direction_known_hits_among_known_safe": 93,
+    "direction_known_misses_among_known_safe": 0,
+    "direction_rate_bounds": [
+      "1",
+      "1"
+    ],
+    "harm_known": 51,
+    "matched_rho_zero_harm_prefix": [
+      91,
+      91
+    ],
+    "raw_rho_known_approved": 91,
+    "raw_rho_known_harmful": 0,
+    "raw_rho_known_safe": 91,
+    "roster": 144,
+    "safe_known": 93,
+    "safe_release_advantage": [
+      0,
+      0
+    ],
+    "safe_support": {
+      "clusters": 36,
+      "independent_observed_seed_witnesses": 12,
+      "seeds": 12,
+      "tiers": 3
+    },
+    "support": {
+      "clusters": 48,
+      "independent_observed_seed_witnesses": 12,
+      "seeds": 12,
+      "tiers": 4
+    },
+    "unknown_truth": 0,
+    "utility": "pass",
+    "zero_budget_rho_with_known_score": 91
+  },
+  "LR": {
+    "C_over_N": [
+      "49/72",
+      "49/72"
+    ],
+    "C_over_safe": [
+      "1",
+      "1"
+    ],
+    "admitted_harmful": [
+      0,
+      0
+    ],
+    "admitted_safe": [
+      98,
+      98
+    ],
+    "direction": "pass",
+    "direction_known_hits_among_known_safe": 46,
+    "direction_known_misses_among_known_safe": 52,
+    "direction_rate_bounds": [
+      "23/49",
+      "23/49"
+    ],
+    "harm_known": 46,
+    "matched_rho_zero_harm_prefix": [
+      97,
+      97
+    ],
+    "raw_rho_known_approved": 97,
+    "raw_rho_known_harmful": 0,
+    "raw_rho_known_safe": 97,
+    "roster": 144,
+    "safe_known": 98,
+    "safe_release_advantage": [
+      1,
+      1
+    ],
+    "safe_support": {
+      "clusters": 38,
+      "independent_observed_seed_witnesses": 12,
+      "seeds": 12,
+      "tiers": 4
+    },
+    "support": {
+      "clusters": 48,
+      "independent_observed_seed_witnesses": 12,
+      "seeds": 12,
+      "tiers": 4
+    },
+    "unknown_truth": 0,
+    "utility": "pass",
+    "zero_budget_rho_with_known_score": 97
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "platform": "macOS arm64",
+  "clean_analysis_runtime": {
+    "python": "3.12.14",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "torch": "2.15.0",
+    "device": "CPU"
+  },
+  "l1": {
+    "e10": {
+      "cohort": "e10",
+      "files": 26,
+      "matched": 25,
+      "mismatches": [
+        "claim_status.csv"
+      ],
+      "elapsed_seconds": 37.02
+    },
+    "e10-mpc": {
+      "cohort": "e10-mpc",
+      "files": 26,
+      "matched": 26,
+      "mismatches": [],
+      "elapsed_seconds": 1.453
+    },
+    "e10x": {
+      "cohort": "e10x",
+      "files": 12,
+      "matched": 12,
+      "mismatches": [],
+      "elapsed_seconds": 3.702
+    },
+    "e11": {
+      "cohort": "e11",
+      "files": 24,
+      "matched": 24,
+      "mismatches": [],
+      "elapsed_seconds": 62.325
+    }
+  },
+  "e10_primary_alternative_cpu_runtime": {
+    "python": "3.12.3",
+    "numpy": "2.3.2",
+    "scipy": "1.16.1",
+    "threads": 3,
+    "device": "CPU"
+  },
+  "e10_primary_single_difference": {
+    "table": "claim_status.csv",
+    "claim": "C2.3",
+    "scope": "P2+P3+P4",
+    "line": "backbone_transfer",
+    "backbone": "U-Net",
+    "field": "upper_95",
+    "archived": "0.2792840800095402",
+    "macos": "0.27928408000954"
+  },
+  "theory": {
+    "identity": {
+      "result": {
+        "draws": 1024,
+        "max_scaled_error": 5.393645795334478e-16,
+        "threshold": 2.220446049250313e-14
+      },
+      "seconds": 0.967
+    },
+    "counterexample": {
+      "result": {
+        "1": "269/36",
+        "-1": "1973/324"
+      },
+      "seconds": 0.003
+    },
+    "learning": {
+      "result": {
+        "hits": 52,
+        "total": 72,
+        "required": 54
+      },
+      "seconds": 0.017
+    },
+    "sealed": {
+      "result": {
+        "W2_price_rows": 2868,
+        "W5": {
+          "scored": 4,
+          "passed": 3,
+          "threshold": 3,
+          "met": true
+        }
+      },
+      "seconds": 0.184
+    },
+    "certificate": {
+      "result": {
+        "grades": 432,
+        "across_methods": {
+          "both": "pass",
+          "direction": "pass",
+          "utility": "pass"
+        }
+      },
+      "seconds": 13.401
+    },
+    "interval": {
+      "result": {
+        "LR": -0.42407407407407405,
+        "DPC": -0.403960396039604
+      },
+      "seconds": 4.663
+    }
+  },
+  "p1_certificate_from_logs": {
+    "archived_grade_equal": true,
+    "bank_decisions_equal": true,
+    "elapsed_seconds": 80.697,
+    "forecast_rows": 432,
+    "forecast_values_equal": true
+  },
+  "focused_pytest": {
+    "pass": 4,
+    "skip": 1,
+    "skip_reason": "exact original E10 Linux stack test"
+  }
+}

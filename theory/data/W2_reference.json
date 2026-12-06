@@ -1,0 +1,2893 @@
+{
+  "1_response_dominance": {
+    "P1": {
+      "anchor": {
+        "met": 0,
+        "n": 87,
+        "bounds_all_target": [
+          0.0,
+          0.0
+        ],
+        "bounds_known_eligible": [
+          0.0,
+          0.0
+        ]
+      },
+      "anchor_first": {
+        "met": 87,
+        "n": 87,
+        "bounds_all_target": [
+          1.0,
+          1.0
+        ]
+      },
+      "official_400_guard": {
+        "met": 69,
+        "n": 87,
+        "bounds_all_target": [
+          0.7931034482758621,
+          0.7931034482758621
+        ]
+      },
+      "optimistic": {
+        "met": 87,
+        "n": 87,
+        "bounds_all_target": [
+          1.0,
+          1.0
+        ]
+      },
+      "positive_D": {
+        "met": 0,
+        "n": 87,
+        "bounds_all_target": [
+          0.0,
+          0.0
+        ]
+      },
+      "response": {
+        "met": 87,
+        "n": 87,
+        "bounds_all_target": [
+          1.0,
+          1.0
+        ],
+        "bounds_known_eligible": [
+          1.0,
+          1.0
+        ]
+      },
+      "response_first": {
+        "met": 87,
+        "n": 87,
+        "bounds_all_target": [
+          1.0,
+          1.0
+        ]
+      },
+      "zero_D": {
+        "met": 0,
+        "n": 87,
+        "bounds_all_target": [
+          0.0,
+          0.0
+        ]
+      },
+      "target": 87,
+      "n_finite": 87,
+      "missing": {},
+      "known_members": 87,
+      "unknown_eligibility": 0,
+      "unknown_units": [],
+      "eligible_denominator_interval": [
+        87,
+        87
+      ]
+    },
+    "P2": {
+      "anchor": {
+        "met": 2,
+        "n": 94,
+        "bounds_all_target": [
+          0.02127659574468085,
+          0.02127659574468085
+        ],
+        "bounds_known_eligible": [
+          0.02127659574468085,
+          0.02127659574468085
+        ]
+      },
+      "anchor_first": {
+        "met": 90,
+        "n": 94,
+        "bounds_all_target": [
+          0.9574468085106383,
+          0.9574468085106383
+        ]
+      },
+      "official_400_guard": {
+        "met": 0,
+        "n": 94,
+        "bounds_all_target": [
+          0.0,
+          0.0
+        ]
+      },
+      "optimistic": {
+        "met": 94,
+        "n": 94,
+        "bounds_all_target": [
+          1.0,
+          1.0
+        ]
+      },
+      "positive_D": {
+        "met": 0,
+        "n": 94,
+        "bounds_all_target": [
+          0.0,
+          0.0
+        ]
+      },
+      "response": {
+        "met": 92,
+        "n": 94,
+        "bounds_all_target": [
+          0.9787234042553191,
+          0.9787234042553191
+        ],
+        "bounds_known_eligible": [
+          0.9787234042553191,
+          0.9787234042553191
+        ]
+      },
+      "response_first": {
+        "met": 93,
+        "n": 94,
+        "bounds_all_target": [
+          0.9893617021276596,
+          0.9893617021276596
+        ]
+      },
+      "zero_D": {
+        "met": 0,
+        "n": 94,
+        "bounds_all_target": [
+          0.0,
+          0.0
+        ]
+      },
+      "target": 94,
+      "n_finite": 94,
+      "missing": {},
+      "known_members": 94,
+      "unknown_eligibility": 0,
+      "unknown_units": [],
+      "eligible_denominator_interval": [
+        94,
+        94
+      ]
+    },
+    "P3": {
+      "anchor": {
+        "met": 0,
+        "n": 74,
+        "bounds_all_target": [
+          0.0,
+          0.0
+        ],
+        "bounds_known_eligible": [
+          0.0,
+          0.0
+        ]
+      },
+      "anchor_first": {
+        "met": 74,
+        "n": 74,
+        "bounds_all_target": [
+          1.0,
+          1.0
+        ]
+      },
+      "official_400_guard": {
+        "met": 11,
+        "n": 74,
+        "bounds_all_target": [
+          0.14864864864864866,
+          0.14864864864864866
+        ]
+      },
+      "optimistic": {
+        "met": 74,
+        "n": 74,
+        "bounds_all_target": [
+          1.0,
+          1.0
+        ]
+      },
+      "positive_D": {
+        "met": 0,
+        "n": 74,
+        "bounds_all_target": [
+          0.0,
+          0.0
+        ]
+      },
+      "response": {
+        "met": 74,
+        "n": 74,
+        "bounds_all_target": [
+          1.0,
+          1.0
+        ],
+        "bounds_known_eligible": [
+          1.0,
+          1.0
+        ]
+      },
+      "response_first": {
+        "met": 74,
+        "n": 74,
+        "bounds_all_target": [
+          1.0,
+          1.0
+        ]
+      },
+      "zero_D": {
+        "met": 0,
+        "n": 74,
+        "bounds_all_target": [
+          0.0,
+          0.0
+        ]
+      },
+      "target": 74,
+      "n_finite": 74,
+      "missing": {},
+      "known_members": 74,
+      "unknown_eligibility": 0,
+      "unknown_units": [],
+      "eligible_denominator_interval": [
+        74,
+        74
+      ]
+    },
+    "P4": {
+      "anchor": {
+        "met": 1,
+        "n": 101,
+        "bounds_all_target": [
+          0.009900990099009901,
+          0.009900990099009901
+        ],
+        "bounds_known_eligible": [
+          0.009900990099009901,
+          0.009900990099009901
+        ]
+      },
+      "anchor_first": {
+        "met": 100,
+        "n": 101,
+        "bounds_all_target": [
+          0.9900990099009901,
+          0.9900990099009901
+        ]
+      },
+      "official_400_guard": {
+        "met": 6,
+        "n": 101,
+        "bounds_all_target": [
+          0.0594059405940594,
+          0.0594059405940594
+        ]
+      },
+      "optimistic": {
+        "met": 101,
+        "n": 101,
+        "bounds_all_target": [
+          1.0,
+          1.0
+        ]
+      },
+      "positive_D": {
+        "met": 0,
+        "n": 101,
+        "bounds_all_target": [
+          0.0,
+          0.0
+        ]
+      },
+      "response": {
+        "met": 98,
+        "n": 101,
+        "bounds_all_target": [
+          0.9702970297029703,
+          0.9702970297029703
+        ],
+        "bounds_known_eligible": [
+          0.9702970297029703,
+          0.9702970297029703
+        ]
+      },
+      "response_first": {
+        "met": 98,
+        "n": 101,
+        "bounds_all_target": [
+          0.9702970297029703,
+          0.9702970297029703
+        ]
+      },
+      "zero_D": {
+        "met": 0,
+        "n": 101,
+        "bounds_all_target": [
+          0.0,
+          0.0
+        ]
+      },
+      "target": 101,
+      "n_finite": 101,
+      "missing": {},
+      "known_members": 101,
+      "unknown_eligibility": 0,
+      "unknown_units": [],
+      "eligible_denominator_interval": [
+        101,
+        101
+      ]
+    },
+    "ALL": {
+      "anchor": {
+        "met": 3,
+        "n": 356,
+        "bounds_all_target": [
+          0.008426966292134831,
+          0.008426966292134831
+        ],
+        "bounds_known_eligible": [
+          0.008426966292134831,
+          0.008426966292134831
+        ]
+      },
+      "anchor_first": {
+        "met": 351,
+        "n": 356,
+        "bounds_all_target": [
+          0.9859550561797753,
+          0.9859550561797753
+        ]
+      },
+      "official_400_guard": {
+        "met": 86,
+        "n": 356,
+        "bounds_all_target": [
+          0.24157303370786518,
+          0.24157303370786518
+        ]
+      },
+      "optimistic": {
+        "met": 356,
+        "n": 356,
+        "bounds_all_target": [
+          1.0,
+          1.0
+        ]
+      },
+      "positive_D": {
+        "met": 0,
+        "n": 356,
+        "bounds_all_target": [
+          0.0,
+          0.0
+        ]
+      },
+      "response": {
+        "met": 351,
+        "n": 356,
+        "bounds_all_target": [
+          0.9859550561797753,
+          0.9859550561797753
+        ],
+        "bounds_known_eligible": [
+          0.9859550561797753,
+          0.9859550561797753
+        ],
+        "observed_priceable_majority": true,
+        "primary_majority": true,
+        "missingness_identified_majority": true
+      },
+      "response_first": {
+        "met": 352,
+        "n": 356,
+        "bounds_all_target": [
+          0.9887640449438202,
+          0.9887640449438202
+        ]
+      },
+      "zero_D": {
+        "met": 0,
+        "n": 356,
+        "bounds_all_target": [
+          0.0,
+          0.0
+        ]
+      },
+      "target": 356,
+      "n_finite": 356,
+      "missing": {},
+      "known_members": 356,
+      "unknown_eligibility": 0,
+      "unknown_units": [],
+      "eligible_denominator_interval": [
+        356,
+        356
+      ],
+      "eligible_full_platform_support": true
+    },
+    "P1_taylor": {
+      "anchor": {
+        "met": 0,
+        "n": 87,
+        "bounds_all_target": [
+          0.0,
+          0.0
+        ],
+        "bounds_known_eligible": [
+          0.0,
+          0.0
+        ]
+      },
+      "anchor_first": {
+        "met": 87,
+        "n": 87,
+        "bounds_all_target": [
+          1.0,
+          1.0
+        ]
+      },
+      "official_400_guard": {
+        "met": 69,
+        "n": 87,
+        "bounds_all_target": [
+          0.7931034482758621,
+          0.7931034482758621
+        ]
+      },
+      "optimistic": {
+        "met": 87,
+        "n": 87,
+        "bounds_all_target": [
+          1.0,
+          1.0
+        ]
+      },
+      "positive_D": {
+        "met": 0,
+        "n": 87,
+        "bounds_all_target": [
+          0.0,
+          0.0
+        ]
+      },
+      "response": {
+        "met": 87,
+        "n": 87,
+        "bounds_all_target": [
+          1.0,
+          1.0
+        ],
+        "bounds_known_eligible": [
+          1.0,
+          1.0
+        ]
+      },
+      "response_first": {
+        "met": 87,
+        "n": 87,
+        "bounds_all_target": [
+          1.0,
+          1.0
+        ]
+      },
+      "zero_D": {
+        "met": 0,
+        "n": 87,
+        "bounds_all_target": [
+          0.0,
+          0.0
+        ]
+      },
+      "target": 87,
+      "n_finite": 87,
+      "missing": {},
+      "known_members": 87,
+      "unknown_eligibility": 0,
+      "unknown_units": [],
+      "eligible_denominator_interval": [
+        87,
+        87
+      ]
+    }
+  },
+  "2_repairs": {
+    "fixed_gains": {
+      "P1/B_response": {
+        "target": 0,
+        "defined": 0,
+        "undefined": {},
+        "coord_max": null,
+        "max_abs_component_over_Jold": null,
+        "n_query_and_time_sum_within_1e8": 0,
+        "n_stage_means_available": 0,
+        "max_abs_stage_mean_over_Jold": null,
+        "n_query_and_each_stage_mean_within_1e8": 0,
+        "per_initial_value_term": "not stored; coordinate error maximum is over all states and stages"
+      },
+      "P2/B_response": {
+        "target": 0,
+        "defined": 0,
+        "undefined": {},
+        "coord_max": null,
+        "max_abs_component_over_Jold": null,
+        "n_query_and_time_sum_within_1e8": 0,
+        "n_stage_means_available": 0,
+        "max_abs_stage_mean_over_Jold": null,
+        "n_query_and_each_stage_mean_within_1e8": 0,
+        "per_initial_value_term": "not stored; coordinate error maximum is over all states and stages"
+      },
+      "P3/B_response": {
+        "target": 0,
+        "defined": 0,
+        "undefined": {},
+        "coord_max": null,
+        "max_abs_component_over_Jold": null,
+        "n_query_and_time_sum_within_1e8": 0,
+        "n_stage_means_available": 0,
+        "max_abs_stage_mean_over_Jold": null,
+        "n_query_and_each_stage_mean_within_1e8": 0,
+        "per_initial_value_term": "not stored; coordinate error maximum is over all states and stages"
+      },
+      "P4/B_response": {
+        "target": 0,
+        "defined": 0,
+        "undefined": {},
+        "coord_max": null,
+        "max_abs_component_over_Jold": null,
+        "n_query_and_time_sum_within_1e8": 0,
+        "n_stage_means_available": 0,
+        "max_abs_stage_mean_over_Jold": null,
+        "n_query_and_each_stage_mean_within_1e8": 0,
+        "per_initial_value_term": "not stored; coordinate error maximum is over all states and stages"
+      },
+      "P1/B_state": {
+        "target": 0,
+        "defined": 0,
+        "undefined": {},
+        "coord_max": null,
+        "max_abs_component_over_Jold": null,
+        "n_query_and_time_sum_within_1e8": 0,
+        "n_stage_means_available": 0,
+        "max_abs_stage_mean_over_Jold": null,
+        "n_query_and_each_stage_mean_within_1e8": 0,
+        "per_initial_value_term": "not stored; coordinate error maximum is over all states and stages"
+      },
+      "P2/B_state": {
+        "target": 0,
+        "defined": 0,
+        "undefined": {},
+        "coord_max": null,
+        "max_abs_component_over_Jold": null,
+        "n_query_and_time_sum_within_1e8": 0,
+        "n_stage_means_available": 0,
+        "max_abs_stage_mean_over_Jold": null,
+        "n_query_and_each_stage_mean_within_1e8": 0,
+        "per_initial_value_term": "not stored; coordinate error maximum is over all states and stages"
+      },
+      "P3/B_state": {
+        "target": 0,
+        "defined": 0,
+        "undefined": {},
+        "coord_max": null,
+        "max_abs_component_over_Jold": null,
+        "n_query_and_time_sum_within_1e8": 0,
+        "n_stage_means_available": 0,
+        "max_abs_stage_mean_over_Jold": null,
+        "n_query_and_each_stage_mean_within_1e8": 0,
+        "per_initial_value_term": "not stored; coordinate error maximum is over all states and stages"
+      },
+      "P4/B_state": {
+        "target": 0,
+        "defined": 0,
+        "undefined": {},
+        "coord_max": null,
+        "max_abs_component_over_Jold": null,
+        "n_query_and_time_sum_within_1e8": 0,
+        "n_stage_means_available": 0,
+        "max_abs_stage_mean_over_Jold": null,
+        "n_query_and_each_stage_mean_within_1e8": 0,
+        "per_initial_value_term": "not stored; coordinate error maximum is over all states and stages"
+      }
+    },
+    "redesigned_outcomes": {
+      "LR": {
+        "target_pairs": 0,
+        "distinct_cluster_ids": 0,
+        "natural": {
+          "available": 0,
+          "near": 0,
+          "harm": 0,
+          "guard": 0
+        },
+        "repair_response": {
+          "available": 0,
+          "near": 0,
+          "harm": 0,
+          "guard": 0
+        },
+        "repair_state": {
+          "available": 0,
+          "near": 0,
+          "harm": 0,
+          "guard": 0
+        },
+        "loss_defined": 0,
+        "response_better": 0,
+        "tied": 0,
+        "state_better_openloop": 0,
+        "openloop_defined": 0,
+        "lower_all_target": null,
+        "strict_majority": null
+      },
+      "DPC": {
+        "target_pairs": 0,
+        "distinct_cluster_ids": 0,
+        "natural": {
+          "available": 0,
+          "near": 0,
+          "harm": 0,
+          "guard": 0
+        },
+        "repair_response": {
+          "available": 0,
+          "near": 0,
+          "harm": 0,
+          "guard": 0
+        },
+        "repair_state": {
+          "available": 0,
+          "near": 0,
+          "harm": 0,
+          "guard": 0
+        },
+        "loss_defined": 0,
+        "response_better": 0,
+        "tied": 0,
+        "state_better_openloop": 0,
+        "openloop_defined": 0,
+        "lower_all_target": null,
+        "strict_majority": null
+      }
+    }
+  },
+  "3_alignment": {
+    "across": -0.03940382649870888,
+    "within": -0.04773855813561645,
+    "observed_strata_met": false,
+    "parent_strata": {
+      "P1/deeponet": {
+        "LOG2": 12,
+        "LOG3": 12,
+        "LOG4": 12,
+        "EP3": 12,
+        "EP4": 12
+      },
+      "P1/fno": {
+        "LOG2": 12,
+        "LOG3": 12,
+        "LOG4": 12,
+        "EP3": 12,
+        "EP4": 12
+      },
+      "P1/u-net": {
+        "LOG2": 12,
+        "LOG3": 12,
+        "LOG4": 12,
+        "EP3": 12,
+        "EP4": 12
+      },
+      "P2/deeponet": {
+        "LOG2": 9,
+        "LOG3": 10,
+        "LOG4": 11,
+        "EP3": 12,
+        "EP4": 12
+      },
+      "P2/fno": {
+        "LOG2": 12,
+        "LOG3": 12,
+        "LOG4": 12,
+        "EP3": 12,
+        "EP4": 12
+      },
+      "P2/u-net": {
+        "LOG2": 12,
+        "LOG3": 12,
+        "LOG4": 12,
+        "EP3": 12,
+        "EP4": 12
+      },
+      "P3/deeponet": {
+        "LOG2": 4,
+        "LOG3": 12,
+        "LOG4": 12,
+        "EP3": 7,
+        "EP4": 12
+      },
+      "P3/fno": {
+        "LOG2": 12,
+        "LOG3": 12,
+        "LOG4": 12,
+        "EP3": 12,
+        "EP4": 12
+      },
+      "P3/u-net": {
+        "LOG2": 10,
+        "LOG3": 12,
+        "LOG4": 12,
+        "EP3": 12,
+        "EP4": 12
+      },
+      "P4/deeponet": {
+        "LOG2": 5,
+        "LOG3": 11,
+        "LOG4": 12,
+        "EP3": 10,
+        "EP4": 12
+      },
+      "P4/fno": {
+        "LOG2": 12,
+        "LOG3": 12,
+        "LOG4": 12,
+        "EP3": 12,
+        "EP4": 12
+      },
+      "P4/u-net": {
+        "LOG2": 12,
+        "LOG3": 12,
+        "LOG4": 12,
+        "EP3": 12,
+        "EP4": 12
+      }
+    },
+    "target": 720,
+    "finite": 689,
+    "missing": {
+      "direct_endpoint_nonfinite": 31
+    },
+    "unknown_sigma_eligibility": 0,
+    "full_scope_complete": false,
+    "full_scope_met": null
+  },
+  "4_ope": {
+    "DPC": {
+      "dominance": {
+        "P1": {
+          "anchor": {
+            "met": 0,
+            "n": 51,
+            "bounds_all_target": [
+              0.0,
+              0.0
+            ],
+            "bounds_known_eligible": [
+              0.0,
+              0.0
+            ]
+          },
+          "anchor_first": {
+            "met": 51,
+            "n": 51,
+            "bounds_all_target": [
+              1.0,
+              1.0
+            ]
+          },
+          "official_400_guard": {
+            "met": 33,
+            "n": 51,
+            "bounds_all_target": [
+              0.6470588235294118,
+              0.6470588235294118
+            ]
+          },
+          "optimistic": {
+            "met": 51,
+            "n": 51,
+            "bounds_all_target": [
+              1.0,
+              1.0
+            ]
+          },
+          "positive_D": {
+            "met": 0,
+            "n": 51,
+            "bounds_all_target": [
+              0.0,
+              0.0
+            ]
+          },
+          "response": {
+            "met": 51,
+            "n": 51,
+            "bounds_all_target": [
+              1.0,
+              1.0
+            ],
+            "bounds_known_eligible": [
+              1.0,
+              1.0
+            ]
+          },
+          "response_first": {
+            "met": 51,
+            "n": 51,
+            "bounds_all_target": [
+              1.0,
+              1.0
+            ]
+          },
+          "zero_D": {
+            "met": 0,
+            "n": 51,
+            "bounds_all_target": [
+              0.0,
+              0.0
+            ]
+          },
+          "target": 51,
+          "n_finite": 51,
+          "missing": {},
+          "known_members": 51,
+          "unknown_eligibility": 0,
+          "unknown_units": [],
+          "eligible_denominator_interval": [
+            51,
+            51
+          ]
+        },
+        "P2": {
+          "anchor": {
+            "met": 2,
+            "n": 61,
+            "bounds_all_target": [
+              0.03278688524590164,
+              0.03278688524590164
+            ],
+            "bounds_known_eligible": [
+              0.03278688524590164,
+              0.03278688524590164
+            ]
+          },
+          "anchor_first": {
+            "met": 58,
+            "n": 61,
+            "bounds_all_target": [
+              0.9508196721311475,
+              0.9508196721311475
+            ]
+          },
+          "official_400_guard": {
+            "met": 0,
+            "n": 61,
+            "bounds_all_target": [
+              0.0,
+              0.0
+            ]
+          },
+          "optimistic": {
+            "met": 61,
+            "n": 61,
+            "bounds_all_target": [
+              1.0,
+              1.0
+            ]
+          },
+          "positive_D": {
+            "met": 0,
+            "n": 61,
+            "bounds_all_target": [
+              0.0,
+              0.0
+            ]
+          },
+          "response": {
+            "met": 59,
+            "n": 61,
+            "bounds_all_target": [
+              0.9672131147540983,
+              0.9672131147540983
+            ],
+            "bounds_known_eligible": [
+              0.9672131147540983,
+              0.9672131147540983
+            ]
+          },
+          "response_first": {
+            "met": 60,
+            "n": 61,
+            "bounds_all_target": [
+              0.9836065573770492,
+              0.9836065573770492
+            ]
+          },
+          "zero_D": {
+            "met": 0,
+            "n": 61,
+            "bounds_all_target": [
+              0.0,
+              0.0
+            ]
+          },
+          "target": 61,
+          "n_finite": 61,
+          "missing": {},
+          "known_members": 61,
+          "unknown_eligibility": 0,
+          "unknown_units": [],
+          "eligible_denominator_interval": [
+            61,
+            61
+          ]
+        },
+        "P3": {
+          "anchor": {
+            "met": 0,
+            "n": 38,
+            "bounds_all_target": [
+              0.0,
+              0.0
+            ],
+            "bounds_known_eligible": [
+              0.0,
+              0.0
+            ]
+          },
+          "anchor_first": {
+            "met": 38,
+            "n": 38,
+            "bounds_all_target": [
+              1.0,
+              1.0
+            ]
+          },
+          "official_400_guard": {
+            "met": 3,
+            "n": 38,
+            "bounds_all_target": [
+              0.07894736842105263,
+              0.07894736842105263
+            ]
+          },
+          "optimistic": {
+            "met": 38,
+            "n": 38,
+            "bounds_all_target": [
+              1.0,
+              1.0
+            ]
+          },
+          "positive_D": {
+            "met": 0,
+            "n": 38,
+            "bounds_all_target": [
+              0.0,
+              0.0
+            ]
+          },
+          "response": {
+            "met": 38,
+            "n": 38,
+            "bounds_all_target": [
+              1.0,
+              1.0
+            ],
+            "bounds_known_eligible": [
+              1.0,
+              1.0
+            ]
+          },
+          "response_first": {
+            "met": 38,
+            "n": 38,
+            "bounds_all_target": [
+              1.0,
+              1.0
+            ]
+          },
+          "zero_D": {
+            "met": 0,
+            "n": 38,
+            "bounds_all_target": [
+              0.0,
+              0.0
+            ]
+          },
+          "target": 38,
+          "n_finite": 38,
+          "missing": {},
+          "known_members": 38,
+          "unknown_eligibility": 0,
+          "unknown_units": [],
+          "eligible_denominator_interval": [
+            38,
+            38
+          ]
+        },
+        "P4": {
+          "anchor": {
+            "met": 1,
+            "n": 65,
+            "bounds_all_target": [
+              0.015384615384615385,
+              0.015384615384615385
+            ],
+            "bounds_known_eligible": [
+              0.015384615384615385,
+              0.015384615384615385
+            ]
+          },
+          "anchor_first": {
+            "met": 64,
+            "n": 65,
+            "bounds_all_target": [
+              0.9846153846153847,
+              0.9846153846153847
+            ]
+          },
+          "official_400_guard": {
+            "met": 0,
+            "n": 65,
+            "bounds_all_target": [
+              0.0,
+              0.0
+            ]
+          },
+          "optimistic": {
+            "met": 65,
+            "n": 65,
+            "bounds_all_target": [
+              1.0,
+              1.0
+            ]
+          },
+          "positive_D": {
+            "met": 0,
+            "n": 65,
+            "bounds_all_target": [
+              0.0,
+              0.0
+            ]
+          },
+          "response": {
+            "met": 62,
+            "n": 65,
+            "bounds_all_target": [
+              0.9538461538461539,
+              0.9538461538461539
+            ],
+            "bounds_known_eligible": [
+              0.9538461538461539,
+              0.9538461538461539
+            ]
+          },
+          "response_first": {
+            "met": 62,
+            "n": 65,
+            "bounds_all_target": [
+              0.9538461538461539,
+              0.9538461538461539
+            ]
+          },
+          "zero_D": {
+            "met": 0,
+            "n": 65,
+            "bounds_all_target": [
+              0.0,
+              0.0
+            ]
+          },
+          "target": 65,
+          "n_finite": 65,
+          "missing": {},
+          "known_members": 65,
+          "unknown_eligibility": 0,
+          "unknown_units": [],
+          "eligible_denominator_interval": [
+            65,
+            65
+          ]
+        },
+        "ALL": {
+          "anchor": {
+            "met": 3,
+            "n": 215,
+            "bounds_all_target": [
+              0.013953488372093023,
+              0.013953488372093023
+            ],
+            "bounds_known_eligible": [
+              0.013953488372093023,
+              0.013953488372093023
+            ]
+          },
+          "anchor_first": {
+            "met": 211,
+            "n": 215,
+            "bounds_all_target": [
+              0.9813953488372092,
+              0.9813953488372092
+            ]
+          },
+          "official_400_guard": {
+            "met": 36,
+            "n": 215,
+            "bounds_all_target": [
+              0.16744186046511628,
+              0.16744186046511628
+            ]
+          },
+          "optimistic": {
+            "met": 215,
+            "n": 215,
+            "bounds_all_target": [
+              1.0,
+              1.0
+            ]
+          },
+          "positive_D": {
+            "met": 0,
+            "n": 215,
+            "bounds_all_target": [
+              0.0,
+              0.0
+            ]
+          },
+          "response": {
+            "met": 210,
+            "n": 215,
+            "bounds_all_target": [
+              0.9767441860465116,
+              0.9767441860465116
+            ],
+            "bounds_known_eligible": [
+              0.9767441860465116,
+              0.9767441860465116
+            ],
+            "observed_priceable_majority": true,
+            "primary_majority": true,
+            "missingness_identified_majority": true
+          },
+          "response_first": {
+            "met": 211,
+            "n": 215,
+            "bounds_all_target": [
+              0.9813953488372092,
+              0.9813953488372092
+            ]
+          },
+          "zero_D": {
+            "met": 0,
+            "n": 215,
+            "bounds_all_target": [
+              0.0,
+              0.0
+            ]
+          },
+          "target": 215,
+          "n_finite": 215,
+          "missing": {},
+          "known_members": 215,
+          "unknown_eligibility": 0,
+          "unknown_units": [],
+          "eligible_denominator_interval": [
+            215,
+            215
+          ],
+          "eligible_full_platform_support": true
+        }
+      },
+      "fixed_gain_replacement": {
+        "P1": {
+          "anchor": {
+            "met": 0,
+            "n": 51,
+            "bounds_all_target": [
+              0.0,
+              0.0
+            ],
+            "bounds_known_eligible": [
+              0.0,
+              0.0
+            ]
+          },
+          "anchor_first": {
+            "met": 51,
+            "n": 51,
+            "bounds_all_target": [
+              1.0,
+              1.0
+            ]
+          },
+          "matched_true_cost_worse": {
+            "met": 51,
+            "n": 51,
+            "bounds_all_target": [
+              1.0,
+              1.0
+            ]
+          },
+          "nominal_matched_endpoint_disagreement": {
+            "met": 0,
+            "n": 51,
+            "bounds_all_target": [
+              0.0,
+              0.0
+            ]
+          },
+          "official_400_guard": {
+            "met": 33,
+            "n": 51,
+            "bounds_all_target": [
+              0.6470588235294118,
+              0.6470588235294118
+            ]
+          },
+          "optimistic": {
+            "met": 51,
+            "n": 51,
+            "bounds_all_target": [
+              1.0,
+              1.0
+            ]
+          },
+          "positive_D": {
+            "met": 0,
+            "n": 51,
+            "bounds_all_target": [
+              0.0,
+              0.0
+            ]
+          },
+          "response": {
+            "met": 51,
+            "n": 51,
+            "bounds_all_target": [
+              1.0,
+              1.0
+            ],
+            "bounds_known_eligible": [
+              1.0,
+              1.0
+            ]
+          },
+          "response_first": {
+            "met": 51,
+            "n": 51,
+            "bounds_all_target": [
+              1.0,
+              1.0
+            ]
+          },
+          "strict_accept_to_reject": {
+            "met": 51,
+            "n": 51,
+            "bounds_all_target": [
+              1.0,
+              1.0
+            ],
+            "bounds_known_eligible": [
+              1.0,
+              1.0
+            ]
+          },
+          "zero_D": {
+            "met": 0,
+            "n": 51,
+            "bounds_all_target": [
+              0.0,
+              0.0
+            ]
+          },
+          "target": 51,
+          "n_finite": 51,
+          "missing": {},
+          "known_members": 51,
+          "unknown_eligibility": 0,
+          "unknown_units": [],
+          "eligible_denominator_interval": [
+            51,
+            51
+          ]
+        },
+        "P2": {
+          "anchor": {
+            "met": 2,
+            "n": 59,
+            "bounds_all_target": [
+              0.03278688524590164,
+              0.06557377049180328
+            ],
+            "bounds_known_eligible": [
+              0.03278688524590164,
+              0.06557377049180328
+            ]
+          },
+          "anchor_first": {
+            "met": 56,
+            "n": 59,
+            "bounds_all_target": [
+              0.9180327868852459,
+              0.9508196721311475
+            ]
+          },
+          "matched_true_cost_worse": {
+            "met": 59,
+            "n": 59,
+            "bounds_all_target": [
+              0.9672131147540983,
+              1.0
+            ]
+          },
+          "nominal_matched_endpoint_disagreement": {
+            "met": 1,
+            "n": 59,
+            "bounds_all_target": [
+              0.01639344262295082,
+              0.04918032786885246
+            ]
+          },
+          "official_400_guard": {
+            "met": 0,
+            "n": 59,
+            "bounds_all_target": [
+              0.0,
+              0.03278688524590164
+            ]
+          },
+          "optimistic": {
+            "met": 59,
+            "n": 59,
+            "bounds_all_target": [
+              0.9672131147540983,
+              1.0
+            ]
+          },
+          "positive_D": {
+            "met": 0,
+            "n": 59,
+            "bounds_all_target": [
+              0.0,
+              0.03278688524590164
+            ]
+          },
+          "response": {
+            "met": 57,
+            "n": 59,
+            "bounds_all_target": [
+              0.9344262295081968,
+              0.9672131147540983
+            ],
+            "bounds_known_eligible": [
+              0.9344262295081968,
+              0.9672131147540983
+            ]
+          },
+          "response_first": {
+            "met": 58,
+            "n": 59,
+            "bounds_all_target": [
+              0.9508196721311475,
+              0.9836065573770492
+            ]
+          },
+          "strict_accept_to_reject": {
+            "met": 55,
+            "n": 59,
+            "bounds_all_target": [
+              0.9016393442622951,
+              0.9344262295081968
+            ],
+            "bounds_known_eligible": [
+              0.9016393442622951,
+              0.9344262295081968
+            ]
+          },
+          "zero_D": {
+            "met": 0,
+            "n": 59,
+            "bounds_all_target": [
+              0.0,
+              0.03278688524590164
+            ]
+          },
+          "target": 61,
+          "n_finite": 59,
+          "missing": {
+            "exact_response_model_path_nonfinite": 2
+          },
+          "known_members": 61,
+          "unknown_eligibility": 0,
+          "unknown_units": [],
+          "eligible_denominator_interval": [
+            61,
+            61
+          ]
+        },
+        "P3": {
+          "anchor": {
+            "met": 0,
+            "n": 36,
+            "bounds_all_target": [
+              0.0,
+              0.05263157894736842
+            ],
+            "bounds_known_eligible": [
+              0.0,
+              0.05263157894736842
+            ]
+          },
+          "anchor_first": {
+            "met": 36,
+            "n": 36,
+            "bounds_all_target": [
+              0.9473684210526315,
+              1.0
+            ]
+          },
+          "matched_true_cost_worse": {
+            "met": 36,
+            "n": 36,
+            "bounds_all_target": [
+              0.9473684210526315,
+              1.0
+            ]
+          },
+          "nominal_matched_endpoint_disagreement": {
+            "met": 0,
+            "n": 36,
+            "bounds_all_target": [
+              0.0,
+              0.05263157894736842
+            ]
+          },
+          "official_400_guard": {
+            "met": 1,
+            "n": 36,
+            "bounds_all_target": [
+              0.02631578947368421,
+              0.07894736842105263
+            ]
+          },
+          "optimistic": {
+            "met": 36,
+            "n": 36,
+            "bounds_all_target": [
+              0.9473684210526315,
+              1.0
+            ]
+          },
+          "positive_D": {
+            "met": 0,
+            "n": 36,
+            "bounds_all_target": [
+              0.0,
+              0.05263157894736842
+            ]
+          },
+          "response": {
+            "met": 36,
+            "n": 36,
+            "bounds_all_target": [
+              0.9473684210526315,
+              1.0
+            ],
+            "bounds_known_eligible": [
+              0.9473684210526315,
+              1.0
+            ]
+          },
+          "response_first": {
+            "met": 36,
+            "n": 36,
+            "bounds_all_target": [
+              0.9473684210526315,
+              1.0
+            ]
+          },
+          "strict_accept_to_reject": {
+            "met": 36,
+            "n": 36,
+            "bounds_all_target": [
+              0.9473684210526315,
+              1.0
+            ],
+            "bounds_known_eligible": [
+              0.9473684210526315,
+              1.0
+            ]
+          },
+          "zero_D": {
+            "met": 0,
+            "n": 36,
+            "bounds_all_target": [
+              0.0,
+              0.05263157894736842
+            ]
+          },
+          "target": 38,
+          "n_finite": 36,
+          "missing": {
+            "exact_response_direct_endpoint_nonfinite": 1,
+            "exact_response_model_path_nonfinite": 1
+          },
+          "known_members": 38,
+          "unknown_eligibility": 0,
+          "unknown_units": [],
+          "eligible_denominator_interval": [
+            38,
+            38
+          ]
+        },
+        "P4": {
+          "anchor": {
+            "met": 1,
+            "n": 60,
+            "bounds_all_target": [
+              0.015384615384615385,
+              0.09230769230769231
+            ],
+            "bounds_known_eligible": [
+              0.015384615384615385,
+              0.09230769230769231
+            ]
+          },
+          "anchor_first": {
+            "met": 59,
+            "n": 60,
+            "bounds_all_target": [
+              0.9076923076923077,
+              0.9846153846153847
+            ]
+          },
+          "matched_true_cost_worse": {
+            "met": 60,
+            "n": 60,
+            "bounds_all_target": [
+              0.9230769230769231,
+              1.0
+            ]
+          },
+          "nominal_matched_endpoint_disagreement": {
+            "met": 0,
+            "n": 60,
+            "bounds_all_target": [
+              0.0,
+              0.07692307692307693
+            ]
+          },
+          "official_400_guard": {
+            "met": 0,
+            "n": 60,
+            "bounds_all_target": [
+              0.0,
+              0.07692307692307693
+            ]
+          },
+          "optimistic": {
+            "met": 60,
+            "n": 60,
+            "bounds_all_target": [
+              0.9230769230769231,
+              1.0
+            ]
+          },
+          "positive_D": {
+            "met": 0,
+            "n": 60,
+            "bounds_all_target": [
+              0.0,
+              0.07692307692307693
+            ]
+          },
+          "response": {
+            "met": 57,
+            "n": 60,
+            "bounds_all_target": [
+              0.8769230769230769,
+              0.9538461538461539
+            ],
+            "bounds_known_eligible": [
+              0.8769230769230769,
+              0.9538461538461539
+            ]
+          },
+          "response_first": {
+            "met": 57,
+            "n": 60,
+            "bounds_all_target": [
+              0.8769230769230769,
+              0.9538461538461539
+            ]
+          },
+          "strict_accept_to_reject": {
+            "met": 60,
+            "n": 60,
+            "bounds_all_target": [
+              0.9230769230769231,
+              1.0
+            ],
+            "bounds_known_eligible": [
+              0.9230769230769231,
+              1.0
+            ]
+          },
+          "zero_D": {
+            "met": 0,
+            "n": 60,
+            "bounds_all_target": [
+              0.0,
+              0.07692307692307693
+            ]
+          },
+          "target": 65,
+          "n_finite": 60,
+          "missing": {
+            "exact_response_model_path_nonfinite": 5
+          },
+          "known_members": 65,
+          "unknown_eligibility": 0,
+          "unknown_units": [],
+          "eligible_denominator_interval": [
+            65,
+            65
+          ]
+        },
+        "ALL": {
+          "anchor": {
+            "met": 3,
+            "n": 206,
+            "bounds_all_target": [
+              0.013953488372093023,
+              0.05581395348837209
+            ],
+            "bounds_known_eligible": [
+              0.013953488372093023,
+              0.05581395348837209
+            ]
+          },
+          "anchor_first": {
+            "met": 202,
+            "n": 206,
+            "bounds_all_target": [
+              0.9395348837209302,
+              0.9813953488372092
+            ]
+          },
+          "matched_true_cost_worse": {
+            "met": 206,
+            "n": 206,
+            "bounds_all_target": [
+              0.958139534883721,
+              1.0
+            ]
+          },
+          "nominal_matched_endpoint_disagreement": {
+            "met": 1,
+            "n": 206,
+            "bounds_all_target": [
+              0.004651162790697674,
+              0.046511627906976744
+            ]
+          },
+          "official_400_guard": {
+            "met": 34,
+            "n": 206,
+            "bounds_all_target": [
+              0.15813953488372093,
+              0.2
+            ]
+          },
+          "optimistic": {
+            "met": 206,
+            "n": 206,
+            "bounds_all_target": [
+              0.958139534883721,
+              1.0
+            ]
+          },
+          "positive_D": {
+            "met": 0,
+            "n": 206,
+            "bounds_all_target": [
+              0.0,
+              0.04186046511627907
+            ]
+          },
+          "response": {
+            "met": 201,
+            "n": 206,
+            "bounds_all_target": [
+              0.9348837209302325,
+              0.9767441860465116
+            ],
+            "bounds_known_eligible": [
+              0.9348837209302325,
+              0.9767441860465116
+            ],
+            "observed_priceable_majority": true,
+            "primary_majority": true,
+            "missingness_identified_majority": true
+          },
+          "response_first": {
+            "met": 202,
+            "n": 206,
+            "bounds_all_target": [
+              0.9395348837209302,
+              0.9813953488372092
+            ]
+          },
+          "strict_accept_to_reject": {
+            "met": 202,
+            "n": 206,
+            "bounds_all_target": [
+              0.9395348837209302,
+              0.9813953488372092
+            ],
+            "bounds_known_eligible": [
+              0.9395348837209302,
+              0.9813953488372092
+            ],
+            "observed_priceable_majority": true,
+            "primary_majority": true,
+            "missingness_identified_majority": true
+          },
+          "zero_D": {
+            "met": 0,
+            "n": 206,
+            "bounds_all_target": [
+              0.0,
+              0.04186046511627907
+            ]
+          },
+          "target": 215,
+          "n_finite": 206,
+          "missing": {
+            "exact_response_model_path_nonfinite": 8,
+            "exact_response_direct_endpoint_nonfinite": 1
+          },
+          "known_members": 215,
+          "unknown_eligibility": 0,
+          "unknown_units": [],
+          "eligible_denominator_interval": [
+            215,
+            215
+          ],
+          "eligible_full_platform_support": true
+        }
+      }
+    },
+    "LR": {
+      "dominance": {
+        "P1": {
+          "anchor": {
+            "met": 0,
+            "n": 38,
+            "bounds_all_target": [
+              0.0,
+              0.0
+            ],
+            "bounds_known_eligible": [
+              0.0,
+              0.0
+            ]
+          },
+          "anchor_first": {
+            "met": 38,
+            "n": 38,
+            "bounds_all_target": [
+              1.0,
+              1.0
+            ]
+          },
+          "official_400_guard": {
+            "met": 33,
+            "n": 38,
+            "bounds_all_target": [
+              0.868421052631579,
+              0.868421052631579
+            ]
+          },
+          "optimistic": {
+            "met": 38,
+            "n": 38,
+            "bounds_all_target": [
+              1.0,
+              1.0
+            ]
+          },
+          "positive_D": {
+            "met": 0,
+            "n": 38,
+            "bounds_all_target": [
+              0.0,
+              0.0
+            ]
+          },
+          "response": {
+            "met": 38,
+            "n": 38,
+            "bounds_all_target": [
+              1.0,
+              1.0
+            ],
+            "bounds_known_eligible": [
+              1.0,
+              1.0
+            ]
+          },
+          "response_first": {
+            "met": 38,
+            "n": 38,
+            "bounds_all_target": [
+              1.0,
+              1.0
+            ]
+          },
+          "zero_D": {
+            "met": 0,
+            "n": 38,
+            "bounds_all_target": [
+              0.0,
+              0.0
+            ]
+          },
+          "target": 38,
+          "n_finite": 38,
+          "missing": {},
+          "known_members": 38,
+          "unknown_eligibility": 0,
+          "unknown_units": [],
+          "eligible_denominator_interval": [
+            38,
+            38
+          ]
+        },
+        "P2": {
+          "anchor": {
+            "met": 1,
+            "n": 21,
+            "bounds_all_target": [
+              0.047619047619047616,
+              0.047619047619047616
+            ],
+            "bounds_known_eligible": [
+              0.047619047619047616,
+              0.047619047619047616
+            ]
+          },
+          "anchor_first": {
+            "met": 20,
+            "n": 21,
+            "bounds_all_target": [
+              0.9523809523809523,
+              0.9523809523809523
+            ]
+          },
+          "official_400_guard": {
+            "met": 0,
+            "n": 21,
+            "bounds_all_target": [
+              0.0,
+              0.0
+            ]
+          },
+          "optimistic": {
+            "met": 21,
+            "n": 21,
+            "bounds_all_target": [
+              1.0,
+              1.0
+            ]
+          },
+          "positive_D": {
+            "met": 0,
+            "n": 21,
+            "bounds_all_target": [
+              0.0,
+              0.0
+            ]
+          },
+          "response": {
+            "met": 20,
+            "n": 21,
+            "bounds_all_target": [
+              0.9523809523809523,
+              0.9523809523809523
+            ],
+            "bounds_known_eligible": [
+              0.9523809523809523,
+              0.9523809523809523
+            ]
+          },
+          "response_first": {
+            "met": 20,
+            "n": 21,
+            "bounds_all_target": [
+              0.9523809523809523,
+              0.9523809523809523
+            ]
+          },
+          "zero_D": {
+            "met": 0,
+            "n": 21,
+            "bounds_all_target": [
+              0.0,
+              0.0
+            ]
+          },
+          "target": 21,
+          "n_finite": 21,
+          "missing": {},
+          "known_members": 21,
+          "unknown_eligibility": 0,
+          "unknown_units": [],
+          "eligible_denominator_interval": [
+            21,
+            21
+          ]
+        },
+        "P3": {
+          "anchor": {
+            "met": 0,
+            "n": 14,
+            "bounds_all_target": [
+              0.0,
+              0.0
+            ],
+            "bounds_known_eligible": [
+              0.0,
+              0.0
+            ]
+          },
+          "anchor_first": {
+            "met": 14,
+            "n": 14,
+            "bounds_all_target": [
+              1.0,
+              1.0
+            ]
+          },
+          "official_400_guard": {
+            "met": 0,
+            "n": 14,
+            "bounds_all_target": [
+              0.0,
+              0.0
+            ]
+          },
+          "optimistic": {
+            "met": 14,
+            "n": 14,
+            "bounds_all_target": [
+              1.0,
+              1.0
+            ]
+          },
+          "positive_D": {
+            "met": 0,
+            "n": 14,
+            "bounds_all_target": [
+              0.0,
+              0.0
+            ]
+          },
+          "response": {
+            "met": 14,
+            "n": 14,
+            "bounds_all_target": [
+              1.0,
+              1.0
+            ],
+            "bounds_known_eligible": [
+              1.0,
+              1.0
+            ]
+          },
+          "response_first": {
+            "met": 14,
+            "n": 14,
+            "bounds_all_target": [
+              1.0,
+              1.0
+            ]
+          },
+          "zero_D": {
+            "met": 0,
+            "n": 14,
+            "bounds_all_target": [
+              0.0,
+              0.0
+            ]
+          },
+          "target": 14,
+          "n_finite": 14,
+          "missing": {},
+          "known_members": 14,
+          "unknown_eligibility": 0,
+          "unknown_units": [],
+          "eligible_denominator_interval": [
+            14,
+            14
+          ]
+        },
+        "P4": {
+          "anchor": {
+            "met": 0,
+            "n": 31,
+            "bounds_all_target": [
+              0.0,
+              0.0
+            ],
+            "bounds_known_eligible": [
+              0.0,
+              0.0
+            ]
+          },
+          "anchor_first": {
+            "met": 31,
+            "n": 31,
+            "bounds_all_target": [
+              1.0,
+              1.0
+            ]
+          },
+          "official_400_guard": {
+            "met": 0,
+            "n": 31,
+            "bounds_all_target": [
+              0.0,
+              0.0
+            ]
+          },
+          "optimistic": {
+            "met": 31,
+            "n": 31,
+            "bounds_all_target": [
+              1.0,
+              1.0
+            ]
+          },
+          "positive_D": {
+            "met": 0,
+            "n": 31,
+            "bounds_all_target": [
+              0.0,
+              0.0
+            ]
+          },
+          "response": {
+            "met": 31,
+            "n": 31,
+            "bounds_all_target": [
+              1.0,
+              1.0
+            ],
+            "bounds_known_eligible": [
+              1.0,
+              1.0
+            ]
+          },
+          "response_first": {
+            "met": 31,
+            "n": 31,
+            "bounds_all_target": [
+              1.0,
+              1.0
+            ]
+          },
+          "zero_D": {
+            "met": 0,
+            "n": 31,
+            "bounds_all_target": [
+              0.0,
+              0.0
+            ]
+          },
+          "target": 31,
+          "n_finite": 31,
+          "missing": {},
+          "known_members": 31,
+          "unknown_eligibility": 0,
+          "unknown_units": [],
+          "eligible_denominator_interval": [
+            31,
+            31
+          ]
+        },
+        "ALL": {
+          "anchor": {
+            "met": 1,
+            "n": 104,
+            "bounds_all_target": [
+              0.009615384615384616,
+              0.009615384615384616
+            ],
+            "bounds_known_eligible": [
+              0.009615384615384616,
+              0.009615384615384616
+            ]
+          },
+          "anchor_first": {
+            "met": 103,
+            "n": 104,
+            "bounds_all_target": [
+              0.9903846153846154,
+              0.9903846153846154
+            ]
+          },
+          "official_400_guard": {
+            "met": 33,
+            "n": 104,
+            "bounds_all_target": [
+              0.3173076923076923,
+              0.3173076923076923
+            ]
+          },
+          "optimistic": {
+            "met": 104,
+            "n": 104,
+            "bounds_all_target": [
+              1.0,
+              1.0
+            ]
+          },
+          "positive_D": {
+            "met": 0,
+            "n": 104,
+            "bounds_all_target": [
+              0.0,
+              0.0
+            ]
+          },
+          "response": {
+            "met": 103,
+            "n": 104,
+            "bounds_all_target": [
+              0.9903846153846154,
+              0.9903846153846154
+            ],
+            "bounds_known_eligible": [
+              0.9903846153846154,
+              0.9903846153846154
+            ],
+            "observed_priceable_majority": true,
+            "primary_majority": true,
+            "missingness_identified_majority": true
+          },
+          "response_first": {
+            "met": 103,
+            "n": 104,
+            "bounds_all_target": [
+              0.9903846153846154,
+              0.9903846153846154
+            ]
+          },
+          "zero_D": {
+            "met": 0,
+            "n": 104,
+            "bounds_all_target": [
+              0.0,
+              0.0
+            ]
+          },
+          "target": 104,
+          "n_finite": 104,
+          "missing": {},
+          "known_members": 104,
+          "unknown_eligibility": 0,
+          "unknown_units": [],
+          "eligible_denominator_interval": [
+            104,
+            104
+          ],
+          "eligible_full_platform_support": true
+        }
+      },
+      "fixed_gain_replacement": {
+        "P1": {
+          "anchor": {
+            "met": 0,
+            "n": 38,
+            "bounds_all_target": [
+              0.0,
+              0.0
+            ],
+            "bounds_known_eligible": [
+              0.0,
+              0.0
+            ]
+          },
+          "anchor_first": {
+            "met": 38,
+            "n": 38,
+            "bounds_all_target": [
+              1.0,
+              1.0
+            ]
+          },
+          "matched_true_cost_worse": {
+            "met": 38,
+            "n": 38,
+            "bounds_all_target": [
+              1.0,
+              1.0
+            ]
+          },
+          "nominal_matched_endpoint_disagreement": {
+            "met": 3,
+            "n": 38,
+            "bounds_all_target": [
+              0.07894736842105263,
+              0.07894736842105263
+            ]
+          },
+          "official_400_guard": {
+            "met": 33,
+            "n": 38,
+            "bounds_all_target": [
+              0.868421052631579,
+              0.868421052631579
+            ]
+          },
+          "optimistic": {
+            "met": 38,
+            "n": 38,
+            "bounds_all_target": [
+              1.0,
+              1.0
+            ]
+          },
+          "positive_D": {
+            "met": 0,
+            "n": 38,
+            "bounds_all_target": [
+              0.0,
+              0.0
+            ]
+          },
+          "response": {
+            "met": 38,
+            "n": 38,
+            "bounds_all_target": [
+              1.0,
+              1.0
+            ],
+            "bounds_known_eligible": [
+              1.0,
+              1.0
+            ]
+          },
+          "response_first": {
+            "met": 38,
+            "n": 38,
+            "bounds_all_target": [
+              1.0,
+              1.0
+            ]
+          },
+          "strict_accept_to_reject": {
+            "met": 35,
+            "n": 38,
+            "bounds_all_target": [
+              0.9210526315789473,
+              0.9210526315789473
+            ],
+            "bounds_known_eligible": [
+              0.9210526315789473,
+              0.9210526315789473
+            ]
+          },
+          "zero_D": {
+            "met": 0,
+            "n": 38,
+            "bounds_all_target": [
+              0.0,
+              0.0
+            ]
+          },
+          "target": 38,
+          "n_finite": 38,
+          "missing": {},
+          "known_members": 38,
+          "unknown_eligibility": 0,
+          "unknown_units": [],
+          "eligible_denominator_interval": [
+            38,
+            38
+          ]
+        },
+        "P2": {
+          "anchor": {
+            "met": 1,
+            "n": 19,
+            "bounds_all_target": [
+              0.047619047619047616,
+              0.14285714285714285
+            ],
+            "bounds_known_eligible": [
+              0.047619047619047616,
+              0.14285714285714285
+            ]
+          },
+          "anchor_first": {
+            "met": 18,
+            "n": 19,
+            "bounds_all_target": [
+              0.8571428571428571,
+              0.9523809523809523
+            ]
+          },
+          "matched_true_cost_worse": {
+            "met": 19,
+            "n": 19,
+            "bounds_all_target": [
+              0.9047619047619048,
+              1.0
+            ]
+          },
+          "nominal_matched_endpoint_disagreement": {
+            "met": 1,
+            "n": 19,
+            "bounds_all_target": [
+              0.047619047619047616,
+              0.14285714285714285
+            ]
+          },
+          "official_400_guard": {
+            "met": 0,
+            "n": 19,
+            "bounds_all_target": [
+              0.0,
+              0.09523809523809523
+            ]
+          },
+          "optimistic": {
+            "met": 19,
+            "n": 19,
+            "bounds_all_target": [
+              0.9047619047619048,
+              1.0
+            ]
+          },
+          "positive_D": {
+            "met": 0,
+            "n": 19,
+            "bounds_all_target": [
+              0.0,
+              0.09523809523809523
+            ]
+          },
+          "response": {
+            "met": 18,
+            "n": 19,
+            "bounds_all_target": [
+              0.8571428571428571,
+              0.9523809523809523
+            ],
+            "bounds_known_eligible": [
+              0.8571428571428571,
+              0.9523809523809523
+            ]
+          },
+          "response_first": {
+            "met": 18,
+            "n": 19,
+            "bounds_all_target": [
+              0.8571428571428571,
+              0.9523809523809523
+            ]
+          },
+          "strict_accept_to_reject": {
+            "met": 17,
+            "n": 19,
+            "bounds_all_target": [
+              0.8095238095238095,
+              0.9047619047619048
+            ],
+            "bounds_known_eligible": [
+              0.8095238095238095,
+              0.9047619047619048
+            ]
+          },
+          "zero_D": {
+            "met": 0,
+            "n": 19,
+            "bounds_all_target": [
+              0.0,
+              0.09523809523809523
+            ]
+          },
+          "target": 21,
+          "n_finite": 19,
+          "missing": {
+            "exact_response_model_path_nonfinite": 2
+          },
+          "known_members": 21,
+          "unknown_eligibility": 0,
+          "unknown_units": [],
+          "eligible_denominator_interval": [
+            21,
+            21
+          ]
+        },
+        "P3": {
+          "anchor": {
+            "met": 0,
+            "n": 14,
+            "bounds_all_target": [
+              0.0,
+              0.0
+            ],
+            "bounds_known_eligible": [
+              0.0,
+              0.0
+            ]
+          },
+          "anchor_first": {
+            "met": 14,
+            "n": 14,
+            "bounds_all_target": [
+              1.0,
+              1.0
+            ]
+          },
+          "matched_true_cost_worse": {
+            "met": 14,
+            "n": 14,
+            "bounds_all_target": [
+              1.0,
+              1.0
+            ]
+          },
+          "nominal_matched_endpoint_disagreement": {
+            "met": 0,
+            "n": 14,
+            "bounds_all_target": [
+              0.0,
+              0.0
+            ]
+          },
+          "official_400_guard": {
+            "met": 0,
+            "n": 14,
+            "bounds_all_target": [
+              0.0,
+              0.0
+            ]
+          },
+          "optimistic": {
+            "met": 14,
+            "n": 14,
+            "bounds_all_target": [
+              1.0,
+              1.0
+            ]
+          },
+          "positive_D": {
+            "met": 0,
+            "n": 14,
+            "bounds_all_target": [
+              0.0,
+              0.0
+            ]
+          },
+          "response": {
+            "met": 14,
+            "n": 14,
+            "bounds_all_target": [
+              1.0,
+              1.0
+            ],
+            "bounds_known_eligible": [
+              1.0,
+              1.0
+            ]
+          },
+          "response_first": {
+            "met": 14,
+            "n": 14,
+            "bounds_all_target": [
+              1.0,
+              1.0
+            ]
+          },
+          "strict_accept_to_reject": {
+            "met": 14,
+            "n": 14,
+            "bounds_all_target": [
+              1.0,
+              1.0
+            ],
+            "bounds_known_eligible": [
+              1.0,
+              1.0
+            ]
+          },
+          "zero_D": {
+            "met": 0,
+            "n": 14,
+            "bounds_all_target": [
+              0.0,
+              0.0
+            ]
+          },
+          "target": 14,
+          "n_finite": 14,
+          "missing": {},
+          "known_members": 14,
+          "unknown_eligibility": 0,
+          "unknown_units": [],
+          "eligible_denominator_interval": [
+            14,
+            14
+          ]
+        },
+        "P4": {
+          "anchor": {
+            "met": 0,
+            "n": 31,
+            "bounds_all_target": [
+              0.0,
+              0.0
+            ],
+            "bounds_known_eligible": [
+              0.0,
+              0.0
+            ]
+          },
+          "anchor_first": {
+            "met": 31,
+            "n": 31,
+            "bounds_all_target": [
+              1.0,
+              1.0
+            ]
+          },
+          "matched_true_cost_worse": {
+            "met": 31,
+            "n": 31,
+            "bounds_all_target": [
+              1.0,
+              1.0
+            ]
+          },
+          "nominal_matched_endpoint_disagreement": {
+            "met": 0,
+            "n": 31,
+            "bounds_all_target": [
+              0.0,
+              0.0
+            ]
+          },
+          "official_400_guard": {
+            "met": 0,
+            "n": 31,
+            "bounds_all_target": [
+              0.0,
+              0.0
+            ]
+          },
+          "optimistic": {
+            "met": 31,
+            "n": 31,
+            "bounds_all_target": [
+              1.0,
+              1.0
+            ]
+          },
+          "positive_D": {
+            "met": 0,
+            "n": 31,
+            "bounds_all_target": [
+              0.0,
+              0.0
+            ]
+          },
+          "response": {
+            "met": 31,
+            "n": 31,
+            "bounds_all_target": [
+              1.0,
+              1.0
+            ],
+            "bounds_known_eligible": [
+              1.0,
+              1.0
+            ]
+          },
+          "response_first": {
+            "met": 31,
+            "n": 31,
+            "bounds_all_target": [
+              1.0,
+              1.0
+            ]
+          },
+          "strict_accept_to_reject": {
+            "met": 31,
+            "n": 31,
+            "bounds_all_target": [
+              1.0,
+              1.0
+            ],
+            "bounds_known_eligible": [
+              1.0,
+              1.0
+            ]
+          },
+          "zero_D": {
+            "met": 0,
+            "n": 31,
+            "bounds_all_target": [
+              0.0,
+              0.0
+            ]
+          },
+          "target": 31,
+          "n_finite": 31,
+          "missing": {},
+          "known_members": 31,
+          "unknown_eligibility": 0,
+          "unknown_units": [],
+          "eligible_denominator_interval": [
+            31,
+            31
+          ]
+        },
+        "ALL": {
+          "anchor": {
+            "met": 1,
+            "n": 102,
+            "bounds_all_target": [
+              0.009615384615384616,
+              0.028846153846153848
+            ],
+            "bounds_known_eligible": [
+              0.009615384615384616,
+              0.028846153846153848
+            ]
+          },
+          "anchor_first": {
+            "met": 101,
+            "n": 102,
+            "bounds_all_target": [
+              0.9711538461538461,
+              0.9903846153846154
+            ]
+          },
+          "matched_true_cost_worse": {
+            "met": 102,
+            "n": 102,
+            "bounds_all_target": [
+              0.9807692307692307,
+              1.0
+            ]
+          },
+          "nominal_matched_endpoint_disagreement": {
+            "met": 4,
+            "n": 102,
+            "bounds_all_target": [
+              0.038461538461538464,
+              0.057692307692307696
+            ]
+          },
+          "official_400_guard": {
+            "met": 33,
+            "n": 102,
+            "bounds_all_target": [
+              0.3173076923076923,
+              0.33653846153846156
+            ]
+          },
+          "optimistic": {
+            "met": 102,
+            "n": 102,
+            "bounds_all_target": [
+              0.9807692307692307,
+              1.0
+            ]
+          },
+          "positive_D": {
+            "met": 0,
+            "n": 102,
+            "bounds_all_target": [
+              0.0,
+              0.019230769230769232
+            ]
+          },
+          "response": {
+            "met": 101,
+            "n": 102,
+            "bounds_all_target": [
+              0.9711538461538461,
+              0.9903846153846154
+            ],
+            "bounds_known_eligible": [
+              0.9711538461538461,
+              0.9903846153846154
+            ],
+            "observed_priceable_majority": true,
+            "primary_majority": true,
+            "missingness_identified_majority": true
+          },
+          "response_first": {
+            "met": 101,
+            "n": 102,
+            "bounds_all_target": [
+              0.9711538461538461,
+              0.9903846153846154
+            ]
+          },
+          "strict_accept_to_reject": {
+            "met": 97,
+            "n": 102,
+            "bounds_all_target": [
+              0.9326923076923077,
+              0.9519230769230769
+            ],
+            "bounds_known_eligible": [
+              0.9326923076923077,
+              0.9519230769230769
+            ],
+            "observed_priceable_majority": true,
+            "primary_majority": true,
+            "missingness_identified_majority": true
+          },
+          "zero_D": {
+            "met": 0,
+            "n": 102,
+            "bounds_all_target": [
+              0.0,
+              0.019230769230769232
+            ]
+          },
+          "target": 104,
+          "n_finite": 102,
+          "missing": {
+            "exact_response_model_path_nonfinite": 2
+          },
+          "known_members": 104,
+          "unknown_eligibility": 0,
+          "unknown_units": [],
+          "eligible_denominator_interval": [
+            104,
+            104
+          ],
+          "eligible_full_platform_support": true
+        }
+      }
+    }
+  },
+  "5_residual": {
+    "p2_full_coverage": 1.0,
+    "redesign_target": 864,
+    "finite": 862,
+    "missing": {
+      "direct_endpoint_nonfinite": 2
+    },
+    "harm_by_scope": {
+      "P2_DeepONet": {
+        "target": 13,
+        "unknown_harm": 0,
+        "eligible_denominator_interval": [
+          13,
+          13
+        ],
+        "finite": 13,
+        "anchor_dominant": 12,
+        "response_dominant": 0,
+        "signed_response_median": 0.024663348963830975,
+        "signed_anchor_median": -1.087773479324008
+      },
+      "P2_other": {
+        "target": 0,
+        "unknown_harm": 0,
+        "eligible_denominator_interval": [
+          0,
+          0
+        ],
+        "finite": 0,
+        "anchor_dominant": 0,
+        "response_dominant": 0,
+        "signed_response_median": null,
+        "signed_anchor_median": null
+      },
+      "P1_P3_P4": {
+        "target": 0,
+        "unknown_harm": 0,
+        "eligible_denominator_interval": [
+          0,
+          0
+        ],
+        "finite": 0,
+        "anchor_dominant": 0,
+        "response_dominant": 0,
+        "signed_response_median": null,
+        "signed_anchor_median": null
+      }
+    },
+    "anchor_hazard_target": 13,
+    "anchor_hazard_defined": 13,
+    "anchor_hits": 12,
+    "unknown_harm": 0,
+    "anchor_hazard_denominator_interval": [
+      13,
+      13
+    ],
+    "anchor_bounds": [
+      0.9230769230769231,
+      0.9230769230769231
+    ],
+    "observed_priceable_anchor_majority": true,
+    "anchor_primary": true,
+    "tier_medians": {
+      "EP3": {
+        "n_deep": 12,
+        "n_other": 24,
+        "deep": 0.04412918092400294,
+        "other": 0.0009237216851523029
+      },
+      "EP4": {
+        "n_deep": 12,
+        "n_other": 24,
+        "deep": 0.061111619584159296,
+        "other": 0.0008898795146297755
+      },
+      "LOG0": {
+        "n_deep": 12,
+        "n_other": 24,
+        "deep": 7.122380584203258e-17,
+        "other": 0.0
+      },
+      "LOG2": {
+        "n_deep": 12,
+        "n_other": 24,
+        "deep": 0.472682235673628,
+        "other": 0.004650947384838582
+      },
+      "LOG3": {
+        "n_deep": 12,
+        "n_other": 24,
+        "deep": 1.080013183101685,
+        "other": 0.002908504024639307
+      },
+      "LOG4": {
+        "n_deep": 12,
+        "n_other": 24,
+        "deep": 0.2775005372779088,
+        "other": 0.0015215813029274866
+      }
+    },
+    "common_eligible_tiers": 6,
+    "ratio": 138.47451972729493,
+    "ratio_met": true
+  },
+  "price_row_count": 2868,
+  "complete_rows": 2824,
+  "status_inventory": {
+    "complete": 2824,
+    "model_path_nonfinite": 10,
+    "direct_endpoint_nonfinite": 34
+  },
+  "priceable_with_official_400_guard": 220
+}

@@ -1,0 +1,94 @@
+code_sources:
+  recipes:
+    path: pde_control/e10/platforms/positive.py
+    sha256: 5197862e1ef05a841de5e621bbea7741ff93c9879063f66aa9038fb86efa86e6
+parameters:
+  recipes:
+    P1:
+      deeponet:
+        architecture: deeponet
+        epochs: 500
+        batch_size: 256
+        width: 128
+        dtype: float64
+        schedule_rows: null
+      fno:
+        architecture: fno
+        epochs: 500
+        batch_size: 256
+        width: 64
+        dtype: float64
+        schedule_rows: null
+      unet:
+        architecture: unet
+        epochs: 500
+        batch_size: 256
+        width: 32
+        dtype: float64
+        schedule_rows: null
+    P2:
+      deeponet:
+        architecture: deeponet
+        epochs: 2000
+        batch_size: 256
+        width: 128
+        dtype: float64
+        schedule_rows: null
+      fno:
+        architecture: fno
+        epochs: 500
+        batch_size: 256
+        width: 64
+        dtype: float64
+        schedule_rows: null
+      unet:
+        architecture: unet
+        epochs: 500
+        batch_size: 256
+        width: 32
+        dtype: float64
+        schedule_rows: null
+    P3:
+      deeponet:
+        architecture: deeponet
+        epochs: 500
+        batch_size: 256
+        width: 128
+        dtype: float64
+        schedule_rows: null
+      fno:
+        architecture: fno
+        epochs: 500
+        batch_size: 256
+        width: 64
+        dtype: float64
+        schedule_rows: null
+      unet:
+        architecture: unet
+        epochs: 500
+        batch_size: 256
+        width: 32
+        dtype: float64
+        schedule_rows: null
+    P4:
+      deeponet:
+        architecture: deeponet
+        epochs: 500
+        batch_size: 256
+        width: 128
+        dtype: float64
+        schedule_rows: null
+      fno:
+        architecture: fno
+        epochs: 500
+        batch_size: 256
+        width: 64
+        dtype: float64
+        schedule_rows: null
+      unet:
+        architecture: unet
+        epochs: 500
+        batch_size: 256
+        width: 32
+        dtype: float64
+        schedule_rows: null

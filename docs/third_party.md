@@ -1,0 +1,9 @@
+# Licensing and provenance
+
+The [MIT license](../LICENSE) covers the project source. The [CC BY 4.0 notice](../LICENSE-DATA) covers the project's original data, weights, figures and results. Each volume includes the attribution and license notice. Cite the paper and identify the version or revision used. [Citation information](../CITATION.cff)
+
+The scientific modules, figure scripts, bundled figure exports and quick-tour data come from the project's implementation, manuscript and simulations. The paper figure PDFs embed 24 subsets of STIXGeneral Regular, Italic and Bold. The SIL Open Font License permits embedding fonts in documents. The embedded font subsets retain their upstream terms, and the distribution contains no separate font files. Text and artwork retain the project artwork license. [SIL embedding guidance](https://openfontlicense.org/ofl-faq/) · [Matplotlib 3.11.2 STIX notice](https://github.com/matplotlib/matplotlib/blob/v3.11.2/lib/matplotlib/mpl-data/fonts/ttf/LICENSE_STIX)
+
+Environment locks identify upstream runtime packages, including Python, NumPy, SciPy, PyTorch, Matplotlib and PDFium. Installing from the lock fetches the upstream distributions and their notices. The package metadata or upstream source governs each dependency. The NVIDIA CUDA base image and CUDA wheels have separate vendor terms. The published repository provides the build recipe and lock, with no CUDA binaries bundled. [Matplotlib terms](https://matplotlib.org/stable/project/license.html) · [NVIDIA CUDA terms](https://docs.nvidia.com/cuda/eula/index.html) · [NVIDIA container license](https://developer.nvidia.com/ngc/nvidia-deep-learning-container-license)
+
+The figure style credits four colors drawn from Paul Tol's published palettes. [Paul Tol's palettes](https://sronpersonalpages.nl/~pault/)

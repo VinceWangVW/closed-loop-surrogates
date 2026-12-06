@@ -1,0 +1,105 @@
+{
+  "P1": {
+    "sigma": [
+      0.0025,
+      0.0158,
+      0.04
+    ],
+    "sources": {
+      "runs/e10/stage0/calibration/P1/decisions/sigma_bands.json": "93c4e6c02815730fcea25090d9053660ff60baedab429f7df4a016e6244706a9",
+      "runs/e10/stage0/platforms/p1/admission/attempt01.json": "7c218e5f9297f20ab1553f8f74960d4b42b492f91ebffcc5dfe6beec2b0b8ed4"
+    },
+    "specification": {
+      "dt": 0.01,
+      "information_source": "truth",
+      "method": "exact_discrete_map",
+      "modes": 64
+    }
+  },
+  "P2": {
+    "sigma": [
+      0.009,
+      0.027,
+      0.081
+    ],
+    "sources": {
+      "runs/e10/stage0/calibration/P2/decisions/sigma_bands.json": "bb752d50f69bbfa3081961713a3d530a0bca38e3475e088b1965dc09bb8a43c0",
+      "runs/e10/stage0/platforms/p2/admission/attempt01.json": "9cf6f42f9d002d00279d6ed0ab60526322e2dec2a003337be4130f0701c7a335"
+    },
+    "specification": {
+      "beta": 30.0,
+      "dt": 0.01,
+      "information_source": "truth",
+      "method": "etdrk4",
+      "modes": 64,
+      "points": 129,
+      "substeps": 16
+    }
+  },
+  "P3": {
+    "sigma": [
+      0.002,
+      0.006,
+      0.018
+    ],
+    "sources": {
+      "runs/e10/stage0/calibration/P3/decisions/sigma_bands.json": "4bf9dcdbfbe6bb26b9c45160e0c7456e131ae89dc01abded5e6bd782fac7388d",
+      "runs/e10/stage0/platforms/p3/admission/attempt02.json": "1dc2162b09748dd297ccf19255c635ed7a139f325ce956055696a62082f0bdd3"
+    },
+    "specification": {
+      "action_weight": 0.025,
+      "actuator_count": 4,
+      "actuator_width": 0.4,
+      "coordinates": "periodic_grid_values",
+      "dt": 0.1,
+      "equation": "burgers",
+      "gaussian_kernel": "exp(-0.5 * (shortest_periodic_distance / width)**2)",
+      "initial_bandwidth": 3.0,
+      "initial_rms": 0.6,
+      "integrator": "held-input Fourier ETDRK4, strict two-thirds nonlinear cutoff",
+      "length": 6.283185307179586,
+      "old_attempt": 2,
+      "old_controller": "scaled full-state origin-linearized DARE gain",
+      "old_correction_reason": "insufficient_improvement_space",
+      "old_gain_fraction": 0.42,
+      "platform": "P3",
+      "points": 64,
+      "selected_old_gain_fraction": 0.24,
+      "substeps": 2,
+      "viscosity": 0.1
+    }
+  },
+  "P4": {
+    "sigma": [
+      0.002,
+      0.006,
+      0.018
+    ],
+    "sources": {
+      "runs/e10/stage0/calibration/P4/decisions/sigma_bands.json": "de5c81bff6b74ff9071ca7c2f26747c34f73ec172a04fb6df73ab5f19fb13dfc",
+      "runs/e10/stage0/platforms/p4/admission/attempt02.json": "80b3a507e5404cf104dea357ee82e7bbe001b55d2024c5b5781107e17e2f426a"
+    },
+    "specification": {
+      "action_weight": 0.04,
+      "actuator_count": 8,
+      "actuator_width": 0.8,
+      "coordinates": "periodic_grid_values",
+      "dt": 0.25,
+      "equation": "ks",
+      "gaussian_kernel": "exp(-0.5 * (shortest_periodic_distance / width)**2)",
+      "initial_bandwidth": 3.0,
+      "initial_rms": 0.85,
+      "integrator": "held-input Fourier ETDRK4, strict two-thirds nonlinear cutoff",
+      "length": 22.0,
+      "old_attempt": 2,
+      "old_controller": "scaled full-state origin-linearized DARE gain",
+      "old_correction_reason": "insufficient_improvement_space",
+      "old_gain_fraction": 0.62,
+      "platform": "P4",
+      "points": 64,
+      "selected_old_gain_fraction": 0.4,
+      "substeps": 4,
+      "viscosity": 1.0
+    }
+  }
+}

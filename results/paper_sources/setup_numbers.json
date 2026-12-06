@@ -1,0 +1,516 @@
+{
+  "P1.action_weight": {
+    "source": "pde_control/platform.py",
+    "source_sha256": "4a40408dff9fe15a8b0a1a328171308ee5304cded68ea27662dd0688399bf441",
+    "value": 2e-05
+  },
+  "P1.actuator_center_first": {
+    "source": "pde_control/platform.py",
+    "source_sha256": "4a40408dff9fe15a8b0a1a328171308ee5304cded68ea27662dd0688399bf441",
+    "value": 0.23
+  },
+  "P1.actuator_center_second": {
+    "source": "pde_control/platform.py",
+    "source_sha256": "4a40408dff9fe15a8b0a1a328171308ee5304cded68ea27662dd0688399bf441",
+    "value": 0.51
+  },
+  "P1.actuator_center_third": {
+    "source": "pde_control/platform.py",
+    "source_sha256": "4a40408dff9fe15a8b0a1a328171308ee5304cded68ea27662dd0688399bf441",
+    "value": 0.78
+  },
+  "P1.actuator_count": {
+    "source": "pde_control/platform.py",
+    "source_sha256": "4a40408dff9fe15a8b0a1a328171308ee5304cded68ea27662dd0688399bf441",
+    "value": 3
+  },
+  "P1.actuator_width": {
+    "source": "pde_control/platform.py",
+    "source_sha256": "4a40408dff9fe15a8b0a1a328171308ee5304cded68ea27662dd0688399bf441",
+    "value": 0.05
+  },
+  "P1.initial_covariance_power": {
+    "source": "pde_control/platform.py",
+    "source_sha256": "4a40408dff9fe15a8b0a1a328171308ee5304cded68ea27662dd0688399bf441",
+    "value": -2
+  },
+  "P1.initial_covariance_shift": {
+    "source": "pde_control/platform.py",
+    "source_sha256": "4a40408dff9fe15a8b0a1a328171308ee5304cded68ea27662dd0688399bf441",
+    "value": 9
+  },
+  "P1.log_action_sigma_scale": {
+    "source": "pde_control/e10/platforms/sampling.py",
+    "source_sha256": "5ef2dd74261fc1a707d3670fcafb3eb36ec790d85ad22464980429aa1300cfb1",
+    "value": 22.118
+  },
+  "P1.log_process_noise_std": {
+    "source": "pde_control/e10/platforms/sampling.py",
+    "source_sha256": "5ef2dd74261fc1a707d3670fcafb3eb36ec790d85ad22464980429aa1300cfb1",
+    "value": 2.805e-05
+  },
+  "P1.old_pole_first": {
+    "source": "pde_control/platform.py",
+    "source_sha256": "4a40408dff9fe15a8b0a1a328171308ee5304cded68ea27662dd0688399bf441",
+    "value": 0.9
+  },
+  "P1.old_pole_second": {
+    "source": "pde_control/platform.py",
+    "source_sha256": "4a40408dff9fe15a8b0a1a328171308ee5304cded68ea27662dd0688399bf441",
+    "value": 0.95
+  },
+  "P1.old_pole_third": {
+    "source": "pde_control/platform.py",
+    "source_sha256": "4a40408dff9fe15a8b0a1a328171308ee5304cded68ea27662dd0688399bf441",
+    "value": 0.5
+  },
+  "P1.reaction": {
+    "source": "pde_control/platform.py",
+    "source_sha256": "4a40408dff9fe15a8b0a1a328171308ee5304cded68ea27662dd0688399bf441",
+    "value": 48
+  },
+  "P1.state_weight": {
+    "source": "pde_control/platform.py",
+    "source_sha256": "4a40408dff9fe15a8b0a1a328171308ee5304cded68ea27662dd0688399bf441",
+    "value": 1
+  },
+  "P2.log_action_sigma_scale": {
+    "source": "pde_control/e10/platforms/sampling.py",
+    "source_sha256": "5ef2dd74261fc1a707d3670fcafb3eb36ec790d85ad22464980429aa1300cfb1",
+    "value": 22.118
+  },
+  "P2.log_process_noise_std": {
+    "source": "pde_control/e10/platforms/sampling.py",
+    "source_sha256": "5ef2dd74261fc1a707d3670fcafb3eb36ec790d85ad22464980429aa1300cfb1",
+    "value": 2.805e-05
+  },
+  "P2.nonlinear_projection": {
+    "source": "pde_control/e3/l4/platform.py:40",
+    "source_sha256": "d807dd41ba49b62b29e77dabcc594c2e81afe5963dd5b00e45497fd73c97fc9d",
+    "value": "129-point sine projection"
+  },
+  "P3.log_action_sigma_scale": {
+    "source": "pde_control/e10/platforms/sampling.py",
+    "source_sha256": "5ef2dd74261fc1a707d3670fcafb3eb36ec790d85ad22464980429aa1300cfb1",
+    "value": 0.6063533469716207
+  },
+  "P3.log_process_noise_std": {
+    "source": "pde_control/e10/platforms/sampling.py",
+    "source_sha256": "5ef2dd74261fc1a707d3670fcafb3eb36ec790d85ad22464980429aa1300cfb1",
+    "value": 0.0006
+  },
+  "P4.log_action_sigma_scale": {
+    "source": "pde_control/e10/platforms/sampling.py",
+    "source_sha256": "5ef2dd74261fc1a707d3670fcafb3eb36ec790d85ad22464980429aa1300cfb1",
+    "value": 0.8713616713476572
+  },
+  "P4.log_process_noise_std": {
+    "source": "pde_control/e10/platforms/sampling.py",
+    "source_sha256": "5ef2dd74261fc1a707d3670fcafb3eb36ec790d85ad22464980429aa1300cfb1",
+    "value": 0.00085
+  },
+  "adam_beta1": {
+    "source": "pde_control/e10/models/training.py",
+    "source_sha256": "3456943d2b5738ceb15051efa2210118ff6f91d66dd10bb9609d8c25dd4e7897",
+    "value": 0.9
+  },
+  "adam_beta2": {
+    "source": "pde_control/e10/models/training.py",
+    "source_sha256": "3456943d2b5738ceb15051efa2210118ff6f91d66dd10bb9609d8c25dd4e7897",
+    "value": 0.999
+  },
+  "deeponet_layers": {
+    "source": "pde_control/e10/models/networks.py",
+    "source_sha256": "cffdca4c0805c6dabfeae857350b3e781db63a992f7b108131d76614242b80e2",
+    "value": 2
+  },
+  "deeponet_output": {
+    "source": "pde_control/e10/models/networks.py",
+    "source_sha256": "cffdca4c0805c6dabfeae857350b3e781db63a992f7b108131d76614242b80e2",
+    "value": 64
+  },
+  "deeponet_width": {
+    "source": "pde_control/e10/platforms/positive.py",
+    "source_sha256": "e2073ce18f53dbf16864dbce1ca3c22a358f1648eb6520b56cb28db530e00fff",
+    "value": 128
+  },
+  "default_epochs": {
+    "source": "pde_control/e10/production_science.py",
+    "source_sha256": "617d98760dc6b61ccc167f2120e65926c45cb84c6399fd0a8700d0879a411496",
+    "value": 500
+  },
+  "deployment_minimum_scope": {
+    "source": "pde_control/e11/analysis/rules.py:96",
+    "source_sha256": "af6cf311fb3c0d648ca600ebe6e5d840936288b5b431616ec33bfb1a9703e885",
+    "value": "Excited candidate model designs"
+  },
+  "dpc_final_rate": {
+    "source": "pde_control/e10/controllers/dpc.py",
+    "source_sha256": "ca7d2b726cd9dbfbe0d0a48de8adfc0d43616914dd71ba283ab54cdca4895b5a",
+    "value": 0.001
+  },
+  "dpc_first_schedule": {
+    "source": "pde_control/e10/controllers/dpc.py",
+    "source_sha256": "ca7d2b726cd9dbfbe0d0a48de8adfc0d43616914dd71ba283ab54cdca4895b5a",
+    "value": 500
+  },
+  "dpc_horizon": {
+    "source": "pde_control/e10/controllers/dpc.py",
+    "source_sha256": "ca7d2b726cd9dbfbe0d0a48de8adfc0d43616914dd71ba283ab54cdca4895b5a",
+    "value": 50
+  },
+  "dpc_initial_rate": {
+    "source": "pde_control/e10/controllers/dpc.py",
+    "source_sha256": "ca7d2b726cd9dbfbe0d0a48de8adfc0d43616914dd71ba283ab54cdca4895b5a",
+    "value": 0.01
+  },
+  "dpc_iterations": {
+    "source": "pde_control/e10/controllers/dpc.py",
+    "source_sha256": "ca7d2b726cd9dbfbe0d0a48de8adfc0d43616914dd71ba283ab54cdca4895b5a",
+    "value": 1000
+  },
+  "dpc_mid_rate": {
+    "source": "pde_control/e10/controllers/dpc.py",
+    "source_sha256": "ca7d2b726cd9dbfbe0d0a48de8adfc0d43616914dd71ba283ab54cdca4895b5a",
+    "value": 0.003
+  },
+  "dpc_second_schedule": {
+    "source": "pde_control/e10/controllers/dpc.py",
+    "source_sha256": "ca7d2b726cd9dbfbe0d0a48de8adfc0d43616914dd71ba283ab54cdca4895b5a",
+    "value": 750
+  },
+  "fig3_marker_upper_clip": {
+    "source": "paper/figures/make_prediction.py:clip",
+    "source_sha256": "7040acec256d8364ebce75ecbfa15f621d56bc070fb2b142f01216133d85be13",
+    "value": 5.82
+  },
+  "fig5_closed_loop_normalization_steps": {
+    "source": "paper/figures/make_pde.py",
+    "source_sha256": "9ab3b4e4a65694642481cbbd2aad969f4639a3e0f9e5f203c80947c4dd917fc5",
+    "value": 40
+  },
+  "fno_fourier_layers": {
+    "source": "pde_control/models.py",
+    "source_sha256": "31425a184432c89699455092bd38659fea22ea62b9c43df01e13502344cef680",
+    "value": 4
+  },
+  "fno_modes": {
+    "source": "pde_control/models.py",
+    "source_sha256": "31425a184432c89699455092bd38659fea22ea62b9c43df01e13502344cef680",
+    "value": 16
+  },
+  "fno_padding": {
+    "source": "pde_control/models.py",
+    "source_sha256": "31425a184432c89699455092bd38659fea22ea62b9c43df01e13502344cef680",
+    "value": 8
+  },
+  "fno_projection_width": {
+    "source": "pde_control/e10/models/networks.py",
+    "source_sha256": "cffdca4c0805c6dabfeae857350b3e781db63a992f7b108131d76614242b80e2",
+    "value": 128
+  },
+  "fno_width": {
+    "source": "pde_control/e10/platforms/positive.py",
+    "source_sha256": "e2073ce18f53dbf16864dbce1ca3c22a358f1648eb6520b56cb28db530e00fff",
+    "value": 64
+  },
+  "guard_steps": {
+    "source": "pde_control/e10/platforms/__init__.py",
+    "source_sha256": "aa078a39f09978e2a6551eb98aeeddfb564ec1bb95b7257f51b083d290ded018",
+    "value": 400
+  },
+  "harmful_relative_increase": {
+    "source": "pde_control/e10/analysis/claims.py",
+    "source_sha256": "98106ba01af84b659c3d5ec9330a682ea77046feeb95928d6d1cfe6be02705d6",
+    "value": 0.01
+  },
+  "historical_normalized_loss_cutoff": {
+    "source": "pde_control/e9/l1/rows.py:74",
+    "source_sha256": "a7f03992b56c69f0f7411f7218b540c88af17ee748ba0f96d37c1b0e01296844",
+    "value": 0.05
+  },
+  "initials": {
+    "source": "pde_control/e10/platforms/__init__.py",
+    "source_sha256": "aa078a39f09978e2a6551eb98aeeddfb564ec1bb95b7257f51b083d290ded018",
+    "value": 256
+  },
+  "kappa_lower": {
+    "source": "docs/e11/analysis/oned_config.json",
+    "source_sha256": "752e3a05c90ce7e912261321bb49ab28685d5b9753b018ab08856819be0b4dfd",
+    "value": 0.31
+  },
+  "learning_rate": {
+    "source": "pde_control/e10/models/training.py",
+    "source_sha256": "3456943d2b5738ceb15051efa2210118ff6f91d66dd10bb9609d8c25dd4e7897",
+    "value": 0.001
+  },
+  "learning_rate_drop_1": {
+    "source": "pde_control/e10/models/training.py",
+    "source_sha256": "3456943d2b5738ceb15051efa2210118ff6f91d66dd10bb9609d8c25dd4e7897",
+    "value": 0.5
+  },
+  "learning_rate_drop_2": {
+    "source": "pde_control/e10/models/training.py",
+    "source_sha256": "3456943d2b5738ceb15051efa2210118ff6f91d66dd10bb9609d8c25dd4e7897",
+    "value": 0.75
+  },
+  "learning_rate_drop_3": {
+    "source": "pde_control/e10/models/training.py",
+    "source_sha256": "3456943d2b5738ceb15051efa2210118ff6f91d66dd10bb9609d8c25dd4e7897",
+    "value": 0.9
+  },
+  "log_excitation_law": {
+    "source": "pde_control/platform.py:generate_data and pde_control/e10/platforms/sampling.py:_paths",
+    "value": "Gaussian, untruncated"
+  },
+  "log_noise_historical_state_scale": {
+    "source": "pde_control/platform.py",
+    "source_sha256": "4a40408dff9fe15a8b0a1a328171308ee5304cded68ea27662dd0688399bf441",
+    "value": 0.02805
+  },
+  "log_noise_role": {
+    "source": "pde_control/e10/platforms/sampling.py:30",
+    "source_sha256": "5ef2dd74261fc1a707d3670fcafb3eb36ec790d85ad22464980429aa1300cfb1",
+    "value": "Process disturbance carried into the next step"
+  },
+  "log_periodic_process_noise_fraction": {
+    "source": "pde_control/e10/platforms/sampling.py",
+    "source_sha256": "5ef2dd74261fc1a707d3670fcafb3eb36ec790d85ad22464980429aa1300cfb1",
+    "value": 0.001
+  },
+  "log_steps": {
+    "source": "pde_control/e10/platforms/sampling.py",
+    "source_sha256": "5ef2dd74261fc1a707d3670fcafb3eb36ec790d85ad22464980429aa1300cfb1",
+    "value": 100
+  },
+  "lr_dirichlet_mode_count": {
+    "source": "pde_control/e10/controllers/lr.py:27",
+    "source_sha256": "2022cd861c167b4f1c5eae5135ec682e7135d60512e5e1fb1d0a7d921ccb888f",
+    "value": 8
+  },
+  "lr_initial_radius": {
+    "source": "pde_control/e10/controllers/lr.py",
+    "source_sha256": "2022cd861c167b4f1c5eae5135ec682e7135d60512e5e1fb1d0a7d921ccb888f",
+    "value": 0.5
+  },
+  "lr_max_iters": {
+    "source": "pde_control/e10/controllers/lr.py",
+    "source_sha256": "2022cd861c167b4f1c5eae5135ec682e7135d60512e5e1fb1d0a7d921ccb888f",
+    "value": 20
+  },
+  "lr_periodic_harmonic_pairs": {
+    "source": "pde_control/e10/controllers/lr.py:25",
+    "source_sha256": "2022cd861c167b4f1c5eae5135ec682e7135d60512e5e1fb1d0a7d921ccb888f",
+    "value": 8
+  },
+  "lr_radius_damping": {
+    "source": "pde_control/e10/controllers/lr.py",
+    "source_sha256": "2022cd861c167b4f1c5eae5135ec682e7135d60512e5e1fb1d0a7d921ccb888f",
+    "value": 0.5
+  },
+  "lr_stopping_rel_change": {
+    "source": "pde_control/e10/controllers/lr.py",
+    "source_sha256": "2022cd861c167b4f1c5eae5135ec682e7135d60512e5e1fb1d0a7d921ccb888f",
+    "value": 0.01
+  },
+  "lr_training_states": {
+    "source": "pde_control/e10/controllers/lr.py",
+    "source_sha256": "2022cd861c167b4f1c5eae5135ec682e7135d60512e5e1fb1d0a7d921ccb888f",
+    "value": 3000
+  },
+  "max_harm_cluster_upper95": {
+    "source": "docs/e11/analysis/oned_config.json",
+    "source_sha256": "752e3a05c90ce7e912261321bb49ab28685d5b9753b018ab08856819be0b4dfd",
+    "value": 0.05
+  },
+  "max_kappa_denominator_relative_se": {
+    "source": "docs/e11/analysis/oned_config.json",
+    "source_sha256": "752e3a05c90ce7e912261321bb49ab28685d5b9753b018ab08856819be0b4dfd",
+    "value": 0.3
+  },
+  "members": {
+    "source": "pde_control/e10/production_science.py",
+    "source_sha256": "617d98760dc6b61ccc167f2120e65926c45cb84c6399fd0a8700d0879a411496",
+    "value": 5
+  },
+  "min_debiased_deployment_fraction": {
+    "source": "docs/e11/analysis/oned_config.json",
+    "source_sha256": "752e3a05c90ce7e912261321bb49ab28685d5b9753b018ab08856819be0b4dfd",
+    "value": 0.5
+  },
+  "min_harmful_clusters_for_transfer_validity": {
+    "source": "docs/e11/analysis/oned_config.json",
+    "source_sha256": "752e3a05c90ce7e912261321bb49ab28685d5b9753b018ab08856819be0b4dfd",
+    "value": 10
+  },
+  "min_prediction_class_count": {
+    "source": "docs/e11/analysis/oned_config.json",
+    "source_sha256": "752e3a05c90ce7e912261321bb49ab28685d5b9753b018ab08856819be0b4dfd",
+    "value": 10
+  },
+  "min_predictive_balanced_accuracy": {
+    "source": "docs/e11/analysis/oned_config.json",
+    "source_sha256": "752e3a05c90ce7e912261321bb49ab28685d5b9753b018ab08856819be0b4dfd",
+    "value": 0.8
+  },
+  "min_proportion_of_available_gain": {
+    "source": "docs/e11/analysis/oned_config.json",
+    "source_sha256": "752e3a05c90ce7e912261321bb49ab28685d5b9753b018ab08856819be0b4dfd",
+    "value": 0.5
+  },
+  "minibatch": {
+    "source": "pde_control/e10/production_science.py",
+    "source_sha256": "617d98760dc6b61ccc167f2120e65926c45cb84c6399fd0a8700d0879a411496",
+    "value": 256
+  },
+  "model_training_dtype": {
+    "source": "pde_control/e10/models/training.py",
+    "source_sha256": "3456943d2b5738ceb15051efa2210118ff6f91d66dd10bb9609d8c25dd4e7897",
+    "value": "float64"
+  },
+  "mpc_divergence_guard_steps": {
+    "source": "pde_control/e10/production_science.py",
+    "source_sha256": "71193f44992282822dbbd3fafa24ea6a343306735598555f410c5a2b107c1a83",
+    "value": 50
+  },
+  "mpc_horizon": {
+    "source": "pde_control/e10/controllers/mpc.py",
+    "source_sha256": "20f7b7ea4132dd7a2e943f26c90e046ddde2c8333efcd7575b910a816cc09d45",
+    "value": 15
+  },
+  "mpc_initials": {
+    "source": "pde_control/e10/platforms/__init__.py",
+    "source_sha256": "aa078a39f09978e2a6551eb98aeeddfb564ec1bb95b7257f51b083d290ded018",
+    "value": 64
+  },
+  "mpc_iterations": {
+    "source": "pde_control/e10/controllers/mpc.py",
+    "source_sha256": "20f7b7ea4132dd7a2e943f26c90e046ddde2c8333efcd7575b910a816cc09d45",
+    "value": 64
+  },
+  "mpc_prediction_features": {
+    "source": "pde_control/e10/analysis/claims.py:c11",
+    "source_sha256": "98106ba01af84b659c3d5ec9330a682ea77046feeb95928d6d1cfe6be02705d6",
+    "value": "Response agreement and on-graph state-part error on P2–P4"
+  },
+  "mpc_step_size": {
+    "source": "pde_control/e10/controllers/mpc.py",
+    "source_sha256": "20f7b7ea4132dd7a2e943f26c90e046ddde2c8333efcd7575b910a816cc09d45",
+    "value": 0.03
+  },
+  "near_excess_threshold": {
+    "source": "pde_control/e10/analysis/claims.py",
+    "source_sha256": "98106ba01af84b659c3d5ec9330a682ea77046feeb95928d6d1cfe6be02705d6",
+    "value": 0.064
+  },
+  "one_sided_alpha": {
+    "source": "docs/e11/analysis/oned_config.json",
+    "source_sha256": "752e3a05c90ce7e912261321bb49ab28685d5b9753b018ab08856819be0b4dfd",
+    "value": 0.05
+  },
+  "p2_deeponet_epochs": {
+    "source": "pde_control/e10/production_science.py",
+    "source_sha256": "617d98760dc6b61ccc167f2120e65926c45cb84c6399fd0a8700d0879a411496",
+    "value": 2000
+  },
+  "periodic_log_action_scale_reference": {
+    "source": "pde_control/e10/platforms/sampling.py:action_scale",
+    "source_sha256": "5ef2dd74261fc1a707d3670fcafb3eb36ec790d85ad22464980429aa1300cfb1",
+    "value": "Action RMS of the initial feedback gain"
+  },
+  "periodic_nonlinear_dealiasing": {
+    "source": "pde_control/e10/platforms/periodic.py",
+    "source_sha256": "dc868078595f98a8097c431c834facfd5bd81b31ca742668a6bbfaf3680eb965",
+    "value": "2/3 rule"
+  },
+  "production_gpu_memory_gb": {
+    "source": ".coordination/e10/ops/stage2_opening_hardware_probe.json",
+    "source_sha256": "45d2fd02545bc8816753f9b4ee3aad3239fe2ad028fae244db2ca3839839080d",
+    "value": 80
+  },
+  "production_gpu_model": {
+    "source": ".coordination/e10/ops/stage2_opening_hardware_probe.json",
+    "source_sha256": "45d2fd02545bc8816753f9b4ee3aad3239fe2ad028fae244db2ca3839839080d",
+    "value": "NVIDIA A100 SXM4"
+  },
+  "production_gpus_per_node": {
+    "source": ".coordination/e10/ops/stage2_opening_hardware_probe.json",
+    "source_sha256": "45d2fd02545bc8816753f9b4ee3aad3239fe2ad028fae244db2ca3839839080d",
+    "value": 4
+  },
+  "production_nodes": {
+    "source": ".coordination/e10/ops/stage2_opening_hardware_probe.json",
+    "source_sha256": "45d2fd02545bc8816753f9b4ee3aad3239fe2ad028fae244db2ca3839839080d",
+    "value": 2
+  },
+  "reference_minimum_finite_seeds": {
+    "source": "pde_control/e10/protocol.py:103",
+    "source_sha256": "7565d4546714a941b0afa9d83ed5470a563cd55026d149ee45a8741170596262",
+    "value": 3
+  },
+  "reference_relative_dispersion_max": {
+    "source": "pde_control/e10/protocol.py:103",
+    "source_sha256": "7565d4546714a941b0afa9d83ed5470a563cd55026d149ee45a8741170596262",
+    "value": 0.02
+  },
+  "response_bootstrap": {
+    "source": "pde_control/e10x/measure.py",
+    "source_sha256": "c46b632fb1e09b03ea4dbe10675f091c7fb7998916d68b551f78cdee40ae5b5e",
+    "value": 200
+  },
+  "rho_exclusive_upper": {
+    "source": "docs/e11/analysis/oned_config.json",
+    "source_sha256": "752e3a05c90ce7e912261321bb49ab28685d5b9753b018ab08856819be0b4dfd",
+    "value": 1.0
+  },
+  "ridge_fraction": {
+    "source": "pde_control/e10x/measure.py",
+    "source_sha256": "c46b632fb1e09b03ea4dbe10675f091c7fb7998916d68b551f78cdee40ae5b5e",
+    "value": 1e-12
+  },
+  "segment_steps": {
+    "source": "pde_control/e10/production_data.py",
+    "source_sha256": "f3f44f2c8c4a177d6640a7c7ff6a301e27fcb02c59073844ffd54af8d807d2dc",
+    "value": 10
+  },
+  "terminal_dpc_mpc_Q_multiplier": {
+    "source": "pde_control/e10/platforms/references.py:6",
+    "source_sha256": "ce21f309b938b2d7b40495bdec92882f336f19d8eab262a9e47e6a47ff2b435b",
+    "value": 5
+  },
+  "transitions_training": {
+    "source": "pde_control/e10/production_data.py",
+    "source_sha256": "f3f44f2c8c4a177d6640a7c7ff6a301e27fcb02c59073844ffd54af8d807d2dc",
+    "value": 10000
+  },
+  "transitions_validation": {
+    "source": "pde_control/e10/production_data.py",
+    "source_sha256": "f3f44f2c8c4a177d6640a7c7ff6a301e27fcb02c59073844ffd54af8d807d2dc",
+    "value": 2000
+  },
+  "true_evaluation_horizon": {
+    "source": "pde_control/e10/platforms/__init__.py",
+    "source_sha256": "aa94e0f41d258c80a39563425cf47804474901e0061af6169259af4e23e27d28",
+    "value": 50
+  },
+  "unet_base_width": {
+    "source": "pde_control/e10/platforms/positive.py",
+    "source_sha256": "e2073ce18f53dbf16864dbce1ca3c22a358f1648eb6520b56cb28db530e00fff",
+    "value": 32
+  },
+  "unet_encoder_width_2": {
+    "source": "pde_control/e10/models/networks.py",
+    "source_sha256": "cffdca4c0805c6dabfeae857350b3e781db63a992f7b108131d76614242b80e2",
+    "value": 64
+  },
+  "unet_encoder_width_3": {
+    "source": "pde_control/e10/models/networks.py",
+    "source_sha256": "cffdca4c0805c6dabfeae857350b3e781db63a992f7b108131d76614242b80e2",
+    "value": 128
+  },
+  "unet_kernel": {
+    "source": "pde_control/e10/models/networks.py",
+    "source_sha256": "cffdca4c0805c6dabfeae857350b3e781db63a992f7b108131d76614242b80e2",
+    "value": 3
+  }
+}

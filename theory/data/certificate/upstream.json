@@ -1,0 +1,69 @@
+{
+  "all_planned_P1_natural_units": true,
+  "authoritative_original_sources": true,
+  "authorized_observed_log_access": true,
+  "base_seed_identity_verified": true,
+  "blind_and_complete": true,
+  "cohort": "new_authorized",
+  "design_sources": {
+    "path": "source/design_sources.json",
+    "provenance": "sealed E11 phase events + registered train/validation bundles",
+    "role": "observed_design_manifest",
+    "sha256": "6bdbcd2c5a1da7cdd58142332c199660f570d21b315afd8fc238cba21d75ffb8"
+  },
+  "evaluation_bank_semantic_sha256": "2d1fc25b5e1c6eabc1d17f94ee12614d23e7cbd2a2b42f28985f919f3d589950",
+  "explicit_user_authorization": {
+    "issued_utc": "2000-01-01T00:00:03+00:00",
+    "scope": "new_P1_observed_inputs_only",
+    "source_reference": "Archived P1 observed-data authorization"
+  },
+  "fresh_base_seeds_verified": true,
+  "issued_utc": "2000-01-01T00:00:05+00:00",
+  "original_roster_receipt_sha256": "29275d7b78003812af911e3cde5905f97a4c72f2a85e915147b17eec3131ded3",
+  "plan": {
+    "issued_utc": "2000-01-01T00:00:01+00:00",
+    "path": "source/queue_projection.json",
+    "provenance": "original queue doubly pinned and audited",
+    "role": "source_plan",
+    "sha256": "9127759c996636fe269697fa640388b3169a9c3794acacfdb2049868d2a87d9d"
+  },
+  "planned_clusters": 72,
+  "planned_units": 216,
+  "roster": {
+    "format": "json",
+    "path": "source/roster.json",
+    "provenance": "independent P1 projection of native_roster.csv; original queue verified, receiver roster_audit.json d65e0b2d0650b44d01c57424a063e975d8de9032ae509916229ab9a0913ad65a",
+    "role": "roster",
+    "sha256": "3bda56098df7376d102c4d5cc9b31054b7edb38bbf721a3d8efa3df407669fab"
+  },
+  "scientific_task": {
+    "candidate_cost_steps": 50,
+    "candidate_support": 8,
+    "continuation": "same_old_forever",
+    "cost_Q": "identity64",
+    "cost_R": "2e-5_identity3",
+    "evaluation_count": 256,
+    "guard_ratio": 10,
+    "guard_steps": 400,
+    "harm_ratio": "1.01",
+    "noise_model": "predictable_independent_Gaussian_constant_unknown_scale",
+    "observed_output": "noisy_successor_reused_as_next_state",
+    "old_feedback_support": 3,
+    "plant": "P1-diagonal64-input3"
+  },
+  "study_sha256": "31a6ec9c37dd958d79e44541f51068f42bddd40c07d5677f70e2fd53ec476690",
+  "target_base_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ]
+}

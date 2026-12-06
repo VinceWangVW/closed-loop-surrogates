@@ -1,0 +1,35 @@
+{
+  "scope": "Cross-check of archived Linux CPU restores and current public route pins. This is historical restore evidence.",
+  "platform": "Linux x86_64",
+  "portable_linux_ci": "Configured with exact versions and thread settings. Undispatched from the local release.",
+  "routes": {
+    "e10": {
+      "original_receipt_sha256": "1f88d8730fd5db223cdb214d71f7b0ade8feede9c2cfaac76289be6cdd746a34",
+      "original_archive_sha256": "0d815a501a5c3550b4310a70f87ee55fde14a9306261edec430103f49715e9c1",
+      "original_registration_sha256": "fa2b0e49ef85764e29b96ab42190ac25c25de9e5d57ec5f92a14cf2c6eb74b5d",
+      "historical_linux_cpu_restore_seconds": 78.030419,
+      "archived_outputs_matched_to_current_pins": 26,
+      "matched_input_files_against_linux_archives": 4,
+      "versions": {
+        "python": "3.12.3",
+        "numpy": "2.3.2",
+        "scipy": "1.16.1"
+      },
+      "threads": 3
+    },
+    "e10-mpc": {
+      "original_receipt_sha256": "e3a8006d77687e8d34d39afd7ab8cc81d11057310be61e6bcff538f575b9f5d7",
+      "original_archive_sha256": "4dae67bc31d3ae2276f3aeefaa30d9a71e49bb167c0a05207c65b113673eb6ad",
+      "original_registration_sha256": "fa2b0e49ef85764e29b96ab42190ac25c25de9e5d57ec5f92a14cf2c6eb74b5d",
+      "historical_linux_cpu_restore_seconds": 2.75452,
+      "archived_outputs_matched_to_current_pins": 26,
+      "matched_input_files_against_linux_archives": 4,
+      "versions": {
+        "python": "3.12.3",
+        "numpy": "2.3.2",
+        "scipy": "1.16.1"
+      },
+      "threads": 3
+    }
+  }
+}

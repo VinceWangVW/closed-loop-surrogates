@@ -1,0 +1,5 @@
+PDE,Gap,Equivalent loss line,Registered count,Loss <= 0.1 count,Registered BA,Loss <= 0.1 BA
+P1,1.28,0.05,54,69,0.808,0.783
+P2,0.18,0.36,64,32,0.720,0.672
+P3,0.66,0.10,63,66,0.869,0.856
+P4,0.62,0.10,45,45,0.944,0.944

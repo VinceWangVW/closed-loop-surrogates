@@ -1,0 +1,99 @@
+{
+  "scope": "P1 one-epoch CPU smoke; two-step controller optimization",
+  "cohort": "e11",
+  "completed": true,
+  "device": "CPU",
+  "wall_seconds": 5.053,
+  "events": [
+    {
+      "kind": "fit",
+      "method": ""
+    },
+    {
+      "kind": "estimate",
+      "method": ""
+    },
+    {
+      "kind": "natural_design",
+      "method": "LR"
+    },
+    {
+      "kind": "natural_design",
+      "method": "DPC"
+    },
+    {
+      "kind": "identify",
+      "method": ""
+    },
+    {
+      "kind": "corrected_design",
+      "method": "corrected_LR"
+    },
+    {
+      "kind": "corrected_design",
+      "method": "corrected_DPC"
+    },
+    {
+      "kind": "free_model",
+      "method": ""
+    },
+    {
+      "kind": "decision",
+      "method": ""
+    },
+    {
+      "kind": "reading",
+      "method": "LR"
+    },
+    {
+      "kind": "reading",
+      "method": "DPC"
+    },
+    {
+      "kind": "reading",
+      "method": "corrected_LR"
+    },
+    {
+      "kind": "reading",
+      "method": "corrected_DPC"
+    },
+    {
+      "kind": "outcome",
+      "method": "LR"
+    },
+    {
+      "kind": "outcome",
+      "method": "DPC"
+    },
+    {
+      "kind": "outcome",
+      "method": "corrected_LR"
+    },
+    {
+      "kind": "outcome",
+      "method": "corrected_DPC"
+    },
+    {
+      "kind": "truth",
+      "method": ""
+    }
+  ],
+  "design_status": {
+    "LR": {
+      "attempted": true,
+      "status": "scientific_failure"
+    },
+    "DPC": {
+      "attempted": true,
+      "status": "complete"
+    },
+    "corrected_LR": {
+      "attempted": true,
+      "status": "complete"
+    },
+    "corrected_DPC": {
+      "attempted": false,
+      "status": "e10x_abstained"
+    }
+  }
+}

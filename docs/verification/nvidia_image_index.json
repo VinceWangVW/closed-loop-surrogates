@@ -1,0 +1,8 @@
+{
+  "registry": "Docker Hub public NVIDIA CUDA repository",
+  "index": "sha256:ac55d124da4882b497f732d8dfd9a702d5447a5f29d08d56da6f64f0a1eb34bc",
+  "linux_amd64_manifest": "sha256:9175fa92f96de35a8cfb9493f0dfcf9435c7a597e9d95ad41d2cae382a95e3f9",
+  "linux_amd64_config": "sha256:2189eb90b6f7a93003344a5e9d45aeed7cd6158bffb41d9fbe8b1b1a624533af",
+  "layer_count": 10,
+  "first_layer_head_passed": true
+}

@@ -1,0 +1,222 @@
+{
+  "status": "selected",
+  "sigma2": 0.009,
+  "sigma3": 0.027,
+  "sigma4": 0.081,
+  "sigma4_matched": true,
+  "lr_band_unavailable": false,
+  "log_rates": {
+    "0.003": 0.75,
+    "0.009": 0.5,
+    "0.027": 0.5,
+    "0.081": 0.0,
+    "0.243": 0.0,
+    "0.729": 0.0
+  },
+  "ep_counts": {
+    "0.027": 5,
+    "0.081": 7,
+    "0.243": 7,
+    "0.729": 7
+  },
+  "log_lr_counts": {
+    "0.003": {
+      "events": 6,
+      "eligible": 8,
+      "planned": 8
+    },
+    "0.009": {
+      "events": 4,
+      "eligible": 8,
+      "planned": 8
+    },
+    "0.027": {
+      "events": 4,
+      "eligible": 8,
+      "planned": 8
+    },
+    "0.081": {
+      "events": 0,
+      "eligible": 8,
+      "planned": 8
+    },
+    "0.243": {
+      "events": 0,
+      "eligible": 8,
+      "planned": 8
+    },
+    "0.729": {
+      "events": 0,
+      "eligible": 8,
+      "planned": 8
+    }
+  },
+  "ep_lr_counts": {
+    "0.003": {
+      "events": 8,
+      "eligible": 8,
+      "planned": 8
+    },
+    "0.009": {
+      "events": 8,
+      "eligible": 8,
+      "planned": 8
+    },
+    "0.027": {
+      "events": 1,
+      "eligible": 8,
+      "planned": 8
+    },
+    "0.081": {
+      "events": 0,
+      "eligible": 8,
+      "planned": 8
+    },
+    "0.243": {
+      "events": 0,
+      "eligible": 8,
+      "planned": 8
+    },
+    "0.729": {
+      "events": 0,
+      "eligible": 8,
+      "planned": 8
+    }
+  },
+  "ep_dpc_counts": {
+    "0.003": {
+      "events": 0,
+      "eligible": 8,
+      "planned": 8
+    },
+    "0.009": {
+      "events": 0,
+      "eligible": 8,
+      "planned": 8
+    },
+    "0.027": {
+      "events": 5,
+      "eligible": 8,
+      "planned": 8
+    },
+    "0.081": {
+      "events": 7,
+      "eligible": 8,
+      "planned": 8
+    },
+    "0.243": {
+      "events": 7,
+      "eligible": 8,
+      "planned": 8
+    },
+    "0.729": {
+      "events": 7,
+      "eligible": 8,
+      "planned": 8
+    }
+  },
+  "observed_units": 96,
+  "receipts": [
+    "runs/e10/stage0/calibration/P2/sigma/EP-0.003/000.json",
+    "runs/e10/stage0/calibration/P2/sigma/EP-0.003/001.json",
+    "runs/e10/stage0/calibration/P2/sigma/EP-0.003/002.json",
+    "runs/e10/stage0/calibration/P2/sigma/EP-0.003/003.json",
+    "runs/e10/stage0/calibration/P2/sigma/EP-0.003/004.json",
+    "runs/e10/stage0/calibration/P2/sigma/EP-0.003/005.json",
+    "runs/e10/stage0/calibration/P2/sigma/EP-0.003/006.json",
+    "runs/e10/stage0/calibration/P2/sigma/EP-0.003/007.json",
+    "runs/e10/stage0/calibration/P2/sigma/EP-0.009/000.json",
+    "runs/e10/stage0/calibration/P2/sigma/EP-0.009/001.json",
+    "runs/e10/stage0/calibration/P2/sigma/EP-0.009/002.json",
+    "runs/e10/stage0/calibration/P2/sigma/EP-0.009/003.json",
+    "runs/e10/stage0/calibration/P2/sigma/EP-0.009/004.json",
+    "runs/e10/stage0/calibration/P2/sigma/EP-0.009/005.json",
+    "runs/e10/stage0/calibration/P2/sigma/EP-0.009/006.json",
+    "runs/e10/stage0/calibration/P2/sigma/EP-0.009/007.json",
+    "runs/e10/stage0/calibration/P2/sigma/EP-0.027/000.json",
+    "runs/e10/stage0/calibration/P2/sigma/EP-0.027/001.json",
+    "runs/e10/stage0/calibration/P2/sigma/EP-0.027/002.json",
+    "runs/e10/stage0/calibration/P2/sigma/EP-0.027/003.json",
+    "runs/e10/stage0/calibration/P2/sigma/EP-0.027/004.json",
+    "runs/e10/stage0/calibration/P2/sigma/EP-0.027/005.json",
+    "runs/e10/stage0/calibration/P2/sigma/EP-0.027/006.json",
+    "runs/e10/stage0/calibration/P2/sigma/EP-0.027/007.json",
+    "runs/e10/stage0/calibration/P2/sigma/EP-0.081/000.json",
+    "runs/e10/stage0/calibration/P2/sigma/EP-0.081/001.json",
+    "runs/e10/stage0/calibration/P2/sigma/EP-0.081/002.json",
+    "runs/e10/stage0/calibration/P2/sigma/EP-0.081/003.json",
+    "runs/e10/stage0/calibration/P2/sigma/EP-0.081/004.json",
+    "runs/e10/stage0/calibration/P2/sigma/EP-0.081/005.json",
+    "runs/e10/stage0/calibration/P2/sigma/EP-0.081/006.json",
+    "runs/e10/stage0/calibration/P2/sigma/EP-0.081/007.json",
+    "runs/e10/stage0/calibration/P2/sigma/EP-0.243/000.json",
+    "runs/e10/stage0/calibration/P2/sigma/EP-0.243/001.json",
+    "runs/e10/stage0/calibration/P2/sigma/EP-0.243/002.json",
+    "runs/e10/stage0/calibration/P2/sigma/EP-0.243/003.json",
+    "runs/e10/stage0/calibration/P2/sigma/EP-0.243/004.json",
+    "runs/e10/stage0/calibration/P2/sigma/EP-0.243/005.json",
+    "runs/e10/stage0/calibration/P2/sigma/EP-0.243/006.json",
+    "runs/e10/stage0/calibration/P2/sigma/EP-0.243/007.json",
+    "runs/e10/stage0/calibration/P2/sigma/EP-0.729/000.json",
+    "runs/e10/stage0/calibration/P2/sigma/EP-0.729/001.json",
+    "runs/e10/stage0/calibration/P2/sigma/EP-0.729/002.json",
+    "runs/e10/stage0/calibration/P2/sigma/EP-0.729/003.json",
+    "runs/e10/stage0/calibration/P2/sigma/EP-0.729/004.json",
+    "runs/e10/stage0/calibration/P2/sigma/EP-0.729/005.json",
+    "runs/e10/stage0/calibration/P2/sigma/EP-0.729/006.json",
+    "runs/e10/stage0/calibration/P2/sigma/EP-0.729/007.json",
+    "runs/e10/stage0/calibration/P2/sigma/LOG-0.003/000.json",
+    "runs/e10/stage0/calibration/P2/sigma/LOG-0.003/001.json",
+    "runs/e10/stage0/calibration/P2/sigma/LOG-0.003/002.json",
+    "runs/e10/stage0/calibration/P2/sigma/LOG-0.003/003.json",
+    "runs/e10/stage0/calibration/P2/sigma/LOG-0.003/004.json",
+    "runs/e10/stage0/calibration/P2/sigma/LOG-0.003/005.json",
+    "runs/e10/stage0/calibration/P2/sigma/LOG-0.003/006.json",
+    "runs/e10/stage0/calibration/P2/sigma/LOG-0.003/007.json",
+    "runs/e10/stage0/calibration/P2/sigma/LOG-0.009/000.json",
+    "runs/e10/stage0/calibration/P2/sigma/LOG-0.009/001.json",
+    "runs/e10/stage0/calibration/P2/sigma/LOG-0.009/002.json",
+    "runs/e10/stage0/calibration/P2/sigma/LOG-0.009/003.json",
+    "runs/e10/stage0/calibration/P2/sigma/LOG-0.009/004.json",
+    "runs/e10/stage0/calibration/P2/sigma/LOG-0.009/005.json",
+    "runs/e10/stage0/calibration/P2/sigma/LOG-0.009/006.json",
+    "runs/e10/stage0/calibration/P2/sigma/LOG-0.009/007.json",
+    "runs/e10/stage0/calibration/P2/sigma/LOG-0.027/000.json",
+    "runs/e10/stage0/calibration/P2/sigma/LOG-0.027/001.json",
+    "runs/e10/stage0/calibration/P2/sigma/LOG-0.027/002.json",
+    "runs/e10/stage0/calibration/P2/sigma/LOG-0.027/003.json",
+    "runs/e10/stage0/calibration/P2/sigma/LOG-0.027/004.json",
+    "runs/e10/stage0/calibration/P2/sigma/LOG-0.027/005.json",
+    "runs/e10/stage0/calibration/P2/sigma/LOG-0.027/006.json",
+    "runs/e10/stage0/calibration/P2/sigma/LOG-0.027/007.json",
+    "runs/e10/stage0/calibration/P2/sigma/LOG-0.081/000.json",
+    "runs/e10/stage0/calibration/P2/sigma/LOG-0.081/001.json",
+    "runs/e10/stage0/calibration/P2/sigma/LOG-0.081/002.json",
+    "runs/e10/stage0/calibration/P2/sigma/LOG-0.081/003.json",
+    "runs/e10/stage0/calibration/P2/sigma/LOG-0.081/004.json",
+    "runs/e10/stage0/calibration/P2/sigma/LOG-0.081/005.json",
+    "runs/e10/stage0/calibration/P2/sigma/LOG-0.081/006.json",
+    "runs/e10/stage0/calibration/P2/sigma/LOG-0.081/007.json",
+    "runs/e10/stage0/calibration/P2/sigma/LOG-0.243/000.json",
+    "runs/e10/stage0/calibration/P2/sigma/LOG-0.243/001.json",
+    "runs/e10/stage0/calibration/P2/sigma/LOG-0.243/002.json",
+    "runs/e10/stage0/calibration/P2/sigma/LOG-0.243/003.json",
+    "runs/e10/stage0/calibration/P2/sigma/LOG-0.243/004.json",
+    "runs/e10/stage0/calibration/P2/sigma/LOG-0.243/005.json",
+    "runs/e10/stage0/calibration/P2/sigma/LOG-0.243/006.json",
+    "runs/e10/stage0/calibration/P2/sigma/LOG-0.243/007.json",
+    "runs/e10/stage0/calibration/P2/sigma/LOG-0.729/000.json",
+    "runs/e10/stage0/calibration/P2/sigma/LOG-0.729/001.json",
+    "runs/e10/stage0/calibration/P2/sigma/LOG-0.729/002.json",
+    "runs/e10/stage0/calibration/P2/sigma/LOG-0.729/003.json",
+    "runs/e10/stage0/calibration/P2/sigma/LOG-0.729/004.json",
+    "runs/e10/stage0/calibration/P2/sigma/LOG-0.729/005.json",
+    "runs/e10/stage0/calibration/P2/sigma/LOG-0.729/006.json",
+    "runs/e10/stage0/calibration/P2/sigma/LOG-0.729/007.json"
+  ],
+  "overshoot": {
+    "defined_over_1.5": 0,
+    "near_optimal": 0,
+    "use_abs_log": false
+  }
+}

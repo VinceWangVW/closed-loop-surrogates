@@ -1,0 +1,65 @@
+name: CPU reproduction
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  analysis:
+    runs-on: macos-15
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+      PYTHONHASHSEED: "0"
+      CUDA_VISIBLE_DEVICES: ""
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d
+        with:
+          version: "0.13.13"
+      - run: uv python install 3.12.14
+      - run: uv venv --python 3.12.14 .venv-analysis
+      - run: uv pip sync --require-hashes --python .venv-analysis/bin/python env/analysis-macos-arm64.lock
+      - run: uv pip install --require-hashes --python .venv-analysis/bin/python -r env/dev-analysis-macos-arm64.lock
+      - run: .venv-analysis/bin/python -B -m pytest -m 'not slow and not figures'
+
+  figures:
+    runs-on: macos-15
+    env:
+      MPLBACKEND: Agg
+      PYTHONHASHSEED: "0"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d
+        with:
+          version: "0.13.13"
+      - run: uv python install 3.13.14
+      - run: uv venv --python 3.13.14 .venv-figures
+      - run: uv pip sync --require-hashes --python .venv-figures/bin/python env/figures-macos-arm64.lock
+      - run: uv pip install --require-hashes --python .venv-figures/bin/python -r env/dev-figures-macos-arm64.lock
+      - run: .venv-figures/bin/python -B -m pytest -m 'figures and not slow'
+      - run: .venv-figures/bin/python -B reproduce/paper.py
+
+  e10-registered-linux:
+    runs-on: ubuntu-24.04
+    env:
+      OPENBLAS_NUM_THREADS: "3"
+      OMP_NUM_THREADS: "3"
+      MKL_NUM_THREADS: "3"
+      VECLIB_MAXIMUM_THREADS: "3"
+      PYTHONHASHSEED: "0"
+      CUDA_VISIBLE_DEVICES: ""
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d
+        with:
+          version: "0.13.13"
+      - run: /usr/bin/python3.12 -c 'import sys; assert sys.version_info[:3] == (3, 12, 3)'
+      - run: uv venv --python /usr/bin/python3.12 .venv-e10
+      - run: uv pip sync --require-hashes --python .venv-e10/bin/python env/e10-analysis-linux.lock
+      - run: .venv-e10/bin/python -B reproduce/analysis.py --cohort e10 --out build/analysis/e10

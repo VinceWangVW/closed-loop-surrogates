@@ -1,0 +1,14 @@
+{
+  "executed_commit": "9573347e24ee4f100c957a8ad835fd9c7dd72a70",
+  "compared_candidate_commit": "ea8b56d207743f6066d1242de0b09d23e19ef567",
+  "scope": "Read-only content comparison of every frozen replay input, package module, and relevant runtime/CLI file.",
+  "paths": [
+    "pde_control",
+    "reproduce/analysis.py",
+    "configs",
+    "results/replay_inputs",
+    "env/e10-analysis-linux.lock"
+  ],
+  "identical_files": 124,
+  "canonical_sorted_content_inventory_sha256": "10639fe7c63f18195321e5b2c34f0a5af484b96972c05adeed546697c3bc4f10"
+}

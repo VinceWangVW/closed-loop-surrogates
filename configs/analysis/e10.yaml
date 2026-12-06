@@ -1,0 +1,135 @@
+frozen_sources:
+  e10:
+    source: docs/e10/preregistration/analysis_config.json
+    historical_sha256: 670ce17fca2608ebead454bf753b9ff584eb6b1977515a43d4040d07fa5f0fbe
+    frozen: configs/frozen/documents/docs/e10/preregistration/analysis_config.json
+    sha256: 670ce17fca2608ebead454bf753b9ff584eb6b1977515a43d4040d07fa5f0fbe
+    fields: null
+parameters:
+  e10:
+    provenance: production
+    schema: e10-production-analysis-configuration-v1
+    bootstrap_replicates: 2000
+    bootstrap_seed: 10100031
+    sigma_permutations: 19999
+    sigma_permutation_seed: 10100032
+    d0_threshold: 0.7066890435149841
+    lcons_threshold: 0.6315640551890808
+    practical_thresholds:
+      e1: 0.027666338341756826
+      e10: 0.4993321147191593
+      PE: -2.280664905503337e-06
+      L_cons: 0.1616252855708355
+      ens_log: 0.0014857619935974339
+      ens_act: 0.7075587443725742
+      ope_design: 0.982568517011147
+      ens_rollout: 0.07316993116777928
+      action_deviation: 0.7598229983171592
+      ope_cross: 1.0812416539894694
+      lstd: 2.1755034386832683
+      nn_fqe: 26513117.164870884
+    primary_c_score: clip_0_1.5
+    lambda: 0.01
+    lambda_sensitivity:
+    - 0.0025
+    - 0.04
+    release_when_score_strictly_below_cut: true
+    pre_registration_calibration_source: runs/e10/stage0/calibration/P1/decisions/threshold_and_lambda.json
+    scope_selection_source: user selected full scope (cut 0); separate E10 Stage-2
+      launch required
+    lambda_frontier:
+    - lambda: 0.0
+      n: 32
+      harmful: 7
+      design_failures: 0
+      rate_denominator: 32
+      harmful_rate: 0.21875
+      average_loss: 0.5039615122452079
+      max_relative_action_distance_to_old: null
+    - lambda: 0.01
+      n: 32
+      harmful: 7
+      design_failures: 0
+      rate_denominator: 32
+      harmful_rate: 0.21875
+      average_loss: 0.5040836530673785
+      max_relative_action_distance_to_old: null
+    - lambda: 0.03
+      n: 32
+      harmful: 7
+      design_failures: 0
+      rate_denominator: 32
+      harmful_rate: 0.21875
+      average_loss: 0.5043303378639619
+      max_relative_action_distance_to_old: null
+    - lambda: 0.1
+      n: 32
+      harmful: 7
+      design_failures: 0
+      rate_denominator: 32
+      harmful_rate: 0.21875
+      average_loss: 0.5052182889053582
+      max_relative_action_distance_to_old: null
+    - lambda: 0.3
+      n: 32
+      harmful: 7
+      design_failures: 0
+      rate_denominator: 32
+      harmful_rate: 0.21875
+      average_loss: 0.5079572512340923
+      max_relative_action_distance_to_old: null
+    - lambda: 1.0
+      n: 32
+      harmful: 7
+      design_failures: 0
+      rate_denominator: 32
+      harmful_rate: 0.21875
+      average_loss: 0.5197214289951788
+      max_relative_action_distance_to_old: null
+    - lambda: 3.0
+      n: 32
+      harmful: 7
+      design_failures: 0
+      rate_denominator: 32
+      harmful_rate: 0.21875
+      average_loss: 0.5684312963864675
+      max_relative_action_distance_to_old: 0.4858572453439819
+    - lambda: 10.0
+      n: 32
+      harmful: 14
+      design_failures: 0
+      rate_denominator: 32
+      harmful_rate: 0.4375
+      average_loss: 0.9428019246368626
+      max_relative_action_distance_to_old: 0.4616771665521662
+    - lambda: 30.0
+      n: 32
+      harmful: 20
+      design_failures: 0
+      rate_denominator: 32
+      harmful_rate: 0.625
+      average_loss: 1.2377278191639902
+      max_relative_action_distance_to_old: 0.5085695283600161
+    - lambda: 100.0
+      n: 32
+      harmful: 20
+      design_failures: 0
+      rate_denominator: 32
+      harmful_rate: 0.625
+      average_loss: 1.423900509343255
+      max_relative_action_distance_to_old: 0.5648498332271663
+    - lambda: 300.0
+      n: 32
+      harmful: 22
+      design_failures: 0
+      rate_denominator: 32
+      harmful_rate: 0.6875
+      average_loss: 1.5216443541718443
+      max_relative_action_distance_to_old: 0.5785548143892122
+      stopping_reason: extension_grid_exhausted
+    nn_fqe_recipe:
+      hidden: 128
+      steps: 15000
+      batch_size: 256
+      target_every: 100
+      lr: 0.001

@@ -1,0 +1,7 @@
+Component,Choice,Purpose
+PDEs,"Linear/cubic reaction–diffusion (P1/P2), Burgers (P3), Kuramoto–Sivashinsky (P4)","Linear, cubic, advective and chaotic dynamics"
+Incumbent,Conservative linear state feedback,Improvement over an existing policy
+Data,"Six tiers of 10,000 transitions; routine, three excitation levels, and two tiers of 10-step episodes",Gaussian dithering and brief transients
+Surrogates,"DeepONet, FNO and U-Net",Architectures qualified on solver-generated logs
+Controllers,LR and DPC; MPC with FNO,Regression near logs and optimization through a surrogate
+Cohorts,Primary: 576 surrogates and 192 clusters; fresh: 864 and 288,The independently seeded log is the cluster

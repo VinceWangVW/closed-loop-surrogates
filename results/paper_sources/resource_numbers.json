@@ -1,0 +1,66 @@
+{
+  "explore_cpu_h": {
+    "source": "runs/e10x/review/resource_accounting.json",
+    "source_sha256": "f5add6289b9c4a0759667baf17d0127c9d1500f2623d8db10964c728e689dc1e",
+    "value": 32.41670725972222
+  },
+  "explore_gpu_h": {
+    "source": "runs/e10x/review/resource_accounting.json",
+    "source_sha256": "f5add6289b9c4a0759667baf17d0127c9d1500f2623d8db10964c728e689dc1e",
+    "value": 20.96617422743364
+  },
+  "fresh_cpu_h": {
+    "source": "deliverables/e11_1d/resource_report.txt",
+    "source_sha256": "47ef77794e7186bac313d4a8e925df94b14ff5cacc7db8019f30fa4f40478d29",
+    "value": 304.101
+  },
+  "fresh_gpu_h": {
+    "source": "deliverables/e11_1d/resource_report.txt",
+    "source_sha256": "47ef77794e7186bac313d4a8e925df94b14ff5cacc7db8019f30fa4f40478d29",
+    "value": 270.364
+  },
+  "gating_cpu_h": {
+    "source": "deliverables/e10_stage2_primary_review/docs/e10/delivery_primary_resource_report.txt",
+    "source_sha256": "f098d34e13e7f43538d9716ad5551e23d02131e6e3d2e1ea6706e7b47257d9e5",
+    "value": 105.55
+  },
+  "gating_gpu_h": {
+    "source": "deliverables/e10_stage2_primary_review/docs/e10/delivery_primary_resource_report.txt",
+    "source_sha256": "f098d34e13e7f43538d9716ad5551e23d02131e6e3d2e1ea6706e7b47257d9e5",
+    "value": 24.73
+  },
+  "mpc_cpu_h": {
+    "source": "deliverables/e10_stage2_mpc_review/docs/e10/delivery_mpc_resource_report.txt",
+    "source_sha256": "30f28e0b0a025df87d63ca318f0036882d278e1dc8d51467c503cffbd8dd95d1",
+    "value": 64.39
+  },
+  "mpc_gpu_h": {
+    "source": "deliverables/e10_stage2_mpc_review/docs/e10/delivery_mpc_resource_report.txt",
+    "source_sha256": "30f28e0b0a025df87d63ca318f0036882d278e1dc8d51467c503cffbd8dd95d1",
+    "value": 51.2
+  },
+  "primary_cpu_h": {
+    "source": "deliverables/e10_stage2_mpc_review/docs/e10/delivery_mpc_resource_report.txt",
+    "source_sha256": "30f28e0b0a025df87d63ca318f0036882d278e1dc8d51467c503cffbd8dd95d1",
+    "value": 697.63
+  },
+  "primary_gpu_h": {
+    "source": "deliverables/e10_stage2_mpc_review/docs/e10/delivery_mpc_resource_report.txt",
+    "source_sha256": "30f28e0b0a025df87d63ca318f0036882d278e1dc8d51467c503cffbd8dd95d1",
+    "value": 440.68
+  },
+  "qualification_cpu_h": {
+    "source": "deliverables/e10_stage2_primary_review/docs/e10/delivery_primary_resource_report.txt",
+    "source_sha256": "f098d34e13e7f43538d9716ad5551e23d02131e6e3d2e1ea6706e7b47257d9e5",
+    "value": 3.02
+  },
+  "qualification_gpu_h": {
+    "source": "deliverables/e10_stage2_primary_review/docs/e10/delivery_primary_resource_report.txt",
+    "source_sha256": "f098d34e13e7f43538d9716ad5551e23d02131e6e3d2e1ea6706e7b47257d9e5",
+    "value": 2.23
+  },
+  "repricing_window_h": {
+    "source": "theory/v4/e11_1d_20261127/reprice/{scheduler.json,full/price_receipt.json}; elapsed recorded start-to-receipt window",
+    "value": 10.90255446138889
+  }
+}

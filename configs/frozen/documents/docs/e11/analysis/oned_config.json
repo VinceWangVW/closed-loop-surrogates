@@ -1,0 +1,111 @@
+{
+  "schema": "e11-oned-analysis-config-v1",
+  "scope": "E11/A-prime",
+  "authority": {
+    "path": "docs/e11/execution_plan_e11.txt",
+    "sha256": "70679bfc0581cb83a319f1fc65ca5fc1f84686bdb6bc760b8c38911b525cc18e",
+    "bytes": 51265
+  },
+  "inherited": {
+    "e10_risk_directions": {
+      "path": "pde_control/e10/analysis/report.py",
+      "sha256": "b61f04a3446e875820f2d346fb70f2cb9175e6be5111f5af2b2ea641b798c40f",
+      "bytes": 18523
+    },
+    "e10_practical_baselines": {
+      "path": "pde_control/e10/analysis/claims.py",
+      "sha256": "98106ba01af84b659c3d5ec9330a682ea77046feeb95928d6d1cfe6be02705d6",
+      "bytes": 51841
+    },
+    "e10_cluster_statistics": {
+      "path": "pde_control/e10/analysis/statistics.py",
+      "sha256": "1869daa3682cd6d880f007e6756857f2ecbd0521c25281535570ebcbca0eeb81",
+      "bytes": 8657
+    },
+    "e10_calibrated_analysis": {
+      "path": "runs/e10/production/analysis/primary/inputs/analysis_config.json",
+      "sha256": "670ce17fca2608ebead454bf753b9ff584eb6b1977515a43d4040d07fa5f0fbe",
+      "bytes": 4160
+    }
+  },
+  "risk_increasing_after_e10_normalization": true,
+  "raw_risk_direction": {
+    "e1": 1,
+    "e10": 1,
+    "ens_log": 1,
+    "ens_rollout": 1,
+    "ope_design": 1,
+    "ope_cross": 1,
+    "lstd": 1,
+    "nn_fqe": 1,
+    "action_deviation": 1,
+    "ens_act": 1,
+    "D0": 1,
+    "rho": 1,
+    "PE": -1,
+    "kappa": -1,
+    "sigma": -1
+  },
+  "nn_fqe_comparison_platforms": [
+    "P2",
+    "P3",
+    "P4"
+  ],
+  "matching": {
+    "primary_strata": [
+      "platform",
+      "backbone"
+    ],
+    "within_tier_sensitivity": [
+      "platform",
+      "backbone",
+      "tier"
+    ],
+    "unavailable_last": true,
+    "partial_ties": "equal expected inclusion; apportion each model into its own cluster",
+    "minimum_harmful_models": 10,
+    "minimum_non_tied_clusters": 5,
+    "minimum_extra_harm_fraction": 0.05,
+    "minimum_safe_release_fraction": 0.5
+  },
+  "thresholds": {
+    "kappa_lower": 0.31,
+    "rho_exclusive_upper": 1.0,
+    "max_kappa_denominator_relative_se": 0.3,
+    "min_predictive_balanced_accuracy": 0.8,
+    "min_prediction_class_count": 10,
+    "one_sided_alpha": 0.05,
+    "max_harm_cluster_upper95": 0.05,
+    "min_harmful_clusters_for_transfer_validity": 10,
+    "min_debiased_deployment_fraction": 0.5,
+    "min_proportion_of_available_gain": 0.5
+  },
+  "bootstrap": {
+    "replicates": 2000,
+    "seed_from_e10": 10100031,
+    "strata": [
+      "platform",
+      "tier"
+    ],
+    "unit": "data cluster; all backbones and controllers kept together"
+  },
+  "historical_reproduction": {
+    "prediction_tiers": [
+      "LOG2",
+      "LOG3",
+      "LOG4",
+      "EP3",
+      "EP4"
+    ],
+    "redesign_tiers": [
+      "LOG2",
+      "LOG3",
+      "LOG4",
+      "EP3"
+    ],
+    "designs_for_abstained_models_not_run_in_e10x": true,
+    "evidence_status": "exploratory and shared seeds; replay without model computations"
+  },
+  "tie_break_in_minimum_rho": "LR, then DPC; fixed before outcomes",
+  "preregistered_analysis": "one run for the complete registered A-prime intake only"
+}
